@@ -38,6 +38,18 @@ services:
     networks:
       - didascaly-network
 
+# 3. Le conteneur du micro-service Python (IA/TTS)
+  didascaly-tts:
+    container_name: didascaly-tts
+    build:
+      context: ./IA
+    volumes:
+      - ./IA:/app
+    ports:
+      - "8000:8000"
+    networks:
+      - didascaly-network
+
 volumes:
   postgres_data:
 
