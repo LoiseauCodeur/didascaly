@@ -1,0 +1,5312 @@
+{
+  "metadata": {
+    "title": "Le Jeu de l'amour et du hasard",
+    "subtitle": "Comédie en trois actes",
+    "author": "Marivaux",
+    "year": 1730,
+    "source": "Théâtre Classique / DraCor (CC BY-NC-SA 4.0)"
+  },
+  "characters": [
+    {
+      "name": "SILVIA",
+      "description": "205 répliques"
+    },
+    {
+      "name": "DORANTE",
+      "description": "156 répliques"
+    },
+    {
+      "name": "LISETTE",
+      "description": "femme de chambre de Silvia"
+    },
+    {
+      "name": "ARLEQUIN",
+      "description": "valet de Dorante"
+    },
+    {
+      "name": "MONSIEUR ORGON",
+      "description": "79 répliques"
+    },
+    {
+      "name": "MARIO",
+      "description": "68 répliques"
+    },
+    {
+      "name": "UN VALET",
+      "description": "1 répliques"
+    }
+  ],
+  "script": [
+    {
+      "lineId": 1,
+      "type": "header",
+      "character": null,
+      "didascaly": "Silvia, Lisette.",
+      "content": "ACTE I — SCÈNE PREMIÈRE"
+    },
+    {
+      "lineId": 2,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Mais encore une fois, de quoi vous mêlez-vous, pourquoi répondre de mes sentiments ?"
+    },
+    {
+      "lineId": 3,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "C'est que j'ai cru que, dans cette occasion-ci, vos sentiments ressembleraient à ceux de tout le monde ; Monsieur votre père me demande si vous êtes bien aise qu'il vous marie, si vous en avez quelque joie : moi je lui réponds qu'oui ; cela va tout de suite ; et il n'y a peut-être que vous de fille au monde, pour qui ce oui-là ne soit pas vrai ; le non n'est pas naturel."
+    },
+    {
+      "lineId": 4,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Le non n'est pas naturel, quelle sotte naïveté ! Le mariage aurait donc de grands charmes pour vous ?"
+    },
+    {
+      "lineId": 5,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Eh bien, c'est encore oui, par exemple."
+    },
+    {
+      "lineId": 6,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Taisez-vous, allez répondre vos impertinences ailleurs, et sachez que ce n'est pas à vous à juger de mon coeur par le vôtre..."
+    },
+    {
+      "lineId": 7,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Mon coeur est fait comme celui de tout le monde ; de quoi le vôtre s'avise-t-il de n'être fait comme celui de personne ?"
+    },
+    {
+      "lineId": 8,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Je vous dis que, si elle osait, elle m'appellerait une originale."
+    },
+    {
+      "lineId": 9,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Si j'étais votre égale, nous verrions."
+    },
+    {
+      "lineId": 10,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Vous travaillez à me fâcher, Lisette."
+    },
+    {
+      "lineId": 11,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Ce n'est pas mon dessein ; mais dans le fond voyons, quel mal ai-je fait de dire à Monsieur Orgon que vous étiez bien aise d'être mariée ?"
+    },
+    {
+      "lineId": 12,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Premièrement, c'est que tu n'as pas dit vrai, je ne m'ennuie pas d'être fille."
+    },
+    {
+      "lineId": 13,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Cela est encore tout neuf."
+    },
+    {
+      "lineId": 14,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "C'est qu'il n'est pas nécessaire que mon père croie me faire tant de plaisir en me mariant, parce que cela le fait agir avec une confiance qui ne servira peut-être de rien."
+    },
+    {
+      "lineId": 15,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Quoi, vous n'épouserez pas celui qu'il vous destine ?"
+    },
+    {
+      "lineId": 16,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Que sais-je, peut-être ne me conviendra-t-il point, et cela m'inquiète."
+    },
+    {
+      "lineId": 17,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "On dit que votre futur est un des plus honnêtes du monde, qu'il est bien fait, aimable, de bonne mine, qu'on ne peut pas avoir plus d'esprit, qu'on ne saurait être d'un meilleur caractère ; que voulez-vous de plus ? Peut-on se figurer de mariage plus doux ? D'union plus délicieuse ?"
+    },
+    {
+      "lineId": 18,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Délicieuse ! Que tu es folle avec tes expressions !"
+    },
+    {
+      "lineId": 19,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Ma foi, Madame, c'est qu'il est heureux qu'un amant de cette espèce-là veuille se marier dans les formes ; il n'y a presque point de fille, s'il lui faisait la cour, qui ne fût en danger de l'épouser sans cérémonie ; aimable, bien fait, voilà de quoi vivre pour l'amour ; sociable et spirituel, voilà pour l'entretien de la société : Pardi, tout en sera bon, dans cet homme-là, l'utile et l'agréable, tout s'y trouve."
+    },
+    {
+      "lineId": 20,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Oui, dans le portrait que tu en fais, et on dit qu'il y ressemble, mais c'est un on dit, et je pourrais bien n'être pas de ce sentiment-là, moi ; il est bel homme, dit-on, et c'est presque tant pis."
+    },
+    {
+      "lineId": 21,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Tant pis, tant pis, mais voilà une pensée bien hétéroclite !"
+    },
+    {
+      "lineId": 22,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "C'est une pensée de très bon sens ; volontiers un bel homme est fat, je l'ai remarqué."
+    },
+    {
+      "lineId": 23,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Oh, il a tort d'être fat ; mais il a raison d'être beau."
+    },
+    {
+      "lineId": 24,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "On ajoute qu'il est bien fait ; passe."
+    },
+    {
+      "lineId": 25,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Oui-dà, cela est pardonnable."
+    },
+    {
+      "lineId": 26,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "De beauté et de bonne mine, je l'en dispense, ce sont là des agréments superflus."
+    },
+    {
+      "lineId": 27,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Vertuchoux ! si je me marie jamais, ce superflu-là sera mon nécessaire."
+    },
+    {
+      "lineId": 28,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Tu ne sais ce que tu dis ; dans le mariage, on a plus souvent affaire à l'homme raisonnable qu'à l'aimable homme ; en un mot, je ne lui demande qu'un bon caractère, et cela est plus difficile à trouver qu'on ne pense. On loue beaucoup le sien, mais qui est-ce qui a vécu avec lui ? Les hommes ne se contrefont-ils pas, surtout quand ils ont de l'esprit ? N'en ai-je pas vu, moi, qui paraissaient, avec leurs amis, les meilleures gens du monde ? C'est la douceur, la raison, l'enjouement même, il n'y a pas jusqu'à leur physionomie qui ne soit garante de toutes les bonnes qualités qu'on leur trouve. Monsieur un tel a l'air d'un galant homme, d'un homme bien raisonnable, disait-on tous les jours d'Ergaste : Aussi l'est-il, répondait-on ; je l'ai répondu moi-même ; sa physionomie ne vous ment pas d'un mot. Oui, fiez-vous-y à cette physionomie si douce, si prévenante, qui disparaît un quart d'heure après pour faire place à un visage sombre, brutal, farouche, qui devient l'effroi de toute une maison. Ergaste s'est marié ; sa femme, ses enfants, son domestique, ne lui connaissent encore que ce visage-là, pendant qu'il promène partout ailleurs cette physionomie si aimable que nous lui voyons, et qui n'est qu'un masque qu'il prend au sortir de chez lui."
+    },
+    {
+      "lineId": 29,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Quel fantasque avec ces deux visages !"
+    },
+    {
+      "lineId": 30,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "N'est-on pas content de Léandre quand on le voit ? Eh bien chez lui, c'est un homme qui ne dit mot, qui ne rit ni qui ne gronde ; c'est une âme glacée, solitaire, inaccessible ; sa femme ne la connaît point, n'a point de commerce avec elle, elle n'est mariée qu'avec une figure qui sort d'un cabinet, qui vient à table, et qui fait expirer de langueur, de froid et d'ennui, tout ce qui l'environne. N'est-ce pas là un mari bien amusant ?"
+    },
+    {
+      "lineId": 31,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Je gèle au récit que vous m'en faites ; mais Tersandre, par exemple ?"
+    },
+    {
+      "lineId": 32,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Oui, Tersandre ! Il venait l'autre jour de s'emporter contre sa femme ; j'arrive, on m'annonce, je vois un homme qui vient à moi les bras ouverts, d'un air serein, dégagé, vous auriez dit qu'il sortait de la conversation la plus badine ; sa bouche et ses yeux riaient encore. Le fourbe ! Voilà ce que c'est que les hommes. Qui est-ce qui croit que sa femme est à plaindre avec lui ? Je la trouvai toute abattue, le teint plombé, avec des yeux qui venaient de pleurer, je la trouvai comme je serai peut-être, voilà mon portrait à venir ; je vais du moins risquer d'en être une copie. Elle me fit pitié, Lisette ; si j'allais te faire pitié aussi : Cela est terrible, qu'en dis-tu ? Songe à ce que c'est qu'un mari."
+    },
+    {
+      "lineId": 33,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Un mari ? C'est un mari ; vous ne deviez pas finir par ce mot-là, il me raccommode avec tout le reste."
+    },
+    {
+      "lineId": 34,
+      "type": "header",
+      "character": null,
+      "didascaly": "Monsieur Orgon, Silvia, Lisette.",
+      "content": "ACTE I — SCÈNE II"
+    },
+    {
+      "lineId": 35,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Eh bonjour, ma fille. La nouvelle que je viens t'annoncer te fera-t-elle plaisir ? Ton prétendu arrive aujourd'hui, son père me l'apprend par cette lettre-ci. Tu ne me réponds rien, tu me parais triste ? Lisette de son côté baisse les yeux, qu'est-ce que cela signifie ? Parle donc toi, de quoi s'agit-il ?"
+    },
+    {
+      "lineId": 36,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Monsieur, un visage qui fait trembler, un autre qui fait mourir de froid, une âme gelée qui se tient à l'écart, et puis le portrait d'une femme qui a le visage abattu, un teint plombé, des yeux bouffis et qui viennent de pleurer ; voilà, Monsieur, tout ce que nous considérons avec tant de recueillement."
+    },
+    {
+      "lineId": 37,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Que veut dire ce galimatias ? Une âme, un portrait : explique-toi donc, je n'y entends rien."
+    },
+    {
+      "lineId": 38,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "C'est que j'entretenais Lisette du malheur d'une femme maltraitée par son mari ; je lui citais celle de Tersandre, que je trouvai l'autre jour fort abattue, parce que son mari venait de la quereller, et je faisais là-dessus mes réflexions."
+    },
+    {
+      "lineId": 39,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Oui, nous parlions d'une physionomie qui va et qui vient ; nous disions qu'un mari porte un masque avec le monde, et une grimace avec sa femme."
+    },
+    {
+      "lineId": 40,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "De tout cela, ma fille, je comprends que le mariage t'alarme, d'autant plus que tu ne connais point Dorante."
+    },
+    {
+      "lineId": 41,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Premièrement, il est beau, et c'est presque tant pis."
+    },
+    {
+      "lineId": 42,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Tant pis ! Rêves-tu avec ton tant pis ?"
+    },
+    {
+      "lineId": 43,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Moi, je dis ce qu'on m'apprend ; c'est la doctrine de Madame, j'étudie sous elle."
+    },
+    {
+      "lineId": 44,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Allons, allons, il n'est pas question de tout cela. Tiens, ma chère enfant, tu sais combien je t'aime. Dorante vient pour t'épouser ; dans le dernier voyage que je fis en province, j'arrêtai ce mariage-là avec son père, qui est mon intime et mon ancien ami ; mais ce fut à condition que vous vous plairiez à tous deux, et que vous auriez entière liberté de vous expliquer là-dessus ; je te défends toute complaisance à mon égard : si Dorante ne te convient point, tu n'as qu'à le dire, et il repart ; si tu ne lui convenais pas, il repart de même."
+    },
+    {
+      "lineId": 45,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Un duo de tendresse en décidera, comme à l'Opéra : \"Vous me voulez, je vous veux, vite un notaire\" ; ou bien : \"M'aimez-vous ? Non ; ni moi non plus, vite à cheval.\""
+    },
+    {
+      "lineId": 46,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Pour moi, je n'ai jamais vu Dorante, il était absent quand j'étais chez son père ; mais sur tout le bien qu'on m'en a dit, je ne saurais craindre que vous vous remerciiez ni l'un ni l'autre."
+    },
+    {
+      "lineId": 47,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Je suis pénétrée de vos bontés, mon père, vous me défendez toute complaisance, et je vous obéirai."
+    },
+    {
+      "lineId": 48,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Je te l'ordonne."
+    },
+    {
+      "lineId": 49,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Mais si j'osais, je vous proposerais, sur une idée qui me vient, de m'accorder une grâce qui me tranquilliserait tout à fait."
+    },
+    {
+      "lineId": 50,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Parle, si la chose est faisable je te l'accorde."
+    },
+    {
+      "lineId": 51,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Elle est très faisable ; mais je crains que ce ne soit abuser de vos bontés."
+    },
+    {
+      "lineId": 52,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Eh bien, abuse, va, dans ce monde, il faut être un peu trop bon pour l'être assez."
+    },
+    {
+      "lineId": 53,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Il n'y a que le meilleur de tous les hommes qui puisse dire cela."
+    },
+    {
+      "lineId": 54,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Explique-toi, ma fille."
+    },
+    {
+      "lineId": 55,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Dorante arrive ici aujourd'hui ; si je pouvais le voir, l'examiner un peu sans qu'il me connût ; Lisette a de l'esprit, Monsieur, elle pourrait prendre ma place pour un peu de temps, et je prendrais la sienne."
+    },
+    {
+      "lineId": 56,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": "à part ; Haut. ; À part.",
+      "content": "Son idée est plaisante.\nLaisse-moi rêver un peu à ce que tu me dis là.\nSi je la laisse faire, il doit arriver quelque chose de bien singulier, elle ne s'y attend pas elle-même...\nSoit, ma fille, je te permets le déguisement. Es-tu bien sûre de soutenir le tien, Lisette ?"
+    },
+    {
+      "lineId": 57,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Moi, Monsieur, vous savez qui je suis, essayez de m'en conter, et manquez de respect, si vous l'osez ; à cette contenance-ci, voilà un échantillon des bons airs avec lesquels je vous attends, qu'en dites-vous ? Hem, retrouvez-vous Lisette ?"
+    },
+    {
+      "lineId": 58,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Comment donc, je m'y trompe actuellement moi-même ; mais il n'y a point de temps à perdre, va t'ajuster suivant ton rôle, Dorante peut nous surprendre. Hâtez-vous, et qu'on donne le mot à toute la maison."
+    },
+    {
+      "lineId": 59,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Il ne me faut presque qu'un tablier."
+    },
+    {
+      "lineId": 60,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Et moi je vais à ma toilette, venez m'y coiffer, Lisette, pour vous accoutumer à vos fonctions ; un peu d'attention à votre service, s'il vous plaît."
+    },
+    {
+      "lineId": 61,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Vous serez contente, Marquise, marchons."
+    },
+    {
+      "lineId": 62,
+      "type": "header",
+      "character": null,
+      "didascaly": "Mario, Monsieur Orgon, Silvia.",
+      "content": "ACTE I — SCÈNE III"
+    },
+    {
+      "lineId": 63,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Ma soeur, je te félicite de la nouvelle que j'apprends ; nous allons voir ton amant, dit-on."
+    },
+    {
+      "lineId": 64,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Oui, mon frère ; mais je n'ai pas le temps de m'arrêter, j'ai des affaires sérieuses, et mon père vous les dira : je vous quitte."
+    },
+    {
+      "lineId": 65,
+      "type": "header",
+      "character": null,
+      "didascaly": "Monsieur Orgon, Mario.",
+      "content": "ACTE I — SCÈNE IV"
+    },
+    {
+      "lineId": 66,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Ne l'amusez pas, Mario, venez, vous saurez de quoi il s'agit."
+    },
+    {
+      "lineId": 67,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Qu'y a-t-il de nouveau, Monsieur ?"
+    },
+    {
+      "lineId": 68,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Je commence par vous recommander d'être discret sur ce que je vais vous dire, au moins."
+    },
+    {
+      "lineId": 69,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Je suivrai vos ordres."
+    },
+    {
+      "lineId": 70,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Nous verrons Dorante aujourd'hui ; mais nous ne le verrons que déguisé."
+    },
+    {
+      "lineId": 71,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Déguisé ! Viendra-t-il en partie de masque, lui donnerez-vous le bal ?"
+    },
+    {
+      "lineId": 72,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Écoutez l'article de la lettre du père. Hum... \"Je ne sais au reste ce que vous penserez d'une imagination qui est venue à mon fils ; elle est bizarre, il en convient lui-même, mais le motif est pardonnable et même délicat ; c'est qu'il m'a prié de lui permettre de n'arriver d'abord chez vous que sous la figure de son valet, qui de son côté fera le personnage de son maître.\""
+    },
+    {
+      "lineId": 73,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Ah, ah ! Cela sera plaisant."
+    },
+    {
+      "lineId": 74,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Écoutez le reste... \"Mon fils sait combien l'engagement qu'il va prendre est sérieux, et il espère, dit-il, sous ce déguisement de peu de durée, saisir quelques traits du caractère de notre future et la mieux connaître, pour se régler ensuite sur ce qu'il doit faire, suivant la liberté que nous sommes convenus de leur laisser. Pour moi, qui m'en fie bien à ce que vous m'avez dit de votre aimable fille, j'ai consenti à tout en prenant la précaution de vous avertir, quoiqu'il m'ait demandé le secret de votre côté ; vous en userez là-dessus avec la future comme vous le jugerez à propos...\" Voilà ce que le père m'écrit. Ce n'est pas le tout, voici ce qui arrive ; c'est que votre soeur, inquiète de son côté sur le chapitre de Dorante, dont elle ignore le secret, m'a demandé de jouer ici la même comédie, et cela précisément pour observer Dorante, comme Dorante veut l'observer. Qu'en dites-vous ? Savez-vous rien de plus particulier que cela ? Actuellement, la maîtresse et la suivante se travestissent. Que me conseillez-vous, Mario, avertirai-je votre soeur ou non ?"
+    },
+    {
+      "lineId": 75,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Ma foi, Monsieur, puisque les choses prennent ce train-là, je ne voudrais pas les déranger, et je respecterais l'idée qui leur est inspirée à l'un et à l'autre ; il faudra bien qu'ils se parlent souvent tous deux sous ce déguisement, voyons si leur coeur ne les avertirait pas de ce qu'ils valent. Peut-être que Dorante prendra du goût pour ma soeur, toute soubrette qu'elle sera, et cela serait charmant pour elle."
+    },
+    {
+      "lineId": 76,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Nous verrons un peu comment elle se tirera d'intrigue."
+    },
+    {
+      "lineId": 77,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "C'est une aventure qui ne saurait manquer de nous divertir, je veux me trouver au début et les agacer tous deux."
+    },
+    {
+      "lineId": 78,
+      "type": "header",
+      "character": null,
+      "didascaly": "Silvia, Monsieur Orgon, Mario.",
+      "content": "ACTE I — SCÈNE V"
+    },
+    {
+      "lineId": 79,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Me voilà, Monsieur, ai-je mauvaise grâce en femme de chambre ? Et vous, mon frère, vous savez de quoi il s'agit apparemment, comment me trouvez-vous ?"
+    },
+    {
+      "lineId": 80,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Ma foi, ma soeur, c'est autant de pris que le valet ; mais tu pourrais bien aussi escamoter Dorante à ta maîtresse."
+    },
+    {
+      "lineId": 81,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Franchement, je ne haïrais pas de lui plaire sous le personnage que je joue, je ne serais pas fâchée de subjuguer sa raison, de l'étourdir un peu sur la distance qu'il y aura de lui à moi ; si mes charmes font ce coup-là, ils me feront plaisir, je les estimerai. D'ailleurs, cela m'aiderait à démêler Dorante. À l'égard de son valet, je ne crains pas ses soupirs, ils n'oseront m'aborder, il y aura quelque chose dans ma physionomie qui inspirera plus de respect que d'amour à ce faquin-là."
+    },
+    {
+      "lineId": 82,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Allons doucement, ma soeur, ce faquin-là sera votre égal."
+    },
+    {
+      "lineId": 83,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Et ne manquera pas de t'aimer."
+    },
+    {
+      "lineId": 84,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Eh bien, l'honneur de lui plaire ne me sera pas inutile ; les valets sont naturellement indiscrets, l'amour est babillard, et j'en ferai l'historien de son maître."
+    },
+    {
+      "lineId": 85,
+      "type": "dialogue",
+      "character": "UN VALET",
+      "didascaly": null,
+      "content": "Monsieur, il vient d'arriver un domestique qui demande à vous parler ; il est suivi d'un crocheteur qui porte une valise."
+    },
+    {
+      "lineId": 86,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Qu'il entre : c'est sans doute le valet de Dorante ; son maître peut être resté au bureau pour affaires. Où est Lisette ?"
+    },
+    {
+      "lineId": 87,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Lisette s'habille, et, dans son miroir, nous trouve très imprudents de lui livrer Dorante, elle aura bientôt fait."
+    },
+    {
+      "lineId": 88,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Doucement, on vient."
+    },
+    {
+      "lineId": 89,
+      "type": "header",
+      "character": null,
+      "didascaly": "Dorante, en valet, Monsieur Orgon, Silvia, Mario.",
+      "content": "ACTE I — SCÈNE VI"
+    },
+    {
+      "lineId": 90,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Je cherche Monsieur Orgon, n'est-ce pas à lui à qui j'ai l'honneur de faire la révérence ?"
+    },
+    {
+      "lineId": 91,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Oui, mon ami, c'est à lui-même."
+    },
+    {
+      "lineId": 92,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Monsieur, vous avez sans doute reçu de nos nouvelles, j'appartiens à Monsieur Dorante, qui me suit, et qui m'envoie toujours devant vous assurer de ses respects, en attendant qu'il vous en assure lui-même."
+    },
+    {
+      "lineId": 93,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Tu fais ta commission de fort bonne grâce ; Lisette, que dis-tu de ce garçon-là ?"
+    },
+    {
+      "lineId": 94,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Moi, Monsieur, je dis qu'il est bienvenu, et qu'il promet."
+    },
+    {
+      "lineId": 95,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Vous avez bien de la bonté, je fais du mieux qu'il m'est possible."
+    },
+    {
+      "lineId": 96,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Il n'est pas mal tourné au moins, ton coeur n'a qu'à se bien tenir, Lisette."
+    },
+    {
+      "lineId": 97,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Mon coeur, c'est bien des affaires."
+    },
+    {
+      "lineId": 98,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ne vous fâchez pas, Mademoiselle, ce que dit Monsieur ne m'en fait point accroire."
+    },
+    {
+      "lineId": 99,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Cette modestie-là me plaît, continuez de même."
+    },
+    {
+      "lineId": 100,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Fort bien ! Mais il me semble que ce nom de Mademoiselle qu'il te donne est bien sérieux ; entre gens comme vous, le style des compliments ne doit pas être si grave, vous seriez toujours sur le qui-vive ; allons, traitez-vous plus commodément, tu as nom Lisette, et toi mon garçon, comment t'appelles-tu ?"
+    },
+    {
+      "lineId": 101,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Bourguignon, Monsieur, pour vous servir."
+    },
+    {
+      "lineId": 102,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Eh bien, Bourguignon, soit !"
+    },
+    {
+      "lineId": 103,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Va donc pour Lisette, je n'en serai pas moins votre serviteur."
+    },
+    {
+      "lineId": 104,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Votre serviteur, ce n'est point encore là votre jargon, c'est ton serviteur qu'il faut dire."
+    },
+    {
+      "lineId": 105,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Ah ! Ah ! Ah ! Ah !"
+    },
+    {
+      "lineId": 106,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "bas à Mario",
+      "content": "Vous me jouez, mon frère."
+    },
+    {
+      "lineId": 107,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "À l'égard du tutoiement, j'attends les ordres de Lisette."
+    },
+    {
+      "lineId": 108,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Fais comme tu voudras, Bourguignon ; voilà la glace rompue, puisque cela divertit ces Messieurs."
+    },
+    {
+      "lineId": 109,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Je t'en remercie, Lisette, et je réponds sur-le-champ à l'honneur que tu me fais."
+    },
+    {
+      "lineId": 110,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Courage, mes enfants, si vous commencez à vous aimer, vous voilà débarrassés des cérémonies."
+    },
+    {
+      "lineId": 111,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Oh, doucement, s'aimer, c'est une autre affaire ; vous ne savez peut-être pas que j'en veux au coeur de Lisette, moi qui vous parle. Il est vrai qu'il m'est cruel, mais je ne veux pas que Bourguignon aille sur mes brisées."
+    },
+    {
+      "lineId": 112,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Oui, le prenez-vous sur ce ton-là, et moi, je veux que Bourguignon m'aime."
+    },
+    {
+      "lineId": 113,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Tu te fais tort de dire je veux, belle Lisette ; tu n'as pas besoin d'ordonner pour être servie."
+    },
+    {
+      "lineId": 114,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Mons_Bourguignon, vous avez pillé cette galanterie-là quelque part."
+    },
+    {
+      "lineId": 115,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Vous avez raison, Monsieur, c'est dans ses yeux que je l'ai prise."
+    },
+    {
+      "lineId": 116,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Tais-toi, c'est encore pis, je te défends d'avoir tant d'esprit."
+    },
+    {
+      "lineId": 117,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Il ne l'a pas à vos dépens, et s'il en trouve dans mes yeux, il n'a qu'à prendre."
+    },
+    {
+      "lineId": 118,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Mon fils, vous perdrez votre procès ; retirons-nous, Dorante va venir, allons le dire à ma fille ; et vous, Lisette, montrez à ce garçon l'appartement de son maître. Adieu, Bourguignon."
+    },
+    {
+      "lineId": 119,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Monsieur, vous me faites trop d'honneur."
+    },
+    {
+      "lineId": 120,
+      "type": "header",
+      "character": null,
+      "didascaly": "Silvia, Dorante.",
+      "content": "ACTE I — SCÈNE VII"
+    },
+    {
+      "lineId": 121,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part",
+      "content": "Ils se donnent la comédie, n'importe, mettons tout à profit ; ce garçon-ci n'est pas sot, et je ne plains pas la soubrette qui l'aura. Il va m'en conter, laissons-le dire, pourvu qu'il m'instruise."
+    },
+    {
+      "lineId": 122,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": "à part ; Haut.",
+      "content": "Cette fille-ci m'étonne, il n'y a point de femme au monde à qui sa physionomie ne fît honneur : lions connaissance avec elle.\nPuisque nous sommes dans le style amical et que nous avons abjuré les façons, dis-moi, Lisette, ta maîtresse te vaut-elle ? Elle est bien hardie d'oser avoir une femme de chambre comme toi."
+    },
+    {
+      "lineId": 123,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Bourguignon, cette question-là m'annonce que, suivant la coutume, tu arrives avec l'intention de me dire des douceurs, n'est-il pas vrai ?"
+    },
+    {
+      "lineId": 124,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ma foi, je n'étais pas venu dans ce dessein-là, je te l'avoue ; tout valet que je suis, je n'ai jamais eu de grandes liaisons avec les soubrettes, je n'aime pas l'esprit domestique ; mais à ton égard c'est une autre affaire ; comment donc, tu me soumets, je suis presque timide, ma familiarité n'oserait s'apprivoiser avec toi, j'ai toujours envie d'ôter mon chapeau de dessus ma tête, et quand je te tutoie, il me semble que je jure ; enfin j'ai un penchant à te traiter avec des respects qui te feraient rire. Quelle espèce de suivante es-tu donc avec ton air de princesse ?"
+    },
+    {
+      "lineId": 125,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Tiens, tout ce que tu dis avoir senti en me voyant est précisément l'histoire de tous les valets qui m'ont vue."
+    },
+    {
+      "lineId": 126,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ma foi, je ne serais pas surpris quand ce serait aussi l'histoire de tous les maîtres."
+    },
+    {
+      "lineId": 127,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Le trait est joli assurément ; mais je te le répète encore, je ne suis point faite aux cajoleries de ceux dont la garde-robe ressemble à la tienne."
+    },
+    {
+      "lineId": 128,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "C'est-à-dire que ma parure ne te plaît pas ?"
+    },
+    {
+      "lineId": 129,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Non, Bourguignon ; laissons là l'amour, et soyons bons amis."
+    },
+    {
+      "lineId": 130,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Rien que cela ? Ton petit traité n'est composé que de deux clauses impossibles."
+    },
+    {
+      "lineId": 131,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part ; Haut.",
+      "content": "Quel homme pour un valet !\nIl faut pourtant qu'il s'exécute ; on m'a prédit que je n'épouserais jamais qu'un homme de condition, et j'ai juré depuis de n'en écouter jamais d'autres."
+    },
+    {
+      "lineId": 132,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Parbleu, cela est plaisant, ce que tu as juré pour homme, je l'ai juré pour femme, moi, j'ai fait serment de n'aimer sérieusement qu'une fille de condition."
+    },
+    {
+      "lineId": 133,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Ne t'écarte donc pas de ton projet."
+    },
+    {
+      "lineId": 134,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Je ne m'en écarte peut-être pas tant que nous le croyons, tu as l'air bien distingué, et l'on est quelquefois fille de condition sans le savoir."
+    },
+    {
+      "lineId": 135,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Ah, ah, ah, je te remercierais de ton éloge, si ma mère n'en faisait pas les frais."
+    },
+    {
+      "lineId": 136,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Eh bien, venge-t'en sur la mienne, si tu me trouves assez bonne mine pour cela."
+    },
+    {
+      "lineId": 137,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part ; Haut.",
+      "content": "Il le mériterait.\nMais ce n'est pas là de quoi il est question ; trêve de badinage, c'est un homme de condition qui m'est prédit pour époux, et je n'en rabattrai rien."
+    },
+    {
+      "lineId": 138,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Parbleu, si j'étais tel, la prédiction me menacerait, j'aurais peur de la vérifier, je n'ai point de foi à l'astrologie, mais j'en ai beaucoup à ton visage."
+    },
+    {
+      "lineId": 139,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part ; Haut.",
+      "content": "Il ne tarit point...\nFiniras-tu, que t'importe la prédiction puisqu'elle t'exclut ?"
+    },
+    {
+      "lineId": 140,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Elle n'a pas prédit que je ne t'aimerais point."
+    },
+    {
+      "lineId": 141,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Non, mais elle a dit que tu n'y gagnerais rien, et moi je te le confirme."
+    },
+    {
+      "lineId": 142,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Tu fais fort bien, Lisette, cette fierté-là te va à merveille, et quoiqu'elle me fasse mon procès, je suis pourtant bien aise de te la voir ; je te l'ai souhaitée d'abord que je t'ai vue, il te fallait encore cette grâce-là, et je me console d'y perdre, parce que tu y gagnes."
+    },
+    {
+      "lineId": 143,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part ; Haut.",
+      "content": "Mais en vérité, voilà un garçon qui me surprend malgré que j'en aie...\nDis-moi, qui es-tu toi qui me parles ainsi ?"
+    },
+    {
+      "lineId": 144,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Le fils d'honnêtes gens qui n'étaient pas riches."
+    },
+    {
+      "lineId": 145,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Va, je te souhaite de bon coeur une meilleure situation que la tienne, et je voudrais pouvoir y contribuer ; la fortune a tort avec toi."
+    },
+    {
+      "lineId": 146,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ma foi, l'amour a plus de tort qu'elle, j'aimerais mieux qu'il me fût permis de te demander ton coeur, que d'avoir tous les biens du monde."
+    },
+    {
+      "lineId": 147,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part ; Haut.",
+      "content": "Nous voilà grâce au ciel en conversation réglée.\nBourguignon, je ne saurais me fâcher des discours que tu me tiens ; mais je t'en prie, changeons d'entretien, venons à ton maître ; tu peux te passer de me parler d'amour, je pense ?"
+    },
+    {
+      "lineId": 148,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Tu pourrais bien te passer de m'en faire sentir, toi."
+    },
+    {
+      "lineId": 149,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Ahi, je me fâcherai, tu m'impatientes, encore une fois laisse là ton amour."
+    },
+    {
+      "lineId": 150,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Quitte donc ta figure."
+    },
+    {
+      "lineId": 151,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part ; Haut. ; À part.",
+      "content": "À la fin, je crois qu'il m'amuse...\nEh bien, Bourguignon, tu ne veux donc pas finir, faudra-t-il que je te quitte ?\nJe devrais déjà l'avoir fait."
+    },
+    {
+      "lineId": 152,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Attends, Lisette, je voulais moi-même te parler d'autre chose ; mais je ne sais plus ce que c'est."
+    },
+    {
+      "lineId": 153,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "J'avais de mon côté quelque chose à te dire ; mais tu m'as fait perdre mes idées aussi, à moi."
+    },
+    {
+      "lineId": 154,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Je me rappelle de t'avoir demandé si ta maîtresse te valait."
+    },
+    {
+      "lineId": 155,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Tu reviens à ton chemin par un détour, adieu."
+    },
+    {
+      "lineId": 156,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Eh non, te dis-je, Lisette, il ne s'agit ici que de mon maître."
+    },
+    {
+      "lineId": 157,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Eh bien soit ! Je voulais te parler de lui aussi, et j'espère que tu voudras bien me dire confidemment ce qu'il est ; ton attachement pour lui m'en donne bonne opinion, il faut qu'il ait du mérite puisque tu le sers."
+    },
+    {
+      "lineId": 158,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Tu me permettras peut-être bien de te remercier de ce que tu me dis là ; par exemple ?"
+    },
+    {
+      "lineId": 159,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Veux-tu bien ne prendre pas garde à l'imprudence que j'ai eue de le dire ?"
+    },
+    {
+      "lineId": 160,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Voilà encore de ces réponses qui m'emportent ; fais comme tu voudras, je n'y résiste point, et je suis bien malheureux de me trouver arrêté par tout ce qu'il y a de plus aimable au monde."
+    },
+    {
+      "lineId": 161,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Et moi, je voudrais bien savoir comment il se fait que j'ai la bonté de t'écouter, car assurément, cela est singulier."
+    },
+    {
+      "lineId": 162,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Tu as raison, notre aventure est unique."
+    },
+    {
+      "lineId": 163,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part ; Haut.",
+      "content": "Malgré tout ce qu'il m'a dit, je ne suis point partie, je ne pars point, me voilà encore, et je réponds ! En vérité, cela passe la raillerie.\nAdieu."
+    },
+    {
+      "lineId": 164,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Achevons donc ce que nous voulions dire."
+    },
+    {
+      "lineId": 165,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Adieu, te dis-je, plus de quartier. Quand ton maître sera venu, je tâcherai en faveur de ma maîtresse de le connaître par moi-même, s'il en vaut la peine ; en attendant, tu vois cet appartement, c'est le vôtre."
+    },
+    {
+      "lineId": 166,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Tiens, voici mon maître."
+    },
+    {
+      "lineId": 167,
+      "type": "header",
+      "character": null,
+      "didascaly": "Dorante, Silvia, Arlequin.",
+      "content": "ACTE I — SCÈNE VIII"
+    },
+    {
+      "lineId": 168,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Ah, te voilà, Bourguignon ; mon porte-manteau et toi, avez-vous été bien reçus ici ?"
+    },
+    {
+      "lineId": 169,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Il n'était pas possible qu'on nous reçût mal, Monsieur."
+    },
+    {
+      "lineId": 170,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Un domestique là-bas m'a dit d'entrer ici, et qu'on allait avertir mon beau-père qui était avec ma femme."
+    },
+    {
+      "lineId": 171,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Vous voulez dire Monsieur Orgon et sa fille, sans doute, Monsieur ?"
+    },
+    {
+      "lineId": 172,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Eh oui, mon beau-père et ma femme, autant vaut ; je viens pour épouser, et ils m'attendent pour être mariés ; cela est convenu, il ne manque plus que la cérémonie, qui est une bagatelle."
+    },
+    {
+      "lineId": 173,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "C'est une bagatelle qui vaut bien la peine qu'on y pense."
+    },
+    {
+      "lineId": 174,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Oui, mais quand on y a pensé on n'y pense plus."
+    },
+    {
+      "lineId": 175,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "bas à Dorante",
+      "content": "Bourguignon, on est homme de mérite à bon marché chez vous, ce me semble ?"
+    },
+    {
+      "lineId": 176,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Que dites-vous là à mon valet, la belle ?"
+    },
+    {
+      "lineId": 177,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Rien, je lui dis seulement que je vais faire descendre Monsieur Orgon."
+    },
+    {
+      "lineId": 178,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Et pourquoi ne pas dire mon beau-père, comme moi ?"
+    },
+    {
+      "lineId": 179,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "C'est qu'il ne l'est pas encore."
+    },
+    {
+      "lineId": 180,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Elle a raison, Monsieur, le mariage n'est pas fait."
+    },
+    {
+      "lineId": 181,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Eh bien, me voilà pour le faire."
+    },
+    {
+      "lineId": 182,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Attendez donc qu'il soit fait."
+    },
+    {
+      "lineId": 183,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Pardi, voilà bien des façons pour un beau-père de la veille ou du lendemain."
+    },
+    {
+      "lineId": 184,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "En effet, quelle si grande différence y a-t-il entre être marié ou ne l'être pas ? Oui, Monsieur, nous avons tort, et je cours informer votre beau-père de votre arrivée."
+    },
+    {
+      "lineId": 185,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Et ma femme aussi, je vous prie ; mais avant que de partir, dites-moi une chose, vous qui êtes si jolie, n'êtes-vous pas la soubrette de l'hôtel ?"
+    },
+    {
+      "lineId": 186,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Vous l'avez dit."
+    },
+    {
+      "lineId": 187,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "C'est fort bien fait, je m'en réjouis : croyez-vous que je plaise ici, comment me trouvez-vous ?"
+    },
+    {
+      "lineId": 188,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Je vous trouve... plaisant."
+    },
+    {
+      "lineId": 189,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Bon, tant mieux, entretenez-vous dans ce sentiment-là, il pourra trouver sa place."
+    },
+    {
+      "lineId": 190,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Vous êtes bien modeste de vous en contenter, mais je vous quitte, il faut qu'on ait oublié d'avertir votre beau-père, car assurément il serait venu, et j'y vais."
+    },
+    {
+      "lineId": 191,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Dites-lui que je l'attends avec affection."
+    },
+    {
+      "lineId": 192,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part",
+      "content": "Que le sort est bizarre ! Aucun de ces deux hommes n'est à sa place."
+    },
+    {
+      "lineId": 193,
+      "type": "header",
+      "character": null,
+      "didascaly": "Dorante, Arlequin.",
+      "content": "ACTE I — SCÈNE IX"
+    },
+    {
+      "lineId": 194,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Eh bien, Monsieur, mon commencement va bien ; je plais déjà à la soubrette."
+    },
+    {
+      "lineId": 195,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Butor que tu es !"
+    },
+    {
+      "lineId": 196,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Pourquoi donc, mon entrée est si gentille !"
+    },
+    {
+      "lineId": 197,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Tu m'avais tant promis de laisser là tes façons de parler sottes et triviales, je t'avais donné de si bonnes instructions, je ne t'avais recommandé que d'être sérieux. Va, je vois bien que je suis un étourdi de m'en être fié à toi."
+    },
+    {
+      "lineId": 198,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Je ferai encore mieux dans les suites, et puisque le sérieux n'est pas suffisant, je donnerai du mélancolique, je pleurerai, s'il le faut."
+    },
+    {
+      "lineId": 199,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Je ne sais plus où j'en suis ; cette aventure-ci m'étourdit : que faut-il que je fasse ?"
+    },
+    {
+      "lineId": 200,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Est-ce que la fille n'est pas plaisante ?"
+    },
+    {
+      "lineId": 201,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Tais-toi ; voici Monsieur Orgon qui vient."
+    },
+    {
+      "lineId": 202,
+      "type": "header",
+      "character": null,
+      "didascaly": "Monsieur Orgon, Dorante, Arlequin.",
+      "content": "ACTE I — SCÈNE X"
+    },
+    {
+      "lineId": 203,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Mon cher Monsieur, je vous demande mille pardons de vous avoir fait attendre ; mais ce n'est que de cet instant que j'apprends que vous êtes ici."
+    },
+    {
+      "lineId": 204,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Monsieur, mille pardons, c'est beaucoup trop et il n'en faut qu'un quand on n'a fait qu'une faute ; au surplus, tous mes pardons sont à votre service."
+    },
+    {
+      "lineId": 205,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Je tâcherai de n'en avoir pas besoin."
+    },
+    {
+      "lineId": 206,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Vous êtes le maître, et moi votre serviteur."
+    },
+    {
+      "lineId": 207,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Je suis, je vous assure, charmé de vous voir, et je vous attendais avec impatience."
+    },
+    {
+      "lineId": 208,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Je serais d'abord venu ici avec Bourguignon ; mais quand on arrive de voyage, vous savez qu'on est si mal bâti, et j'étais bien aise de me présenter dans un état plus ragoûtant."
+    },
+    {
+      "lineId": 209,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Vous y avez fort bien réussi ; ma fille s'habille, elle a été un peu indisposée ; en attendant qu'elle descende, voulez-vous vous rafraîchir ?"
+    },
+    {
+      "lineId": 210,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Oh ! Je n'ai jamais refusé de trinquer avec personne."
+    },
+    {
+      "lineId": 211,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Bourguignon, ayez soin de vous, mon garçon."
+    },
+    {
+      "lineId": 212,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Le gaillard est gourmet, il boira du meilleur."
+    },
+    {
+      "lineId": 213,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Qu'il ne l'épargne pas."
+    },
+    {
+      "lineId": 214,
+      "type": "header",
+      "character": null,
+      "didascaly": "Lisette, Monsieur Orgon.",
+      "content": "ACTE II — SCÈNE PREMIÈRE"
+    },
+    {
+      "lineId": 215,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Eh bien, que me veux-tu, Lisette ?"
+    },
+    {
+      "lineId": 216,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "J'ai à vous entretenir un moment."
+    },
+    {
+      "lineId": 217,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "De quoi s'agit-il ?"
+    },
+    {
+      "lineId": 218,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "De vous dire l'état où sont les choses, parce qu'il est important que vous en soyez éclairci, afin que vous n'ayez point à vous plaindre de moi."
+    },
+    {
+      "lineId": 219,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Ceci est donc bien sérieux ?"
+    },
+    {
+      "lineId": 220,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Oui, très sérieux. Vous avez consenti au déguisement de Mademoiselle Silvia, moi-même je l'ai trouvé d'abord sans conséquence, mais je me suis trompée."
+    },
+    {
+      "lineId": 221,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Et de quelle conséquence est-il donc ?"
+    },
+    {
+      "lineId": 222,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Monsieur, on a de la peine à se louer soi-même, mais malgré toutes les règles de la modestie, il faut pourtant que je vous dise que si vous ne mettez ordre à ce qui arrive, votre prétendu gendre n'aura plus de coeur à donner à Mademoiselle votre fille ; il est temps qu'elle se déclare, cela presse, car un jour plus tard, je n'en réponds plus."
+    },
+    {
+      "lineId": 223,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Eh ! D'où vient qu'il ne voudra plus de ma fille, quand il la connaîtra, te défies-tu de ses charmes ?"
+    },
+    {
+      "lineId": 224,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Non ; mais vous ne vous méfiez pas assez des miens, je vous avertis qu'ils vont leur train, et que je ne vous conseille pas de les laisser faire."
+    },
+    {
+      "lineId": 225,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": "Il rit.",
+      "content": "Je vous en fais mes compliments, Lisette.\nAh, ah, ah !"
+    },
+    {
+      "lineId": 226,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Nous y voilà ; vous plaisantez, Monsieur, vous vous moquez de moi, j'en suis fâchée, car vous y serez pris."
+    },
+    {
+      "lineId": 227,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Ne t'en embarrasse pas, Lisette, va ton chemin."
+    },
+    {
+      "lineId": 228,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Je vous le répète encore, le coeur de Dorante va bien vite ; tenez, actuellement je lui plais beaucoup, ce soir il m'aimera, il m'adorera demain ; je ne le mérite pas, il est de mauvais goût, vous en direz ce qu'il vous plaira ; mais cela ne laissera pas que d'être ; voyez-vous, demain je me garantis adorée."
+    },
+    {
+      "lineId": 229,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Eh bien, que vous importe : s'il vous aime tant, qu'il vous épouse."
+    },
+    {
+      "lineId": 230,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Quoi ! Vous ne l'en empêcheriez pas ?"
+    },
+    {
+      "lineId": 231,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Non, d'homme d'honneur, si tu le mènes jusque-là."
+    },
+    {
+      "lineId": 232,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Monsieur, prenez-y garde, jusqu'ici je n'ai pas aidé à mes appas, je les ai laissé faire tout seuls ; j'ai ménagé sa tête : si je m'en mêle, je la renverse, il n'y aura plus de remède."
+    },
+    {
+      "lineId": 233,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Renverse, ravage, brûle, enfin épouse, je te le permets si tu le peux."
+    },
+    {
+      "lineId": 234,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Sur ce pied-là je compte ma fortune faite."
+    },
+    {
+      "lineId": 235,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Mais, dis-moi, ma fille t'a-t-elle parlé, que pense-t-elle de son prétendu ?"
+    },
+    {
+      "lineId": 236,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Nous n'avons encore guère trouvé le moment de nous parler, car ce prétendu m'obsède ; mais à vue de pays, je ne la crois pas contente, je la trouve triste, rêveuse, et je m'attends bien qu'elle me priera de le rebuter."
+    },
+    {
+      "lineId": 237,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Et moi, je te le défends ; j'évite de m'expliquer avec elle, j'ai mes raisons pour faire durer ce déguisement ; je veux qu'elle examine son futur plus à loisir. Mais le valet, comment se gouverne-t-il ? Ne se mêle-t-il pas d'aimer ma fille ?"
+    },
+    {
+      "lineId": 238,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "C'est un original, j'ai remarqué qu'il fait l'homme de conséquence avec elle, parce qu'il est bien fait ; il la regarde et soupire."
+    },
+    {
+      "lineId": 239,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Et cela la fâche ?"
+    },
+    {
+      "lineId": 240,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Mais... Elle rougit."
+    },
+    {
+      "lineId": 241,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Bon, tu te trompes ; les regards d'un valet ne l'embarrassent pas jusque-là."
+    },
+    {
+      "lineId": 242,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Monsieur, elle rougit."
+    },
+    {
+      "lineId": 243,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "C'est donc d'indignation."
+    },
+    {
+      "lineId": 244,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "À la bonne heure."
+    },
+    {
+      "lineId": 245,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "En bien, quand tu lui parleras, dis-lui que tu soupçonnes ce valet de la prévenir contre son maître ; et si elle se fâche, ne t'en inquiète point, ce sont mes affaires. Mais voici Dorante qui te cherche apparemment."
+    },
+    {
+      "lineId": 246,
+      "type": "header",
+      "character": null,
+      "didascaly": "Lisette, Arlequin, Monsieur Orgon.",
+      "content": "ACTE II — SCÈNE II"
+    },
+    {
+      "lineId": 247,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Ah, je vous retrouve, merveilleuse dame, je vous demandais à tout le monde ; serviteur, cher beau-père, ou peu s'en faut."
+    },
+    {
+      "lineId": 248,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Serviteur : Adieu, mes enfants, je vous laisse ensemble ; il est bon que vous vous aimiez un peu avant que de vous marier."
+    },
+    {
+      "lineId": 249,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Je ferais bien ces deux besognes-là à la fois, moi."
+    },
+    {
+      "lineId": 250,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Point d'impatience, adieu."
+    },
+    {
+      "lineId": 251,
+      "type": "header",
+      "character": null,
+      "didascaly": "Lisette, Arlequin.",
+      "content": "ACTE II — SCÈNE III"
+    },
+    {
+      "lineId": 252,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Madame, il dit que je ne m'impatiente pas ; il en parle bien à son aise ; le bonhomme."
+    },
+    {
+      "lineId": 253,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "J'ai de la peine à croire qu'il vous en coûte tant d'attendre, Monsieur, c'est par galanterie que vous faites l'impatient, à peine êtes-vous arrivé ! Votre amour ne saurait être bien fort, ce n'est tout au plus qu'un amour naissant."
+    },
+    {
+      "lineId": 254,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Vous vous trompez, prodige de nos jours, un amour de votre façon ne reste pas longtemps au berceau ; votre premier coup d'oeil a fait naître le mien, le second lui a donné des forces et le troisième l'a rendu grand garçon ; tâchons de l'établir au plus vite, ayez soin de lui puisque vous êtes sa mère."
+    },
+    {
+      "lineId": 255,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Trouvez-vous qu'on le maltraite, est-il si abandonné ?"
+    },
+    {
+      "lineId": 256,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "En attendant qu'il soit pourvu, donnez-lui seulement votre belle main blanche, pour l'amuser un peu."
+    },
+    {
+      "lineId": 257,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Tenez donc, petit importun, puisqu'on ne saurait avoir la paix qu'en vous amusant."
+    },
+    {
+      "lineId": 258,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": "lui baisant la main",
+      "content": "Cher joujou de mon âme ! Cela me réjouit comme du vin délicieux, quel dommage de n'en avoir que roquille !"
+    },
+    {
+      "lineId": 259,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Allons, arrêtez-vous, vous êtes trop avide."
+    },
+    {
+      "lineId": 260,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Je ne demande qu'à me soutenir en attendant que je vive."
+    },
+    {
+      "lineId": 261,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Ne faut-il pas avoir de la raison ?"
+    },
+    {
+      "lineId": 262,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "De la raison ! Hélas, je l'ai perdue, vos beaux yeux sont les filous qui me l'ont volée."
+    },
+    {
+      "lineId": 263,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Mais est-il possible que vous m'aimiez tant ? Je ne saurais me le persuader."
+    },
+    {
+      "lineId": 264,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Je ne me soucie pas de ce qui est possible, moi ; mais je vous aime comme un perdu, et vous verrez bien dans votre miroir que cela est juste..."
+    },
+    {
+      "lineId": 265,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Mon miroir ne servirait qu'à me rendre plus incrédule."
+    },
+    {
+      "lineId": 266,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Ah ! Mignonne, adorable, votre humilité ne serait donc qu'une hypocrite !"
+    },
+    {
+      "lineId": 267,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Quelqu'un vient à nous ; c'est votre valet."
+    },
+    {
+      "lineId": 268,
+      "type": "header",
+      "character": null,
+      "didascaly": "Dorante, Arlequin, Lisette.",
+      "content": "ACTE II — SCÈNE IV"
+    },
+    {
+      "lineId": 269,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Monsieur, pourrais-je vous entretenir un moment ?"
+    },
+    {
+      "lineId": 270,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Non : maudite soit la valetaille qui ne saurait nous laisser en repos !"
+    },
+    {
+      "lineId": 271,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Voyez ce qu'il vous veut, Monsieur."
+    },
+    {
+      "lineId": 272,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Je n'ai qu'un mot à vous dire."
+    },
+    {
+      "lineId": 273,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Madame, s'il en dit deux, son congé sera le troisième. Voyons ?"
+    },
+    {
+      "lineId": 274,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": "bas à Arlequin",
+      "content": "Viens donc, impertinent."
+    },
+    {
+      "lineId": 275,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": "bas à Dorante ; À Lisette.",
+      "content": "Ce sont des injures, et non pas des mots, cela...\nMa reine, excusez."
+    },
+    {
+      "lineId": 276,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Faites, faites."
+    },
+    {
+      "lineId": 277,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": "bas",
+      "content": "Débarrasse-moi de tout ceci, ne te livre point ; parais sérieux et rêveur, et même mécontent, entends-tu ?"
+    },
+    {
+      "lineId": 278,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Oui, mon ami, ne vous inquiétez pas, et retirez-vous."
+    },
+    {
+      "lineId": 279,
+      "type": "header",
+      "character": null,
+      "didascaly": "Arlequin, Lisette.",
+      "content": "ACTE II — SCÈNE V"
+    },
+    {
+      "lineId": 280,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Ah ! Madame, sans lui j'allais vous dire de belle choses, et je n'en trouverai plus que de communes à cette heure, hormis mon amour qui est extraordinaire. Mais à propos de mon amour, quand est-ce que le vôtre lui tiendra compagnie ?"
+    },
+    {
+      "lineId": 281,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Il faut espérer que cela viendra."
+    },
+    {
+      "lineId": 282,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Et croyez-vous que cela vienne ?"
+    },
+    {
+      "lineId": 283,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "La question est vive ; savez-vous bien que vous m'embarrassez ?"
+    },
+    {
+      "lineId": 284,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Que voulez-vous ? Je brûle, et je crie au feu."
+    },
+    {
+      "lineId": 285,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "S'il m'était permis de m'expliquer si vite..."
+    },
+    {
+      "lineId": 286,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Je suis du sentiment que vous le pouvez en conscience."
+    },
+    {
+      "lineId": 287,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "La retenue de mon sexe ne le veut pas."
+    },
+    {
+      "lineId": 288,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Ce n'est donc pas la retenue d'à présent qui donne bien d'autres permissions."
+    },
+    {
+      "lineId": 289,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Mais, que me demandez-vous ?"
+    },
+    {
+      "lineId": 290,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Dites-moi un petit brin que vous m'aimez ; tenez, je vous aime, moi, faites l'écho, répétez, Princesse."
+    },
+    {
+      "lineId": 291,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Quel insatiable ! Eh bien, Monsieur, je vous aime."
+    },
+    {
+      "lineId": 292,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Eh bien, Madame, je me meurs ; mon bonheur me confond, j'ai peur d'en courir les champs. Vous m'aimez, cela est admirable !"
+    },
+    {
+      "lineId": 293,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "J'aurais lieu à mon tour d'être étonnée de la promptitude de votre hommage ; peut-être m'aimerez-vous moins quand nous nous connaîtrons mieux."
+    },
+    {
+      "lineId": 294,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Ah, Madame, quand nous en serons là j'y perdrai beaucoup, il y aura bien à décompter."
+    },
+    {
+      "lineId": 295,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Vous me croyez plus de qualités que je n'en ai."
+    },
+    {
+      "lineId": 296,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Et vous, Madame, vous ne savez pas les miennes ; et je ne devrais vous parler qu'à genoux."
+    },
+    {
+      "lineId": 297,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Souvenez-vous qu'on n'est pas les maîtres de son sort."
+    },
+    {
+      "lineId": 298,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Les pères et mères font tout à leur tête."
+    },
+    {
+      "lineId": 299,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Pour moi, mon coeur vous aurait choisi, dans quelque état que vous eussiez été."
+    },
+    {
+      "lineId": 300,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Il a beau jeu pour me choisir encore."
+    },
+    {
+      "lineId": 301,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Puis-je me flatter que vous êtes de même à mon égard ?"
+    },
+    {
+      "lineId": 302,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Hélas, quand vous ne seriez que Perrette ou Margot, quand je vous aurais vue, le martinet à la main, descendre à la cave, vous auriez toujours été ma Princesse."
+    },
+    {
+      "lineId": 303,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Puissent de si beaux sentiments être durables !"
+    },
+    {
+      "lineId": 304,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Pour les fortifier de part et d'autre, jurons-nous de nous aimer toujours, en dépit de toutes les fautes d'orthographe que vous aurez faites sur mon compte."
+    },
+    {
+      "lineId": 305,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "J'ai plus d'intérêt à ce serment-là que vous, et je le fais de tout mon coeur."
+    },
+    {
+      "lineId": 306,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": "se met à genoux",
+      "content": "Votre bonté m'éblouit, et je me prosterne devant elle."
+    },
+    {
+      "lineId": 307,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Arrêtez-vous, je ne saurais vous souffrir dans cette posture-là, je serais ridicule de vous y laisser ; levez-vous. Voilà encore quelqu'un."
+    },
+    {
+      "lineId": 308,
+      "type": "header",
+      "character": null,
+      "didascaly": "Lisette, Arlequin, Silvia.",
+      "content": "ACTE II — SCÈNE VI"
+    },
+    {
+      "lineId": 309,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Que voulez-vous, Lisette ?"
+    },
+    {
+      "lineId": 310,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "J'aurais à vous parler, Madame."
+    },
+    {
+      "lineId": 311,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Ne voilà-t-il pas ! Hé, ma mie revenez dans un quart d'heure, allez, les femmes de chambre de mon pays n'entrent point qu'on ne les appelle."
+    },
+    {
+      "lineId": 312,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Monsieur, il faut que je parle à Madame."
+    },
+    {
+      "lineId": 313,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Mais voyez l'opiniâtre soubrette ! Reine de ma vie, renvoyez-la. Retournez-vous-en, ma fille. Nous avons ordre de nous aimer avant qu'on nous marie, n'interrompez point nos fonctions."
+    },
+    {
+      "lineId": 314,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Ne pouvez-vous pas revenir dans un moment, Lisette ?"
+    },
+    {
+      "lineId": 315,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Mais, Madame..."
+    },
+    {
+      "lineId": 316,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Mais ! ce mais-là n'est bon qu'à me donner la fièvre."
+    },
+    {
+      "lineId": 317,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part les premiers mots",
+      "content": "Ah le vilain homme ! Madame, je vous assure que cela est pressé."
+    },
+    {
+      "lineId": 318,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Permettez donc que je m'en défasse, Monsieur."
+    },
+    {
+      "lineId": 319,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Puisque le diable le veut, et elle aussi... Patience... Je me promènerai en attendant qu'elle ait fait. Ah, les sottes gens que nos gens !"
+    },
+    {
+      "lineId": 320,
+      "type": "header",
+      "character": null,
+      "didascaly": "Silvia, Lisette.",
+      "content": "ACTE II — SCÈNE VII"
+    },
+    {
+      "lineId": 321,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Je vous trouve admirable de ne pas le renvoyer tout d'un coup, et de me faire essuyer les brutalités de cet animal-là."
+    },
+    {
+      "lineId": 322,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Pardi, Madame, je ne puis pas jouer deux rôles à la fois ; il faut que je paraisse, ou la maîtresse, ou la suivante, que j'obéisse ou que j'ordonne."
+    },
+    {
+      "lineId": 323,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Fort bien ; mais puisqu'il n'y est plus, écoutez-moi comme votre maîtresse : vous voyez bien que cet homme-là ne me convient point."
+    },
+    {
+      "lineId": 324,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Vous n'avez pas eu le temps de l'examiner beaucoup."
+    },
+    {
+      "lineId": 325,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Êtes-vous folle avec votre examen ? Est-il nécessaire de le voir deux fois pour juger du peu de convenance ? En un mot, je n'en veux point. Apparemment que mon père n'approuve pas la répugnance qu'il me voit, car il me fuit, et ne me dit mot ; dans cette conjoncture, c'est à vous à me tirer tout doucement d'affaire, en témoignant adroitement à ce jeune homme que vous n'êtes pas dans le goût de l'épouser."
+    },
+    {
+      "lineId": 326,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Je ne saurais, Madame."
+    },
+    {
+      "lineId": 327,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Vous ne sauriez ! Et qu'est-ce qui vous en empêche ?"
+    },
+    {
+      "lineId": 328,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Monsieur Orgon me l'a défendu."
+    },
+    {
+      "lineId": 329,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Il vous l'a défendu ! Mais je ne reconnais point mon père à ce procédé-là."
+    },
+    {
+      "lineId": 330,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Positivement défendu."
+    },
+    {
+      "lineId": 331,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Eh bien, je vous charge de lui dire mes dégoûts, et de l'assurer qu'ils sont invincibles ; je ne saurais me persuader qu'après cela il veuille pousser les choses plus loin."
+    },
+    {
+      "lineId": 332,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Mais, Madame, le futur, qu'a-t-il donc de si désagréable, de si rebutant ?"
+    },
+    {
+      "lineId": 333,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Il me déplaît, vous dis-je, et votre peu de zèle aussi."
+    },
+    {
+      "lineId": 334,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Donnez-vous le temps de voir ce qu'il est, voilà tout ce qu'on vous demande."
+    },
+    {
+      "lineId": 335,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Je le hais assez sans prendre du temps pour le haïr davantage."
+    },
+    {
+      "lineId": 336,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Son valet qui fait l'important ne vous aurait-il point gâté l'esprit sur son compte ?"
+    },
+    {
+      "lineId": 337,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Hum, la sotte ! Son valet a bien affaire ici !"
+    },
+    {
+      "lineId": 338,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "C'est que je me méfie de lui, car il est raisonneur."
+    },
+    {
+      "lineId": 339,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Finissez vos portraits, on n'en a que faire ; j'ai soin que ce valet me parle peu, et dans le peu qu'il m'a dit, il ne m'a jamais rien dit que de très sage."
+    },
+    {
+      "lineId": 340,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Je crois qu'il est homme à vous avoir conté des histoires maladroites, pour faire briller son bel esprit."
+    },
+    {
+      "lineId": 341,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Mon déguisement ne m'expose-t-il pas à m'entendre dire de jolies choses ! À qui en avez-vous ? D'où vous vient la manie d'imputer à ce garçon une répugnance à laquelle il n'a point de part ? Car enfin, vous m'obligez à le justifier ; il n'est pas question de le brouiller avec son maître, ni d'en faire un fourbe, pour me faire, moi, une imbécile qui écoute ses histoires."
+    },
+    {
+      "lineId": 342,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Oh, Madame, dès que vous le défendez sur ce ton-là, et que cela va jusqu'à vous fâcher, je n'ai plus rien à dire."
+    },
+    {
+      "lineId": 343,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Dès que je le défends sur ce ton-là ! Qu'est-ce que c'est que le ton dont vous dites cela vous-même ? Qu'entendez-vous par ce discours, que se passe-t-il dans votre esprit ?"
+    },
+    {
+      "lineId": 344,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Je dis, Madame, que je ne vous ai jamais vue comme vous êtes, et que je ne conçois rien à votre aigreur. Eh bien, si ce valet n'a rien dit, à la bonne heure, il ne faut pas vous emporter pour le justifier, je vous crois, voilà qui est fini, je ne m'oppose pas à la bonne opinion que vous en avez, moi."
+    },
+    {
+      "lineId": 345,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Voyez-vous le mauvais esprit, comme elle tourne les choses ! Je me sens dans une indignation... Qui... Va jusqu'aux larmes."
+    },
+    {
+      "lineId": 346,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "En quoi donc, Madame ? Quelle finesse entendez-vous à ce que je dis ?"
+    },
+    {
+      "lineId": 347,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Moi, j'y entends finesse ! Moi, je vous querelle pour lui ! J'ai bonne opinion de lui ! Vous me manquez de respect jusque-là ! Bonne opinion, juste ciel ! Bonne opinion ! Que faut-il que je réponde à cela ? Qu'est-ce que cela veut dire, à qui parlez-vous ? Qui est-ce qui est à l'abri de ce qui m'arrive, où en sommes-nous ?"
+    },
+    {
+      "lineId": 348,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Je n'en sais rien, mais je ne reviendrai de longtemps de la surprise où vous me jetez."
+    },
+    {
+      "lineId": 349,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Elle a des façons de parler qui me mettent hors de moi ; retirez-vous, vous m'êtes insupportable, laissez-moi, je prendrai d'autres mesures."
+    },
+    {
+      "lineId": 350,
+      "type": "header",
+      "character": null,
+      "didascaly": null,
+      "content": "ACTE II — SCÈNE VIII"
+    },
+    {
+      "lineId": 351,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Je frissonne encore de ce que je lui ai entendu dire ; avec quelle impudence les domestiques ne nous traitent-ils pas dans leur esprit ? Comme ces gens-là vous dégradent ! Je ne saurais m'en remettre, je n'oserais songer aux termes dont elle s'est servie, ils me font toujours peur. Il s'agit d'un valet : ah l'étrange chose ! Écartons l'idée dont cette insolente est venue me noircir l'imagination. Voici Bourguignon, voilà cet objet en question pour lequel je m'emporte ; mais ce n'est pas sa faute, le pauvre garçon, et je ne dois pas m'en prendre à lui."
+    },
+    {
+      "lineId": 352,
+      "type": "header",
+      "character": null,
+      "didascaly": "Dorante, Silvia.",
+      "content": "ACTE II — SCÈNE IX"
+    },
+    {
+      "lineId": 353,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Lisette, quelque éloignement que tu aies pour moi, je suis forcé de te parler, je crois que j'ai à me plaindre de toi."
+    },
+    {
+      "lineId": 354,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Bourguignon, ne nous tutoyons plus, je t'en prie."
+    },
+    {
+      "lineId": 355,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Comme tu voudras."
+    },
+    {
+      "lineId": 356,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Tu n'en fais pourtant rien."
+    },
+    {
+      "lineId": 357,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ni toi non plus, tu me dis : je t'en prie."
+    },
+    {
+      "lineId": 358,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "C'est que cela m'est échappé."
+    },
+    {
+      "lineId": 359,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Eh bien, crois-moi, parlons comme nous pourrons ; ce n'est pas la peine de nous gêner pour le peu de temps que nous avons à nous voir."
+    },
+    {
+      "lineId": 360,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Est-ce que ton maître s'en va ? Il n'y aurait pas grande perte."
+    },
+    {
+      "lineId": 361,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ni à moi non plus, n'est-il pas vrai ? J'achève ta pensée."
+    },
+    {
+      "lineId": 362,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Je l'achèverais bien moi-même si j'en avais envie : mais je ne songe pas à toi."
+    },
+    {
+      "lineId": 363,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Et moi, je ne te perds point de vue."
+    },
+    {
+      "lineId": 364,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Tiens, Bourguignon, une bonne fois pour toutes, demeure, va-t'en, reviens, tout cela doit m'être indifférent, et me l'est en effet, je ne te veux ni bien ni mal, je ne te hais, ni ne t'aime, ni ne t'aimerai, à moins que l'esprit ne me tourne. Voilà mes dispositions, ma raison ne m'en permet point d'autres, et je devrais me dispenser de te le dire."
+    },
+    {
+      "lineId": 365,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Mon malheur est inconcevable, tu m'ôtes peut-être tout le repos de ma vie."
+    },
+    {
+      "lineId": 366,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Quelle fantaisie il s'est allé mettre dans l'esprit ! Il me fait de la peine : reviens à toi ; tu me parles, je te réponds, c'est beaucoup, c'est trop même, tu peux m'en croire, et si tu étais instruit, en vérité, tu serais content de moi, tu me trouverais d'une bonté sans exemple, d'une bonté que je blâmerais dans une autre. Je ne me la reproche pourtant pas, le fond de mon coeur me rassure, ce que je fais est louable, c'est par générosité que je te parle ; mais il ne faut pas que cela dure, ces générosités-là ne sont bonnes qu'en passant, et je ne suis pas faite pour me rassurer toujours sur l'innocence de mes intentions ; à la fin, cela ne ressemblerait plus à rien. Ainsi finissons, Bourguignon ; finissons je t'en prie ; qu'est-ce que cela signifie ? C'est se moquer, allons, qu'il n'en soit plus parlé."
+    },
+    {
+      "lineId": 367,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ah, ma chère Lisette, que je souffre !"
+    },
+    {
+      "lineId": 368,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Venons à ce que tu voulais me dire ; tu te plaignais de moi quand tu es entré, de quoi était-il question ?"
+    },
+    {
+      "lineId": 369,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "De rien, d'une bagatelle, j'avais envie de te voir, et je crois que je n'ai pris qu'un prétexte."
+    },
+    {
+      "lineId": 370,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part",
+      "content": "Que dire à cela ? Quand je m'en fâcherais, il n'en serait ni plus ni moins."
+    },
+    {
+      "lineId": 371,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ta maîtresse en partant a paru m'accuser de t'avoir parlé au désavantage de mon maître."
+    },
+    {
+      "lineId": 372,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Elle se l'imagine, et si elle t'en parle encore, tu peux nier hardiment, je me charge du reste."
+    },
+    {
+      "lineId": 373,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Eh, ce n'est pas cela qui m'occupe !"
+    },
+    {
+      "lineId": 374,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Si tu n'as que cela à me dire, nous n'avons plus que faire ensemble."
+    },
+    {
+      "lineId": 375,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Laisse-moi du moins le plaisir de te voir."
+    },
+    {
+      "lineId": 376,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Le beau motif qu'il me fournit là ! J'amuserai la passion de Bourguignon ! Le souvenir de tout ceci me fera bien rire un jour."
+    },
+    {
+      "lineId": 377,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Tu me railles, tu as raison, je ne sais ce que je dis, ni ce que je te demande. Adieu."
+    },
+    {
+      "lineId": 378,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Adieu, tu prends le bon parti... Mais, à propos de tes adieux, il me reste encore une chose à savoir : vous partez, m'as-tu dit, cela est-il sérieux ?"
+    },
+    {
+      "lineId": 379,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Pour moi, il faut que je parte, ou que la tête me tourne."
+    },
+    {
+      "lineId": 380,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Je ne t'arrêtais pas pour cette réponse-là, par exemple."
+    },
+    {
+      "lineId": 381,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Et je n'ai fait qu'une faute, c'est de n'être pas parti dès que je t'ai vue."
+    },
+    {
+      "lineId": 382,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part",
+      "content": "J'ai besoin à tout moment d'oublier que je l'écoute."
+    },
+    {
+      "lineId": 383,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Si tu savais, Lisette, l'état où je me trouve..."
+    },
+    {
+      "lineId": 384,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Oh, il n'est pas si curieux à savoir que le mien, je t'en assure."
+    },
+    {
+      "lineId": 385,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Que peux-tu me reprocher ? Je ne me propose pas de te rendre sensible."
+    },
+    {
+      "lineId": 386,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Il ne faudrait pas s'y fier."
+    },
+    {
+      "lineId": 387,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Et que pourrais-je espérer en tâchant de me faire aimer ? Hélas ! Quand même j'aurais ton coeur..."
+    },
+    {
+      "lineId": 388,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Que le ciel m'en préserve ! Quand tu l'aurais, tu ne le saurais pas, et je ferais si bien que je ne le saurais pas moi-même : tenez, quelle idée il lui vient là !"
+    },
+    {
+      "lineId": 389,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Il est donc bien vrai que tu ne me hais, ni ne m'aimes, ni ne m'aimeras ?"
+    },
+    {
+      "lineId": 390,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Sans difficulté."
+    },
+    {
+      "lineId": 391,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Sans difficulté ! Qu'ai-je donc de si affreux ?"
+    },
+    {
+      "lineId": 392,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Rien, ce n'est pas là ce qui te nuit."
+    },
+    {
+      "lineId": 393,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Eh bien, chère Lisette, dis-le-moi cent fois, que tu ne m'aimeras point."
+    },
+    {
+      "lineId": 394,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Oh, je te l'ai assez dit, tâche de me croire."
+    },
+    {
+      "lineId": 395,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": "Il se jette à genoux. Dans ce moment, Monsieur Orgon et Mario entrent et ne disent mot.",
+      "content": "Il faut que je le croie ! Désespère une passion dangereuse, sauve-moi des effets que j'en crains ; tu ne me hais, ni ne m'aimes, ni ne m'aimeras ! accable mon coeur de cette certitude-là. J'agis de bonne foi, donne-moi du secours contre moi-même, il m'est nécessaire, je te le demande à genoux."
+    },
+    {
+      "lineId": 396,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Ah, nous y voilà ! Il ne manquait plus que cette façon-là à mon aventure ; que je suis malheureuse ! C'est ma facilité qui le place là ; lève-toi donc. Bourguignon, je t'en conjure ; il peut venir quelqu'un. Je dirai ce qu'il te plaira, que me veux-tu ? Je ne te hais point, lève-toi, je t'aimerais si je pouvais, tu ne me déplais point, cela doit te suffire."
+    },
+    {
+      "lineId": 397,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Quoi ! Lisette, si je n'étais pas ce que je suis, si j'étais riche, d'une condition honnête, et que je t'aimasse autant que je t'aime, ton coeur n'aurait point de répugnance pour moi ?"
+    },
+    {
+      "lineId": 398,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Assurément."
+    },
+    {
+      "lineId": 399,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Tu ne me haïrais pas, tu me souffrirais ?"
+    },
+    {
+      "lineId": 400,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Volontiers, mais lève-toi."
+    },
+    {
+      "lineId": 401,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Tu parais le dire sérieusement ; et si cela est, ma raison est perdue."
+    },
+    {
+      "lineId": 402,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Je dis ce que tu veux, et tu ne te lèves point."
+    },
+    {
+      "lineId": 403,
+      "type": "header",
+      "character": null,
+      "didascaly": "Monsieur Orgon, Mario, Silvia, Dorante.",
+      "content": "ACTE II — SCÈNE X"
+    },
+    {
+      "lineId": 404,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "C'est bien dommage de vous interrompre, cela va à merveille, mes enfants, courage !"
+    },
+    {
+      "lineId": 405,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Je ne saurais empêcher ce garçon de se mettre à genoux, Monsieur, je ne suis pas en état de lui en imposer, je pense."
+    },
+    {
+      "lineId": 406,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Vous vous convenez parfaitement bien tous deux ; mais j'ai à te dire un mot, Lisette, et vous reprendrez votre conversation quand nous serons partis : vous le voulez bien, Bourguignon ?"
+    },
+    {
+      "lineId": 407,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Je me retire, Monsieur."
+    },
+    {
+      "lineId": 408,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Allez, et tâchez de parler de votre maître avec un peu plus de ménagement que vous ne faites."
+    },
+    {
+      "lineId": 409,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Moi, Monsieur !"
+    },
+    {
+      "lineId": 410,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Vous-même, Monsieur Bourguignon ; vous ne brillez pas trop dans le respect que vous avez pour votre maître, dit-on."
+    },
+    {
+      "lineId": 411,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Je ne sais ce qu'on veut dire."
+    },
+    {
+      "lineId": 412,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Adieu, adieu ; vous vous justifierez une autre fois."
+    },
+    {
+      "lineId": 413,
+      "type": "header",
+      "character": null,
+      "didascaly": "Silvia, Mario, Monsieur Orgon.",
+      "content": "ACTE II — SCÈNE XI"
+    },
+    {
+      "lineId": 414,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Eh, bien, Silvia, vous ne nous regardez pas, vous avez l'air tout embarrassé."
+    },
+    {
+      "lineId": 415,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Moi, mon père ! Et où serait le motif de mon embarras ? Je suis, grâce au ciel, comme à mon ordinaire ; je suis fâchée de vous dire que c'est une idée."
+    },
+    {
+      "lineId": 416,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Il y a quelque chose, ma soeur, il y a quelque chose."
+    },
+    {
+      "lineId": 417,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Quelque chose dans votre tête, à la bonne heure, mon frère ; mais, pour dans la mienne, il n'y a que l'étonnement de ce que vous dites."
+    },
+    {
+      "lineId": 418,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "C'est donc ce garçon qui vient de sortir qui t'inspire cette extrême antipathie que tu as pour son maître ?"
+    },
+    {
+      "lineId": 419,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Qui ? Le domestique de Dorante ?"
+    },
+    {
+      "lineId": 420,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Oui, le galant Bourguignon."
+    },
+    {
+      "lineId": 421,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Le galant Bourguignon, dont je ne savais pas l'épithète, ne me parle pas de lui."
+    },
+    {
+      "lineId": 422,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Cependant, on prétend que c'est lui qui le détruit auprès de toi, et c'est sur quoi j'étais bien aise de te parler."
+    },
+    {
+      "lineId": 423,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Ce n'est pas la peine, mon père, et personne au monde que son maître ne m'a donné l'aversion naturelle que j'ai pour lui."
+    },
+    {
+      "lineId": 424,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Ma foi, tu as beau dire, ma soeur, elle est trop forte pour être si naturelle, et quelqu'un y a aidé."
+    },
+    {
+      "lineId": 425,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "avec vivacité",
+      "content": "Avec quel air mystérieux vous me dites cela, mon frère ! Et qui est donc ce quelqu'un qui y a aidé ? Voyons."
+    },
+    {
+      "lineId": 426,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Dans quelle humeur es-tu, ma soeur, comme tu t'emportes !"
+    },
+    {
+      "lineId": 427,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "C'est que je suis bien lasse de mon personnage, et je me serais déjà démasquée si je n'avais pas craint de fâcher mon père."
+    },
+    {
+      "lineId": 428,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Gardez-vous-en bien, ma fille, je viens ici pour vous le recommander. Puisque j'ai eu la complaisance de vous permettre votre déguisement, il faut, s'il vous plaît, que vous ayez celle de suspendre votre jugement sur Dorante, et de voir si l'aversion qu'on vous a donnée pour lui est légitime."
+    },
+    {
+      "lineId": 429,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Vous ne m'écoutez donc point, mon père ! Je vous dis qu'on ne me l'a point donnée."
+    },
+    {
+      "lineId": 430,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Quoi ! Ce babillard qui vient de sortir ne t'a pas un peu dégoûtée de lui ?"
+    },
+    {
+      "lineId": 431,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "avec feu",
+      "content": "Que vos discours sont désobligeants ! M'a dégoûtée de lui, dégoûtée ! J'essuie des expressions bien étranges ; je n'entends plus que des choses inouïes, qu'un langage inconcevable ; j'ai l'air embarrassé, il y a quelque chose, et puis c'est le galant Bourguignon qui m'a dégoûtée, c'est tout ce qui vous plaira, mais je n'y entends rien."
+    },
+    {
+      "lineId": 432,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Pour le coup, c'est toi qui es étrange. À qui en as-tu donc ? D'où vient que tu es si fort sur_le_qui-vive, dans quelle idée nous soupçonnes-tu ?"
+    },
+    {
+      "lineId": 433,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Courage, mon frère, par quelle fatalité aujourd'hui ne pouvez-vous me dire un mot qui ne me choque ? Quel soupçon voulez-vous qui me vienne ? Avez-vous des visions ?"
+    },
+    {
+      "lineId": 434,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Il est vrai que tu es si agitée que je ne te reconnais point non plus. Ce sont apparemment ces mouvements-là qui sont cause que Lisette nous a parlé comme elle a fait ; elle accusait ce valet de ne t'avoir pas entretenue à l'avantage de son maître, et Madame, nous a-t-elle dit, l'a défendu contre moi avec tant de colère, que j'en suis encore toute surprise, et c'est sur ce mot de surprise que nous l'avons querellée ; mais ces gens-là ne savent pas la conséquence d'un mot."
+    },
+    {
+      "lineId": 435,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "L'impertinente ! Y a-t-il rien de plus haïssable que cette fille-là ? J'avoue que je me suis fâchée par un esprit de justice pour ce garçon."
+    },
+    {
+      "lineId": 436,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Je ne vois point de mal à cela."
+    },
+    {
+      "lineId": 437,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Y a-t-il rien de plus simple ? Quoi, parce que je suis équitable, que je veux qu'on ne nuise à personne, que je veux sauver un domestique du tort qu'on peut lui faire auprès de son maître, on dit que j'ai des emportements, des fureurs dont on est surprise : un moment après un mauvais esprit raisonne, il faut se fâcher, il faut la faire taire, et prendre mon parti contre elle à cause de la conséquence de ce qu'elle dit ? Mon parti ! J'ai donc besoin qu'on me défende, qu'on me justifie ? On peut donc mal interpréter ce que je fais ? Mais que fais-je ? De quoi m'accuse-t-on ? Instruisez-moi, je vous en conjure ; cela est-il sérieux, me joue-t-on, se moque-t-on de moi ? Je ne suis pas tranquille."
+    },
+    {
+      "lineId": 438,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Doucement donc."
+    },
+    {
+      "lineId": 439,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Non, Monsieur, il n'y a point de douceur qui tienne. Comment donc, des surprises, des conséquences ! Eh qu'on s'explique, que veut-on dire ? On accuse ce valet, et on a tort ; vous vous trompez tous, Lisette est une folle, il est innocent, et voilà qui est fini ; pourquoi donc m'en reparler encore ? Car je suis outrée !"
+    },
+    {
+      "lineId": 440,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Tu te retiens, ma fille, tu aurais grande envie de me quereller aussi ; mais faisons mieux, il n'y a que ce valet qui est suspect ici, Dorante n'a qu'à le chasser."
+    },
+    {
+      "lineId": 441,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Quel malheureux déguisement ! Surtout que Lisette ne m'approche pas, je la hais plus que Dorante."
+    },
+    {
+      "lineId": 442,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Tu la verras si tu veux, mais tu dois être charmée que ce garçon s'en aille, car il t'aime, et cela t'importune assurément."
+    },
+    {
+      "lineId": 443,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Je n'ai point à m'en plaindre, il me prend pour une suivante, et il me parle sur ce ton-là ; mais il ne me dit pas ce qu'il veut, j'y mets bon ordre."
+    },
+    {
+      "lineId": 444,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Tu n'en es pas tant la maîtresse que tu le dis bien."
+    },
+    {
+      "lineId": 445,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Ne l'avons-nous pas vu se mettre à genoux malgré toi ? N'as-tu pas été obligée, pour le faire lever, de lui dire qu'il ne te déplaisait pas ?."
+    },
+    {
+      "lineId": 446,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part",
+      "content": "J'étouffe."
+    },
+    {
+      "lineId": 447,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Encore a-t-il fallu, quand il t'a demandé si tu l'aimerais, que tu aies tendrement ajouté : volontiers, sans quoi il y serait encore."
+    },
+    {
+      "lineId": 448,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "L'heureuse apostille, mon frère ! Mais comme l'action m'a déplu, la répétition n'en est pas aimable. Ah çà, parlons sérieusement, quand finira la comédie que vous donnez sur mon compte ?"
+    },
+    {
+      "lineId": 449,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "La seule chose que j'exige de toi, ma fille, c'est de ne te déterminer à le refuser qu'avec connaissance de cause ; attends encore, tu me remercieras du délai que je demande, je t'en réponds."
+    },
+    {
+      "lineId": 450,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Tu épouseras Dorante, et même avec inclination, je te le prédis... Mais, mon père, je vous demande grâce pour le valet."
+    },
+    {
+      "lineId": 451,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Pourquoi grâce ? Et moi je veux qu'il sorte."
+    },
+    {
+      "lineId": 452,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Son maître en décidera, allons-nous-en."
+    },
+    {
+      "lineId": 453,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Adieu, adieu ma soeur, sans rancune."
+    },
+    {
+      "lineId": 454,
+      "type": "header",
+      "character": null,
+      "didascaly": "Silvia, seule ; Dorante, qui vient peu après.",
+      "content": "ACTE II — SCÈNE XII"
+    },
+    {
+      "lineId": 455,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Ah, que j'ai le coeur serré ! Je ne sais ce qui se mêle à l'embarras où je me trouve, toute cette aventure-ci m'afflige, je me défie de tous les visages, je ne suis contente de personne, je ne le suis pas de moi-même."
+    },
+    {
+      "lineId": 456,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ah, je te cherchais, Lisette."
+    },
+    {
+      "lineId": 457,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Ce n'était pas la peine de me trouver, car je te fuis, moi."
+    },
+    {
+      "lineId": 458,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": "l'empêchant de sortir",
+      "content": "Arrête donc, Lisette, j'ai à te parler pour la dernière fois, il s'agit d'une chose de conséquence qui regarde tes maîtres."
+    },
+    {
+      "lineId": 459,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Va la dire à eux-mêmes, je ne te vois jamais que tu ne me chagrines, laisse-moi."
+    },
+    {
+      "lineId": 460,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Je t'en offre autant ; mais écoute-moi, te dis-je, tu vas voir les choses bien changer de face, par ce que je te vais dire."
+    },
+    {
+      "lineId": 461,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Eh bien, parle donc, je t'écoute, puisqu'il est arrêté que ma complaisance pour toi sera éternelle."
+    },
+    {
+      "lineId": 462,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Me promets-tu le secret ?"
+    },
+    {
+      "lineId": 463,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Je n'ai jamais trahi personne."
+    },
+    {
+      "lineId": 464,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Tu ne dois la confidence que je vais te faire qu'à l'estime que j'ai pour toi."
+    },
+    {
+      "lineId": 465,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Je le crois ; mais tâche de m'estimer sans me le dire, car cela sent le prétexte."
+    },
+    {
+      "lineId": 466,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Tu te trompes, Lisette : tu m'as promis le secret, achevons. Tu m'as vu dans de grands mouvements, je n'ai pu me défendre de t'aimer."
+    },
+    {
+      "lineId": 467,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Nous y voilà ; je me défendrai bien de t'entendre, moi ; adieu."
+    },
+    {
+      "lineId": 468,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Reste, ce n'est plus Bourguignon qui te parle."
+    },
+    {
+      "lineId": 469,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Eh, qui es-tu donc ?"
+    },
+    {
+      "lineId": 470,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ah, Lisette ! C'est ici où tu vas juger des peines qu'a dû ressentir mon coeur."
+    },
+    {
+      "lineId": 471,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Ce n'est pas à ton coeur à qui je parle, c'est à toi."
+    },
+    {
+      "lineId": 472,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Personne ne vient-il ?"
+    },
+    {
+      "lineId": 473,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Non."
+    },
+    {
+      "lineId": 474,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "L'état où sont toutes les choses me force à te le dire, je suis trop honnête homme pour n'en pas arrêter le cours."
+    },
+    {
+      "lineId": 475,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Soit."
+    },
+    {
+      "lineId": 476,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Sache que celui qui est avec ta maîtresse n'est pas ce qu'on pense."
+    },
+    {
+      "lineId": 477,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "vivement",
+      "content": "Qui est-il donc ?"
+    },
+    {
+      "lineId": 478,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Un valet."
+    },
+    {
+      "lineId": 479,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Après ?"
+    },
+    {
+      "lineId": 480,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "C'est moi qui suis Dorante."
+    },
+    {
+      "lineId": 481,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part",
+      "content": "Ah ! Je vois clair dans mon coeur."
+    },
+    {
+      "lineId": 482,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Je voulais sous cet habit pénétrer un peu ce que c'était que ta maîtresse, avant de l'épouser. Mon père, en partant, me permit ce que j'ai fait, et l'événement m'en paraît un songe : je hais la maîtresse dont je devais être l'époux, et j'aime la suivante qui ne devait trouver en moi qu'un nouveau maître. Que faut-il que je fasse à présent ? Je rougis pour elle de le dire, mais ta maîtresse a si peu de goût qu'elle est éprise de mon valet au point qu'elle l'épousera si on la laisse faire. Quel parti prendre ?"
+    },
+    {
+      "lineId": 483,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part ; Haut.",
+      "content": "Cachons-lui qui je suis...\nVotre situation est neuve assurément ! Mais, Monsieur, je vous fais d'abord mes excuses de tout ce que mes discours ont pu avoir d'irrégulier dans nos entretiens."
+    },
+    {
+      "lineId": 484,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": "vivement",
+      "content": "Tais-toi, Lisette ; tes excuses me chagrinent, elles me rappellent la distance qui nous sépare, et ne me la rendent que plus douloureuse."
+    },
+    {
+      "lineId": 485,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Votre penchant pour moi est-il si sérieux ? M'aimez-vous jusque-là ?"
+    },
+    {
+      "lineId": 486,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Au point de renoncer à tout engagement, puisqu'il ne m'est pas permis d'unir mon sort au tien ; et dans cet état, la seule douceur que je pouvais goûter, c'était de croire que tu ne me haïssais pas."
+    },
+    {
+      "lineId": 487,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Un coeur qui m'a choisie dans la condition où je suis, est assurément bien digne qu'on l'accepte, et je le payerais volontiers du mien, si je ne craignais pas de le jeter dans un engagement qui lui ferait tort."
+    },
+    {
+      "lineId": 488,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "N'as-tu pas assez de charmes, Lisette ? y ajoutes-tu encore la noblesse avec laquelle tu me parles ?"
+    },
+    {
+      "lineId": 489,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "J'entends quelqu'un, patientez encore sur l'article de votre valet, les choses n'iront pas si vite, nous nous reverrons, et nous chercherons les moyens de vous tirer d'affaire."
+    },
+    {
+      "lineId": 490,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": "Il sort.",
+      "content": "Je suivrai tes conseils."
+    },
+    {
+      "lineId": 491,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Allons, j'avais grand besoin que ce fût là Dorante."
+    },
+    {
+      "lineId": 492,
+      "type": "header",
+      "character": null,
+      "didascaly": "Silvia, Mario.",
+      "content": "ACTE II — SCÈNE XIII"
+    },
+    {
+      "lineId": 493,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Je viens te retrouver, ma soeur : nous t'avons laissée dans des inquiétudes qui me touchent ; je veux t'en tirer, écoute-moi."
+    },
+    {
+      "lineId": 494,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "vivement",
+      "content": "Ah vraiment, mon frère, il y a bien d'autres nouvelles !"
+    },
+    {
+      "lineId": 495,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Qu'est-ce que c'est ?"
+    },
+    {
+      "lineId": 496,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Ce n'est point Bourguignon, mon frère, c'est Dorante."
+    },
+    {
+      "lineId": 497,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Duquel parlez-vous donc ?"
+    },
+    {
+      "lineId": 498,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "De lui, vous dis-je, je viens de l'apprendre tout à l'heure, il sort, il me l'a dit lui-même."
+    },
+    {
+      "lineId": 499,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Qui donc ?"
+    },
+    {
+      "lineId": 500,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Vous ne m'entendez donc pas ?"
+    },
+    {
+      "lineId": 501,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Si j'y comprends rien, je veux mourir."
+    },
+    {
+      "lineId": 502,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Venez, sortons d'ici, allons trouver mon père, il faut qu'il le sache ; j'aurais besoin de vous aussi, mon frère : il me vient de nouvelles idées, il faudra feindre de m'aimer, vous en avez déjà dit quelque chose en badinant ; mais surtout gardez bien le secret, je vous en prie..."
+    },
+    {
+      "lineId": 503,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Oh je le garderai bien, car je ne sais ce que c'est."
+    },
+    {
+      "lineId": 504,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Allons, mon frère, venez, ne perdons point de temps ; il n'est jamais rien arrivé d'égal à cela !"
+    },
+    {
+      "lineId": 505,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Je prie le ciel qu'elle n'extravague pas."
+    },
+    {
+      "lineId": 506,
+      "type": "header",
+      "character": null,
+      "didascaly": "Dorante, Arlequin.",
+      "content": "ACTE III — SCÈNE PREMIÈRE"
+    },
+    {
+      "lineId": 507,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Hélas, Monsieur, mon très honoré maître, je vous en conjure."
+    },
+    {
+      "lineId": 508,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Encore ?"
+    },
+    {
+      "lineId": 509,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Ayez compassion de ma bonne aventure, ne portez point guignon à mon bonheur qui va son train si rondement, ne lui fermez point le passage."
+    },
+    {
+      "lineId": 510,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Allons donc, misérable, je crois que tu te moques de moi ! Tu mériterais cent coups_de_bâton."
+    },
+    {
+      "lineId": 511,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Je ne les refuse point, si je les mérite ; mais quand je les aurai reçus, permettez-moi d'en mériter d'autres : voulez-vous que j'aille chercher le bâton ?"
+    },
+    {
+      "lineId": 512,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Maraud !"
+    },
+    {
+      "lineId": 513,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Maraud, soit, mais cela n'est point contraire à faire fortune."
+    },
+    {
+      "lineId": 514,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ce coquin ! Quelle imagination il lui prend !"
+    },
+    {
+      "lineId": 515,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Coquin est encore bon, il me convient aussi : un maraud n'est point déshonoré d'être appelé coquin ; mais un coquin peut faire un bon mariage."
+    },
+    {
+      "lineId": 516,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Comment, insolent, tu veux que je laisse un honnête homme dans l'erreur, et que je souffre que tu épouses sa fille sous mon nom ? Écoute, si tu me parles encore de cette impertinence-là, dès que j'aurai averti Monsieur_Orgon de ce que tu es, je te chasse, entends-tu ?"
+    },
+    {
+      "lineId": 517,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Accommodons-nous : cette demoiselle m'adore, elle m'idolâtre ; si je lui dis mon état de valet, et que, nonobstant, son tendre coeur soit toujours friand de la noce avec moi, ne laisserez-vous pas jouer les violons ?"
+    },
+    {
+      "lineId": 518,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Dès qu'on te connaîtra, je ne m'en embarrasse plus."
+    },
+    {
+      "lineId": 519,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Bon, et je vais de ce pas prévenir cette généreuse personne sur mon habit de caractère, j'espère que ce ne sera pas un galon de couleur qui nous brouillera ensemble, et que son amour me fera passer à la table en dépit du sort qui ne m'a mis qu'au buffet."
+    },
+    {
+      "lineId": 520,
+      "type": "header",
+      "character": null,
+      "didascaly": "Dorante seul, et ensuite Mario.",
+      "content": "ACTE III — SCÈNE II"
+    },
+    {
+      "lineId": 521,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Tout ce qui se passe ici, tout ce qui m'y est arrivé à moi-même est incroyable... Je voudrais pourtant bien voir Lisette, et savoir le succès de ce qu'elle m'a promis de faire auprès de sa maîtresse pour me tirer d'embarras. Allons voir si je pourrai la trouver seule."
+    },
+    {
+      "lineId": 522,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Arrêtez, Bourguignon, j'ai un mot à vous dire."
+    },
+    {
+      "lineId": 523,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Qu'y a-t-il pour votre service, Monsieur ?"
+    },
+    {
+      "lineId": 524,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Vous en contez à Lisette ?"
+    },
+    {
+      "lineId": 525,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Elle est si aimable, qu'on aurait de la peine à ne lui pas parler d'amour."
+    },
+    {
+      "lineId": 526,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Comment reçoit-elle ce que vous lui dites ?"
+    },
+    {
+      "lineId": 527,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Monsieur, elle en badine."
+    },
+    {
+      "lineId": 528,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Tu as de l'esprit, ne fais-tu pas l'hypocrite ?"
+    },
+    {
+      "lineId": 529,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Non ; mais qu'est-ce que cela vous fait ? Supposé que Lisette eût du goût pour moi..."
+    },
+    {
+      "lineId": 530,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Du goût pour lui ! Où prenez-vous vos termes ? Vous avez le langage bien précieux pour un garçon de votre espèce."
+    },
+    {
+      "lineId": 531,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Monsieur, je ne saurais parler autrement."
+    },
+    {
+      "lineId": 532,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "C'est apparemment avec ces petites délicatesses-là que vous attaquez Lisette ; cela imite l'homme de condition."
+    },
+    {
+      "lineId": 533,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Je vous assure, Monsieur, que je n'imite personne ; mais sans doute que vous ne venez pas exprès pour me traiter de ridicule, et vous aviez autre chose à me dire, nous parlions de Lisette, de mon inclination pour elle et de l'intérêt que vous y prenez."
+    },
+    {
+      "lineId": 534,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Comment, morbleu ! Il y a déjà un ton de jalousie dans ce que tu me réponds ; modère-toi un peu. Eh bien, tu me disais qu'en supposant que Lisette eût du goût pour toi... Après ?"
+    },
+    {
+      "lineId": 535,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Pourquoi faudrait-il que vous le sussiez, Monsieur ?"
+    },
+    {
+      "lineId": 536,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Ah, le voici : c'est que malgré le ton badin que j'ai pris tantôt, je serais très fâché qu'elle t'aimât ; c'est que sans autre raisonnement, je te défends de t'adresser davantage à elle ; non pas dans le fond que je craigne qu'elle t'aime, elle me paraît avoir le coeur trop haut pour cela, mais c'est qu'il me déplaît à moi d'avoir Bourguignon pour rival."
+    },
+    {
+      "lineId": 537,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ma foi, je vous crois, car Bourguignon, tout Bourguignon qu'il est, n'est pas même content que vous soyez le sien."
+    },
+    {
+      "lineId": 538,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Il prendra patience."
+    },
+    {
+      "lineId": 539,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Il faudra bien ; mais Monsieur, vous l'aimez donc beaucoup ?"
+    },
+    {
+      "lineId": 540,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Assez pour m'attacher sérieusement à elle, dès que j'aurai pris de certaines mesures ; comprends-tu ce que cela signifie ?"
+    },
+    {
+      "lineId": 541,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Oui, je crois que je suis au fait ; et sur ce pied-là vous êtes aimé sans doute ?"
+    },
+    {
+      "lineId": 542,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Qu'en penses-tu ? Est-ce que je ne vaux pas la peine de l'être ?"
+    },
+    {
+      "lineId": 543,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Vous ne vous attendez pas à être loué par vos propres rivaux, peut-être ?"
+    },
+    {
+      "lineId": 544,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "La réponse est de bon sens, je te la pardonne ; mais je suis bien mortifié de ne pouvoir pas dire qu'on m'aime, et je ne le dis pas pour t'en rendre compte, comme tu le crois bien, mais c'est qu'il faut dire la vérité."
+    },
+    {
+      "lineId": 545,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Vous m'étonnez, Monsieur, Lisette ne sait donc pas vos desseins ?"
+    },
+    {
+      "lineId": 546,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Lisette sait tout le bien que je lui veux, et n'y paraît pas sensible ; mais j'espère que la raison me gagnera son coeur. Adieu, retire-toi sans bruit. Son indifférence pour moi, malgré tout ce que je lui offre, doit te consoler du sacrifice que tu me feras... Ta livrée n'est pas propre à faire pencher la balance en ta faveur, et tu n'es pas fait pour lutter contre moi."
+    },
+    {
+      "lineId": 547,
+      "type": "header",
+      "character": null,
+      "didascaly": "Silvia, Dorante, Mario.",
+      "content": "ACTE III — SCÈNE III"
+    },
+    {
+      "lineId": 548,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Ah, te voilà, Lisette ?"
+    },
+    {
+      "lineId": 549,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Qu'avez-vous, Monsieur, vous me paraissez ému ?"
+    },
+    {
+      "lineId": 550,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Ce n'est rien, je disais un mot à Bourguignon."
+    },
+    {
+      "lineId": 551,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Il est triste, est-ce que vous le querelliez ?"
+    },
+    {
+      "lineId": 552,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Monsieur m'apprend qu'il vous aime, Lisette."
+    },
+    {
+      "lineId": 553,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Ce n'est pas ma faute."
+    },
+    {
+      "lineId": 554,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Et me défend de vous aimer."
+    },
+    {
+      "lineId": 555,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Il me défend donc de vous paraître aimable ?"
+    },
+    {
+      "lineId": 556,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Je ne saurais empêcher qu'il ne t'aime, belle Lisette, mais je ne veux pas qu'il te le dise."
+    },
+    {
+      "lineId": 557,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Il ne me le dit plus, il ne fait que me le répéter."
+    },
+    {
+      "lineId": 558,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Du moins ne te le répétera-t-il pas quand je serai présent ; retirez-vous, Bourguignon."
+    },
+    {
+      "lineId": 559,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "J'attends qu'elle me l'ordonne."
+    },
+    {
+      "lineId": 560,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Encore ?"
+    },
+    {
+      "lineId": 561,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Il dit qu'il attend, ayez donc patience."
+    },
+    {
+      "lineId": 562,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Avez-vous de l'inclination pour Monsieur ?"
+    },
+    {
+      "lineId": 563,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Quoi, de l'amour ? Oh, je crois qu'il ne sera pas nécessaire qu'on me le défende."
+    },
+    {
+      "lineId": 564,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ne me trompez-vous pas ?"
+    },
+    {
+      "lineId": 565,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "En vérité, je joue ici un joli personnage ; qu'il sorte donc. À qui est-ce que je parle ?"
+    },
+    {
+      "lineId": 566,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "À Bourguignon, voilà tout."
+    },
+    {
+      "lineId": 567,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Eh bien, qu'il s'en aille !"
+    },
+    {
+      "lineId": 568,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": "à part",
+      "content": "Je souffre."
+    },
+    {
+      "lineId": 569,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Cédez, puisqu'il se fâche."
+    },
+    {
+      "lineId": 570,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": "bas à Silvia",
+      "content": "Vous ne demandez peut-être pas mieux ?"
+    },
+    {
+      "lineId": 571,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Allons, finissons."
+    },
+    {
+      "lineId": 572,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Vous ne m'aviez pas dit cet amour-là, Lisette."
+    },
+    {
+      "lineId": 573,
+      "type": "header",
+      "character": null,
+      "didascaly": "Monsieur Orgon, Mario, Silvia.",
+      "content": "ACTE III — SCÈNE IV"
+    },
+    {
+      "lineId": 574,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Si je n'aimais pas cet homme-là, avouons que je serais bien ingrate."
+    },
+    {
+      "lineId": 575,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": "à riant",
+      "content": "Ah ! Ah ! Ah ! Ah !"
+    },
+    {
+      "lineId": 576,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "De quoi riez-vous, Mario ?"
+    },
+    {
+      "lineId": 577,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "De la colère de Dorante qui sort, et que j'ai obligé de quitter Lisette."
+    },
+    {
+      "lineId": 578,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Mais que vous a-t-il dit dans le petit entretien que vous avez eu tête à tête avec lui ?"
+    },
+    {
+      "lineId": 579,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Je n'ai jamais vu d'homme ni plus intrigué ni de plus mauvaise humeur."
+    },
+    {
+      "lineId": 580,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Je ne suis pas fâché qu'il soit la dupe de son propre stratagème, et d'ailleurs, à le bien prendre il n'y a rien de si flatteur ni de plus obligeant pour lui que tout ce que tu as fait jusqu'ici ; ma fille ; mais en voilà assez."
+    },
+    {
+      "lineId": 581,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Mais où en est-il précisément, ma soeur ?"
+    },
+    {
+      "lineId": 582,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Hélas, mon frère, je vous avoue que j'ai lieu d'être contente."
+    },
+    {
+      "lineId": 583,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Hélas, mon frère, me dit-elle ! Sentez-vous cette paix douce qui se mêle à ce qu'elle dit ?"
+    },
+    {
+      "lineId": 584,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Quoi, ma fille, tu espères qu'il ira jusqu'à t'offrir sa main dans le déguisement où te voilà ?"
+    },
+    {
+      "lineId": 585,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Oui, mon cher père, je l'espère."
+    },
+    {
+      "lineId": 586,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Friponne que tu es, avec ton cher père ! Tu ne nous grondes plus à présent, tu nous dis des douceurs."
+    },
+    {
+      "lineId": 587,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Vous ne me passez rien."
+    },
+    {
+      "lineId": 588,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Ah ! Ah ! Je prends ma revanche ; tu m'as tantôt chicané sur mes expressions, il faut bien à mon tour que je badine un peu sur les tiennes ; ta joie est bien aussi divertissante que l'était ton inquiétude."
+    },
+    {
+      "lineId": 589,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Vous n'aurez point à vous plaindre de moi, ma fille, j'acquiesce à tout ce qui vous plaît."
+    },
+    {
+      "lineId": 590,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Ah, Monsieur, si vous saviez combien je vous aurai d'obligation ! Dorante et moi, nous sommes destinés l'un à l'autre, il doit m'épouser ; si vous saviez combien je lui tiendrai compte de ce qu'il fait aujourd'hui pour moi, combien mon coeur gardera le souvenir de l'excès de tendresse qu'il me montre ! si vous saviez combien tout ceci va rendre notre union aimable ! Il ne pourra jamais se rappeler notre histoire sans m'aimer, je n'y songerai jamais que je ne l'aime, vous avez fondé notre bonheur pour la vie, en me laissant faire ; c'est un mariage unique ; c'est une aventure dont le seul récit est attendrissant ; c'est le coup de hasard le plus singulier, le plus heureux, le plus..."
+    },
+    {
+      "lineId": 591,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Ah ! Ah ! Ah ! Que ton coeur a de caquet, ma soeur, quelle éloquence !"
+    },
+    {
+      "lineId": 592,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Il faut convenir que le régal que tu te donnes est charmant, surtout si tu achèves."
+    },
+    {
+      "lineId": 593,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Cela vaut fait, Dorante est vaincu, j'attends mon captif."
+    },
+    {
+      "lineId": 594,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Ses fers seront plus dorés qu'il ne pense ; mais je lui crois l'âme en peine, et j'ai pitié de ce qu'il souffre."
+    },
+    {
+      "lineId": 595,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Ce qui lui en coûte à se déterminer ne me le rend que plus estimable : il pense qu'il chagrinera son père en m'épousant, il croit trahir sa fortune et sa naissance. Voilà de grands sujets de réflexions : je serai charmée de triompher. Mais il faut que j'arrache ma victoire, et non pas qu'il me la donne : je veux un combat entre l'amour et la raison."
+    },
+    {
+      "lineId": 596,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Et que la raison y périsse ?"
+    },
+    {
+      "lineId": 597,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "C'est-à-dire que tu veux qu'il sente toute l'étendue de l'impertinence qu'il croira faire : quelle insatiable vanité d'amour-propre !"
+    },
+    {
+      "lineId": 598,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Cela, c'est l'amour-propre d'une femme, et il est tout au plus uni."
+    },
+    {
+      "lineId": 599,
+      "type": "header",
+      "character": null,
+      "didascaly": "Monsieur Orgon, Silvia, Mario, Lisette.",
+      "content": "ACTE III — SCÈNE V"
+    },
+    {
+      "lineId": 600,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Paix, voici Lisette : voyons ce qu'elle nous veut."
+    },
+    {
+      "lineId": 601,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Monsieur, vous m'avez dit tantôt que vous m'abandonniez Dorante, que vous livriez sa tête à ma discrétion ; je vous ai pris au mot, j'ai travaillé comme pour moi, et vous verrez de l'ouvrage bien fait, allez, c'est une tête bien conditionnée. Que voulez-vous que j'en fasse à présent, Madame me la cède-t-elle ?"
+    },
+    {
+      "lineId": 602,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Ma fille, encore une fois, n'y prétendez-vous rien ?"
+    },
+    {
+      "lineId": 603,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Non, je te la donne, Lisette, je te remets tous mes droits, et pour dire comme toi, je ne prendrai jamais de part à un coeur que je n'aurai pas conditionné moi-même."
+    },
+    {
+      "lineId": 604,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Quoi ! Vous voulez bien que je l'épouse, Monsieur le veut bien aussi ?"
+    },
+    {
+      "lineId": 605,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Oui, qu'il s'accommode, pourquoi t'aime-t-il ?"
+    },
+    {
+      "lineId": 606,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "J'y consens aussi, moi."
+    },
+    {
+      "lineId": 607,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Moi aussi, et je vous en remercie tous."
+    },
+    {
+      "lineId": 608,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Attends, j'y mets pourtant une petite restriction ; c'est qu'il faudrait, pour nous disculper de ce qui arrivera, que tu lui dises un peu qui tu es."
+    },
+    {
+      "lineId": 609,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Mais si je le lui dis un peu, il le saura tout à fait."
+    },
+    {
+      "lineId": 610,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Eh bien, cette tête en si bon état ne soutiendra-t-elle pas cette secousse-là ? Je ne le crois pas de caractère à s'effaroucher là-dessus."
+    },
+    {
+      "lineId": 611,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Le voici qui me cherche, ayez donc la bonté de me laisser le champ libre, il s'agit ici de mon chef-d'oeuvre."
+    },
+    {
+      "lineId": 612,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Cela est juste, retirons-nous."
+    },
+    {
+      "lineId": 613,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "De tout mon coeur."
+    },
+    {
+      "lineId": 614,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Allons."
+    },
+    {
+      "lineId": 615,
+      "type": "header",
+      "character": null,
+      "didascaly": "Lisette, Arlequin",
+      "content": "ACTE III — SCÈNE VI"
+    },
+    {
+      "lineId": 616,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Enfin, ma reine, je vous vois et je ne vous quitte plus, car j'ai trop pâti d'avoir manqué de votre présence, et j'ai cru que vous esquiviez la mienne."
+    },
+    {
+      "lineId": 617,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Il faut vous avouer, Monsieur, qu'il en était quelque chose."
+    },
+    {
+      "lineId": 618,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Comment donc, ma chère âme, élixir de mon coeur, avez-vous entrepris la fin de ma vie ?"
+    },
+    {
+      "lineId": 619,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Non, mon cher, la durée m'en est trop précieuse."
+    },
+    {
+      "lineId": 620,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Ah, que ces paroles me fortifient !"
+    },
+    {
+      "lineId": 621,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Et vous ne devez point douter de ma tendresse."
+    },
+    {
+      "lineId": 622,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Je voudrais bien pouvoir baiser ces petits mots-là, et les cueillir sur votre bouche avec la mienne."
+    },
+    {
+      "lineId": 623,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Mais vous me pressiez sur notre mariage, et mon père ne m'avait pas encore permis de vous répondre ; je viens de lui parler, et j'ai son aveu pour vous dire que vous pouvez lui demander ma main quand vous voudrez."
+    },
+    {
+      "lineId": 624,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Avant que je la demande à lui, souffrez que je la demande à vous ; je veux lui rendre mes grâces de la charité qu'elle aura de vouloir bien entrer dans la mienne qui en est véritablement indigne."
+    },
+    {
+      "lineId": 625,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Je ne refuse pas de vous la prêter un moment, à condition que vous la prendrez pour toujours."
+    },
+    {
+      "lineId": 626,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Chère petite main rondelette et potelée, je vous prends sans marchander, je ne suis pas en peine de l'honneur que vous me ferez, il n'y a que celui que je vous rendrai qui m'inquiète."
+    },
+    {
+      "lineId": 627,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Vous m'en rendrez plus qu'il ne m'en faut."
+    },
+    {
+      "lineId": 628,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Ah que nenni, vous ne savez pas cette arithmétique-là aussi bien que moi."
+    },
+    {
+      "lineId": 629,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Je regarde pourtant votre amour comme un présent du ciel."
+    },
+    {
+      "lineId": 630,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Le présent qu'il vous a fait ne le ruinera pas, il est bien mesquin."
+    },
+    {
+      "lineId": 631,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Je ne le trouve que trop magnifique."
+    },
+    {
+      "lineId": 632,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "C'est que vous ne le voyez pas au grand jour."
+    },
+    {
+      "lineId": 633,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Vous ne sauriez croire combien votre modestie m'embarrasse."
+    },
+    {
+      "lineId": 634,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Ne faites point dépense d'embarras ; je serais bien effronté, si je n'étais modeste."
+    },
+    {
+      "lineId": 635,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Enfin, Monsieur, faut-il vous dire que c'est moi que votre tendresse honore ?"
+    },
+    {
+      "lineId": 636,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Ahi ! Ahi ! Je ne sais plus où me mettre."
+    },
+    {
+      "lineId": 637,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Encore une fois, Monsieur, je me connais."
+    },
+    {
+      "lineId": 638,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Eh, je me connais bien aussi, et je n'ai pas là une fameuse connaissance, ni vous non plus, quand vous l'aurez faite ; mais c'est là le diable que de me connaître, vous ne vous attendez pas au fond du sac."
+    },
+    {
+      "lineId": 639,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": "à part ; Haut.",
+      "content": "Tant d'abaissement n'est pas naturel.\nD'où vient me dites-vous cela ?"
+    },
+    {
+      "lineId": 640,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Et voilà où gît le lièvre."
+    },
+    {
+      "lineId": 641,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Mais encore ? Vous m'inquiétez : est-ce que vous n'êtes pas ?..."
+    },
+    {
+      "lineId": 642,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Ahi ! Ahi ! Vous m'ôtez ma couverture."
+    },
+    {
+      "lineId": 643,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Sachons de quoi il s'agit ?"
+    },
+    {
+      "lineId": 644,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": "à part ; Haut.",
+      "content": "Préparons un peu cette affaire-là...\nMadame, votre amour est-il d'une constitution bien robuste, soutiendra-t-il bien la fatigue que je vais lui donner, un mauvais gîte lui fait-il peur ? Je vais le loger petitement."
+    },
+    {
+      "lineId": 645,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Ah, tirez-moi d'inquiétude ! En un mot, qui êtes-vous ?"
+    },
+    {
+      "lineId": 646,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Je suis... N'avez-vous jamais vu de fausse monnaie ? Savez-vous ce que c'est qu'un louis d'or faux ? Eh bien, je ressemble assez à cela."
+    },
+    {
+      "lineId": 647,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Achevez donc, quel est votre nom ?"
+    },
+    {
+      "lineId": 648,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": "À part.",
+      "content": "Mon nom ?\nLui dirai-je que je m'appelle Arlequin ? Non ; cela rime trop avec coquin."
+    },
+    {
+      "lineId": 649,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Eh bien ?"
+    },
+    {
+      "lineId": 650,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Ah dame, il y a un peu à tirer ici ! Haïssez-vous la qualité de soldat ?"
+    },
+    {
+      "lineId": 651,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Qu'appelez-vous un soldat ?"
+    },
+    {
+      "lineId": 652,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Oui, par exemple, un soldat d'antichambre."
+    },
+    {
+      "lineId": 653,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Un soldat d'antichambre ! Ce n'est donc point Dorante à qui je parle enfin ?"
+    },
+    {
+      "lineId": 654,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "C'est lui qui est mon capitaine."
+    },
+    {
+      "lineId": 655,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Faquin !"
+    },
+    {
+      "lineId": 656,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": "à part",
+      "content": "Je n'ai pu éviter la rime."
+    },
+    {
+      "lineId": 657,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Mais voyez ce magot, tenez !"
+    },
+    {
+      "lineId": 658,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "La jolie culbute que je fais là !"
+    },
+    {
+      "lineId": 659,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Il y a une heure que je lui demande grâce, et que je m'épuise en humilités pour cet animal-là !"
+    },
+    {
+      "lineId": 660,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Hélas, Madame, si vous préfériez l'amour à la gloire, je vous ferais bien autant de profit qu'un monsieur."
+    },
+    {
+      "lineId": 661,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": "riant",
+      "content": "Ah ! Ah ! Ah ! Je ne saurais pourtant m'empêcher d'en rire, avec sa gloire, et il n'y a plus que ce parti-là à prendre... Va, va, ma gloire te pardonne, elle est de bonne composition."
+    },
+    {
+      "lineId": 662,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Tout de bon, charitable dame ? Ah, que mon amour vous promet de reconnaissance !"
+    },
+    {
+      "lineId": 663,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Touche là, Arlequin ; je suis prise pour dupe : le soldat d'antichambre de Monsieur vaut bien la coiffeuse de Madame."
+    },
+    {
+      "lineId": 664,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "La coiffeuse de Madame !"
+    },
+    {
+      "lineId": 665,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "C'est mon capitaine ou l'équivalent."
+    },
+    {
+      "lineId": 666,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Masque !"
+    },
+    {
+      "lineId": 667,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Prends ta revanche."
+    },
+    {
+      "lineId": 668,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Mais voyez cette magotte, avec qui, depuis une heure, j'entre en confusion de ma misère !"
+    },
+    {
+      "lineId": 669,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Venons au fait ; m'aimes-tu ?"
+    },
+    {
+      "lineId": 670,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Pardi oui, en changeant de nom, tu n'as pas changé de visage, et tu sais bien que nous nous sommes promis fidélité en dépit de toutes les fautes d'orthographe."
+    },
+    {
+      "lineId": 671,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Va, le mal n'est pas grand, consolons-nous ; ne faisons semblant de rien, et n'apprêtons point à rire. Il y a apparence que ton maître est encore dans l'erreur à l'égard de ma maîtresse, ne l'avertis de rien, laissons les choses comme elles sont : je crois que le voici qui entre. Monsieur, je suis votre servante."
+    },
+    {
+      "lineId": 672,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": "Riant.",
+      "content": "Et moi votre valet, Madame.\nAh ! Ah ! Ah !"
+    },
+    {
+      "lineId": 673,
+      "type": "header",
+      "character": null,
+      "didascaly": "Dorante, Arlequin.",
+      "content": "ACTE III — SCÈNE VII"
+    },
+    {
+      "lineId": 674,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Eh bien, tu quittes la fille d'Orgon, lui as-tu dit qui tu étais ?"
+    },
+    {
+      "lineId": 675,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Pardi oui, la pauvre enfant, j'ai trouvé son coeur plus doux qu'un agneau, il n'a pas soufflé. Quand je lui ai dit que je m'appelais Arlequin, et que j'avais un habit d'ordonnance : Eh bien mon ami, m'a-t-elle dit, chacun a son nom dans la vie, chacun a son habit, le vôtre ne vous coûte rien, cela ne laisse pas que d'être gracieux."
+    },
+    {
+      "lineId": 676,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Quelle sotte histoire me contes-tu là ?"
+    },
+    {
+      "lineId": 677,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Tant y a que je vais la demander en mariage."
+    },
+    {
+      "lineId": 678,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Comment, elle consent à t'épouser ?"
+    },
+    {
+      "lineId": 679,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "La voilà bien malade."
+    },
+    {
+      "lineId": 680,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Tu m'en imposes, elle ne sait pas qui tu es."
+    },
+    {
+      "lineId": 681,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Par la ventrebleu, voulez-vous gager que je l'épouse avec la casaque sur le corps, avec une souguenille, si vous me fâchez ? Je veux bien que vous sachiez qu'un amour de ma façon n'est point sujet à la casse, que je n'ai pas besoin de votre friperie pour pousser ma pointe, et que vous n'avez qu'à me rendre la mienne."
+    },
+    {
+      "lineId": 682,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Tu es un fourbe, cela n'est pas concevable, et je vois bien qu'il faudra que j'avertisse Monsieur Orgon."
+    },
+    {
+      "lineId": 683,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Qui ? Notre père ? Ah, le bon homme, nous l'avons dans notre manche ; c'est le meilleur humain, la meilleure pâte d'homme !... Vous m'en direz des nouvelles."
+    },
+    {
+      "lineId": 684,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Quel extravagant ! As-tu vu Lisette ?"
+    },
+    {
+      "lineId": 685,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Lisette ! Non ; peut-être a-t-elle passé devant mes yeux, mais un honnête homme ne prend pas garde à une chambrière : Je vous cède ma part de cette attention-là."
+    },
+    {
+      "lineId": 686,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Va-t'en, la tête te tourne."
+    },
+    {
+      "lineId": 687,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Vos petites manières sont un peu aisées, mais c'est la grande habitude qui fait cela : adieu, quand j'aurai épousé, nous vivrons but à but. Votre soubrette arrive. Bonjour, Lisette, je vous recommande Bourguignon, c'est un garçon qui a quelque mérite."
+    },
+    {
+      "lineId": 688,
+      "type": "header",
+      "character": null,
+      "didascaly": "Dorante, Silvia.",
+      "content": "ACTE III — SCÈNE VIII"
+    },
+    {
+      "lineId": 689,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": "à part",
+      "content": "Qu'elle est digne d'être aimée ! Pourquoi faut-il que Mario m'ait prévenu ?"
+    },
+    {
+      "lineId": 690,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Où étiez-vous donc, Monsieur ? Depuis que j'ai quitté Mario, je n'ai pu vous retrouver pour vous rendre compte de ce que j'ai dit à Monsieur Orgon."
+    },
+    {
+      "lineId": 691,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Je ne me suis pourtant pas éloigné, mais de quoi s'agit-il ?"
+    },
+    {
+      "lineId": 692,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part ; Haut.",
+      "content": "Quelle froideur !\nJ'ai eu beau décrier votre valet et prendre sa conscience à témoin de son peu de mérite, j'ai eu beau lui représenter qu'on pouvait du moins reculer le mariage, il ne m'a pas seulement écoutée ; je vous avertis même qu'on parle d'envoyer chez le notaire, et qu'il est temps de vous déclarer."
+    },
+    {
+      "lineId": 693,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "C'est mon intention ; je vais partir incognito, et je laisserai un billet qui instruira Monsieur Orgon de tout."
+    },
+    {
+      "lineId": 694,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part",
+      "content": "Partir ! Ce n'est pas là mon compte."
+    },
+    {
+      "lineId": 695,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "N'approuvez-vous pas mon idée ?"
+    },
+    {
+      "lineId": 696,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Mais... Pas trop."
+    },
+    {
+      "lineId": 697,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Je ne vois pourtant rien de mieux dans la situation où je suis, à moins que de parler moi-même, et je ne saurais m'y résoudre ; j'ai d'ailleurs d'autres raisons qui veulent que je me retire : je n'ai plus que faire ici."
+    },
+    {
+      "lineId": 698,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Comme je ne sais pas vos raisons, je ne puis ni les approuver, ni les combattre ; et ce n'est pas à moi à vous les demander."
+    },
+    {
+      "lineId": 699,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Il vous est aisé de les soupçonner, Lisette."
+    },
+    {
+      "lineId": 700,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Mais je pense, par exemple, que vous avez du dégoût pour la fille de Monsieur Orgon."
+    },
+    {
+      "lineId": 701,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ne voyez-vous que cela ?"
+    },
+    {
+      "lineId": 702,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Il y a bien encore certaines choses que je pourrais supposer ; mais je ne suis pas folle, et je n'ai pas la vanité de m'y arrêter."
+    },
+    {
+      "lineId": 703,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ni le courage d'en parler ; car vous n'auriez rien d'obligeant à me dire : adieu Lisette."
+    },
+    {
+      "lineId": 704,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Prenez garde, je crois que vous ne m'entendez pas, je suis obligée de vous le dire."
+    },
+    {
+      "lineId": 705,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "À merveille ! Et l'explication ne me serait pas favorable, gardez-moi le secret jusqu'à mon départ."
+    },
+    {
+      "lineId": 706,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Quoi, sérieusement, vous partez ?"
+    },
+    {
+      "lineId": 707,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Vous avez bien peur que je ne change d'avis."
+    },
+    {
+      "lineId": 708,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Que vous êtes aimable d'être si bien au fait !"
+    },
+    {
+      "lineId": 709,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": "Il s'en va.",
+      "content": "Cela est bien naïf : adieu."
+    },
+    {
+      "lineId": 710,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": "à part ; Elle le regarde aller.",
+      "content": "S'il part, je ne l'aime plus, je ne l'épouserai jamais...\nIl s'arrête pourtant, il rêve, il regarde si je tourne la tête, je ne saurais le rappeler, moi... Il serait pourtant singulier qu'il partît, après tout ce que j'ai fait ?... Ah, voilà qui est fini, il s'en va, je n'ai pas tant de pouvoir sur lui que je le croyais : mon frère est un maladroit, il s'y est mal pris, les gens indifférents gâtent tout. Ne suis-je pas bien avancée ? Quel dénouement ! Dorante reparaît pourtant ; il me semble qu'il revient, je me dédis donc, je l'aime encore... Feignons de sortir, afin qu'il m'arrête : il faut bien que notre réconciliation lui coûte quelque chose."
+    },
+    {
+      "lineId": 711,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": "l'arrêtant",
+      "content": "Restez, je vous prie, j'ai encore quelque chose à vous dire."
+    },
+    {
+      "lineId": 712,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "À moi, Monsieur ?"
+    },
+    {
+      "lineId": 713,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "J'ai de la peine à partir sans vous avoir convaincue que je n'ai pas tort de le faire."
+    },
+    {
+      "lineId": 714,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Eh, Monsieur, de quelle conséquence est-il de vous justifier auprès de moi ? Ce n'est pas la peine, je ne suis qu'une suivante, et vous me le faites bien sentir."
+    },
+    {
+      "lineId": 715,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Moi, Lisette ! Est-ce à vous à vous plaindre, vous qui me voyez prendre mon parti sans me rien dire ?"
+    },
+    {
+      "lineId": 716,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Hum, si je voulais, je vous répondrais bien là-dessus."
+    },
+    {
+      "lineId": 717,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Répondez donc, je ne demande pas mieux que de me tromper. Mais que dis-je ! Mario vous aime."
+    },
+    {
+      "lineId": 718,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Cela est vrai."
+    },
+    {
+      "lineId": 719,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Vous êtes sensible à son amour, je l'ai vu par l'extrême envie que vous aviez tantôt que je m'en allasse ; ainsi, vous ne sauriez m'aimer."
+    },
+    {
+      "lineId": 720,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Je suis sensible à son amour ! qui est-ce qui vous l'a dit ? Je ne saurais vous aimer ! Qu'en savez-vous ? Vous décidez bien vite."
+    },
+    {
+      "lineId": 721,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Eh bien, Lisette, par tout ce que vous avez de plus cher au monde, instruisez-moi de ce qui en est, je vous en conjure."
+    },
+    {
+      "lineId": 722,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Instruire un homme qui part !"
+    },
+    {
+      "lineId": 723,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Je ne partirai point."
+    },
+    {
+      "lineId": 724,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Laissez-moi, tenez, si vous m'aimez, ne m'interrogez point. Vous ne craignez que mon indifférence, et vous êtes trop heureux que je me taise. Que vous importent mes sentiments ?"
+    },
+    {
+      "lineId": 725,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ce qu'ils m'importent, Lisette ? Peux-tu douter encore que je ne t'adore ?"
+    },
+    {
+      "lineId": 726,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Non, et vous me le répétez si souvent que je vous crois ; mais pourquoi m'en persuadez-vous, que voulez-vous que je fasse de cette pensée-là, Monsieur ? Je vais vous parler à coeur ouvert. Vous m'aimez, mais votre amour n'est pas une chose bien sérieuse pour vous ; que de ressources n'avez-vous pas pour vous en défaire ! La distance qu'il y a de vous à moi, mille objets que vous allez trouvez sur votre chemin, l'envie qu'on aura de vous rendre sensible, les amusements d'un homme de votre condition, tout va vous ôter cet amour dont vous m'entretenez impitoyablement ; vous en rirez peut-être au sortir d'ici, et vous aurez raison. Mais moi, Monsieur, si je m'en ressouviens, comme j'en ai peur, s'il m'a frappée, quel secours aurai-je contre l'impression qu'il m'aura faite ? Qui est-ce qui me dédommagera de votre perte ? Qui voulez-vous que mon coeur mette à votre place ? Savez-vous bien que si je vous aimais, tout ce qu'il y a de plus grand dans le monde ne me toucherait plus ? Jugez donc de l'état où je resterais, ayez la générosité de me cacher votre amour : moi qui vous parle, je me ferais un scrupule de vous dire que je vous aime, dans les dispositions où vous êtes. L'aveu de mes sentiments pourrait exposer votre raison, et vous voyez bien aussi que je vous les cache."
+    },
+    {
+      "lineId": 727,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ah ! Ma chère Lisette, que viens-je d'entendre : tes paroles ont un feu qui me pénètre, je t'adore, je te respecte ; il n'est ni rang, ni naissance, ni fortune qui ne disparaisse devant une âme comme la tienne. J'aurais honte que mon orgueil tînt encore contre toi, et mon coeur et ma main t'appartiennent."
+    },
+    {
+      "lineId": 728,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "En vérité, ne mériteriez-vous pas que je les prisse, ne faut-il pas être bien généreuse pour vous dissimuler le plaisir qu'ils me font, et croyez-vous que cela puisse durer ?"
+    },
+    {
+      "lineId": 729,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Vous m'aimez donc ?"
+    },
+    {
+      "lineId": 730,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Non, non ; mais si vous me le demandez encore, tant pis pour vous."
+    },
+    {
+      "lineId": 731,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Vos menaces ne me font point de peur."
+    },
+    {
+      "lineId": 732,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Et Mario, vous n'y songez donc plus ?"
+    },
+    {
+      "lineId": 733,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Non, Lisette ; Mario ne m'alarme plus, vous ne l'aimez point, vous ne pouvez plus me tromper, vous avez le coeur vrai, vous êtes sensible à ma tendresse : je ne saurais en douter au transport qui m'a pris, j'en suis sûr, et vous ne sauriez plus m'ôter cette certitude-là."
+    },
+    {
+      "lineId": 734,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Oh, je n'y tâcherai point, gardez-là, nous verrons ce que vous en ferez."
+    },
+    {
+      "lineId": 735,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ne consentez-vous pas d'être à moi ?"
+    },
+    {
+      "lineId": 736,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Quoi, vous m'épouserez malgré ce que vous êtes, malgré la colère d'un père, malgré votre fortune ?"
+    },
+    {
+      "lineId": 737,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Mon père me pardonnera dès qu'il vous aura vue, ma fortune nous suffit à tous deux, et le mérite vaut bien la naissance : ne disputons point, car je ne changerai jamais."
+    },
+    {
+      "lineId": 738,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Il ne changera jamais ! Savez-vous bien que vous me charmez, Dorante ?"
+    },
+    {
+      "lineId": 739,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Ne gênez donc plus votre tendresse, et laissez-la répondre..."
+    },
+    {
+      "lineId": 740,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Enfin, j'en suis venue à bout ; vous... Vous ne changerez jamais ?"
+    },
+    {
+      "lineId": 741,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Non, ma chère Lisette."
+    },
+    {
+      "lineId": 742,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Que d'amour !"
+    },
+    {
+      "lineId": 743,
+      "type": "header",
+      "character": null,
+      "didascaly": "Monsieur Orgon, Silvia, Dorante, Lisette, Arlequin, Mario.",
+      "content": "ACTE III — SCÈNE DERNIÈRE"
+    },
+    {
+      "lineId": 744,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Ah, mon père, vous avez voulu que je fusse à Dorante : venez voir votre fille vous obéir avec plus de joie qu'on n'en eut jamais."
+    },
+    {
+      "lineId": 745,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Qu'entends-je ! Vous son père, Monsieur ?"
+    },
+    {
+      "lineId": 746,
+      "type": "dialogue",
+      "character": "SILVIA",
+      "didascaly": null,
+      "content": "Oui, Dorante, la même idée de nous connaître nous est venue à tous deux. Après cela, je n'ai plus rien à vous dire ; vous m'aimez, je n'en saurais douter, mais à votre tour jugez de mes sentiments pour vous, juger du cas que j'ai fait de votre coeur par la délicatesse avec laquelle j'ai tâché de l'acquérir."
+    },
+    {
+      "lineId": 747,
+      "type": "dialogue",
+      "character": "MONSIEUR ORGON",
+      "didascaly": null,
+      "content": "Connaissez-vous cette lettre-là ? Voilà par où j'ai appris votre déguisement, qu'elle n'a pourtant su que par vous."
+    },
+    {
+      "lineId": 748,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Je ne saurais vous exprimer mon bonheur, Madame ; mais ce qui m'enchante le plus, ce sont les preuves que je vous ai données de ma tendresse."
+    },
+    {
+      "lineId": 749,
+      "type": "dialogue",
+      "character": "MARIO",
+      "didascaly": null,
+      "content": "Dorante me pardonne-t-il la colère où j'ai mis Bourguignon ?"
+    },
+    {
+      "lineId": 750,
+      "type": "dialogue",
+      "character": "DORANTE",
+      "didascaly": null,
+      "content": "Il ne vous la pardonne pas, il vous en remercie."
+    },
+    {
+      "lineId": 751,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "De la joie, Madame ! Vous avez perdu votre rang, mais vous n'êtes point à plaindre, puisque Arlequin vous reste."
+    },
+    {
+      "lineId": 752,
+      "type": "dialogue",
+      "character": "LISETTE",
+      "didascaly": null,
+      "content": "Belle consolation ! Il n'y a que toi qui gagnes à cela."
+    },
+    {
+      "lineId": 753,
+      "type": "dialogue",
+      "character": "ARLEQUIN",
+      "didascaly": null,
+      "content": "Je n'y perds pas ; avant notre connaissance ; votre dot valait mieux que vous ; à présent, vous valez mieux que votre dot. Allons, saute, marquis !"
+    }
+  ]
+}

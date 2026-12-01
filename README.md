@@ -5,18 +5,19 @@ Plateforme numérique de répétition théâtrale synchronisée en temps réel (
 ## Architecture
 
 - **`API/` (.NET 8 — ASP.NET Core Web API + SignalR + EF Core)**
-  - `Didascaly.Core` : Modèles fortement typés (`Play`, `ScriptItem`, `RoomStateSnapshot`, `RehearsalSession`) et interfaces (`IPlayRepository`, `IRoomManager`, `IRehearsalSessionRepository`).
+  - `Didascaly.Core` : Modèles fortement typés (`Play`, `PlaySummary`, `ScriptItem`, `RoomStateSnapshot`, `ActiveRoomSummary`, `RehearsalSession`) et interfaces (`IPlayRepository`, `IRoomManager`, `IRehearsalSessionRepository`).
   - `Didascaly.Infrastructure` : Persistance PostgreSQL via Entity Framework Core (`DidascalyDbContext`, `EfRehearsalSessionRepository`) avec repli automatique en mémoire si PostgreSQL est arrêté en développement local.
-  - `Didascaly.Api` : Endpoints REST (`/api/health`, `/api/play`, `/api/play/moliere`, `/api/sessions`) et Hub SignalR temps réel (`/hubs/theater`) avec contrôle de concurrence optimiste (`expectedIndex`) et libération automatique des rôles à la déconnexion.
-  - `Didascaly.Tests` : Suite de tests unitaires xUnit (concurrence multi-thread, réservation/libération des rôles, chargement du script, persistance EF Core).
+  - `Didascaly.Api` : Chargement dynamique du répertoire JSON dans `Data/` (**9 pièces du patrimoine français** : *Le Malade Imaginaire*, *L'Avare*, *Les Fourberies de Scapin*, *Le Misanthrope*, *Phèdre*, *Le Cid*, *Le Jeu de l'amour et du hasard*, *Il faut qu'une porte soit ouverte ou fermée*, *Cyrano de Bergerac*), endpoints REST (`/api/health`, `/api/play`, `/api/play/{slug}`, `/api/rooms`, `/api/sessions`) et Hub SignalR temps réel (`/hubs/theater`) avec concurrence optimiste (`expectedIndex`), changement de pièce synchronisé (`SelectPlay`), saut direct d'acte/scène (`JumpToLine`) et libération automatique des rôles à la déconnexion.
+  - `Didascaly.Tests` : Suite de tests unitaires xUnit.
+- **`scripts/import_dracor_plays.py`** : Script Python permettant d'importer de nouvelles pièces françaises (TEI-XML FreDraCor / Théâtre Classique) au format JSON Didascaly.
 - **`IA/` (Python / FastAPI)**
   - Synthèse vocale expressive **XTTS-v2** (`GET/POST /synthesize`) avec cache disque WAV.
   - Reconnaissance vocale **faster-whisper** (`POST /transcribe`) avec calcul de correspondance textuelle français.
   - Endpoint de santé `GET /health` et CORS activé pour le web et le mobile.
 - **`HMI/mobile/` (React Native / Expo — Web, iOS, Android)**
-  - Lobby avec auto-détection d'hôte, code de salle et état en direct des services API/IA.
-  - Casting temps réel avec noms des comédiens et mode spectateur.
-  - Scène de répétition avec contexte (réplique précédente / courante / souffleur suivant), Push-to-Talk Whisper, bouton manuel de secours, voix Bot (XTTS-v2 avec repli voix navigateur sur le web), navigation Précédent / Recommencer.
+  - Lobby avec auto-détection d'hôte, **découverte des salons ouverts en direct**, **catalogue filtrable des pièces**, et état en direct des services API/IA.
+  - Casting temps réel avec noms des comédiens, recherche de personnage, changement de pièce synchronisé et mode spectateur.
+  - Scène de répétition avec contexte (réplique précédente / courante / souffleur suivant), **navigation directe par Acte/Scène (`📖 Scènes`)**, réglage de taille de texte (`Aa`), Push-to-Talk Whisper, bouton manuel de secours, voix Bot (XTTS-v2 avec repli voix navigateur sur le web), navigation Précédent / Recommencer.
 
 ## Démarrage rapide
 

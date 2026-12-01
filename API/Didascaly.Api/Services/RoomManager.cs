@@ -12,6 +12,7 @@ public class RoomManager : IRoomManager
     private sealed class RoomRuntimeState
     {
         public object SyncRoot { get; } = new object();
+        public string PlaySlug { get; set; } = PlayRepository.DefaultPlaySlug;
         public int CurrentLineIndex { get; set; }
         public int TotalLines { get; set; }
         public Dictionary<string, string> RoleToConnectionId { get; } = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
@@ -25,7 +26,12 @@ public class RoomManager : IRoomManager
     private readonly ConcurrentDictionary<string, HashSet<string>> _connectionRooms =
         new ConcurrentDictionary<string, HashSet<string>>(StringComparer.Ordinal);
 
-    public RoomStateSnapshot JoinRoom(string roomId, string connectionId, string playerName, int totalLines)
+    public RoomStateSnapshot JoinRoom(
+        string roomId,
+        string connectionId,
+        string playerName,
+        int totalLines,
+        string? initialPlaySlug = null)
     {
         string normalizedRoomId = NormalizeRoomId(roomId);
         string safePlayerName = NormalizePlayerName(playerName, connectionId);
@@ -39,13 +45,37 @@ public class RoomManager : IRoomManager
 
         lock (state.SyncRoot)
         {
-            if (totalLines > 0)
+            bool isRoomEmpty = state.ConnectionToPlayerName.Count == 0;
+            // Only apply preferred initial play when the room has no active participants yet.
+            if (isRoomEmpty && !string.IsNullOrWhiteSpace(initialPlaySlug))
+            {
+                state.PlaySlug = initialPlaySlug.Trim().ToLowerInvariant();
+                state.CurrentLineIndex = 0;
+                state.RoleToConnectionId.Clear();
+                state.RoleToPlayerName.Clear();
+            }
+
+            if ((isRoomEmpty || state.TotalLines == 0) && totalLines > 0)
             {
                 state.TotalLines = totalLines;
             }
 
             state.ConnectionToPlayerName[connectionId] = safePlayerName;
             return BuildSnapshotLocked(normalizedRoomId, state);
+        }
+    }
+
+    public string GetRoomPlaySlug(string roomId)
+    {
+        string normalizedRoomId = NormalizeRoomId(roomId);
+        if (!_rooms.TryGetValue(normalizedRoomId, out RoomRuntimeState? state))
+        {
+            return PlayRepository.DefaultPlaySlug;
+        }
+
+        lock (state.SyncRoot)
+        {
+            return state.PlaySlug;
         }
     }
 
@@ -93,6 +123,46 @@ public class RoomManager : IRoomManager
         }
     }
 
+    public IReadOnlyList<RoomStateSnapshot> GetActiveRooms()
+    {
+        List<RoomStateSnapshot> activeRooms = new List<RoomStateSnapshot>();
+
+        foreach (KeyValuePair<string, RoomRuntimeState> entry in _rooms)
+        {
+            lock (entry.Value.SyncRoot)
+            {
+                if (entry.Value.ConnectionToPlayerName.Count > 0)
+                {
+                    activeRooms.Add(BuildSnapshotLocked(entry.Key, entry.Value));
+                }
+            }
+        }
+
+        return activeRooms
+            .OrderByDescending(room => room.ConnectedCount)
+            .ThenBy(room => room.RoomId, StringComparer.OrdinalIgnoreCase)
+            .ToList();
+    }
+
+    public RoomStateSnapshot SelectPlay(string roomId, string playSlug, int totalLines)
+    {
+        string normalizedRoomId = NormalizeRoomId(roomId);
+        RoomRuntimeState state = _rooms.GetOrAdd(normalizedRoomId, _ => new RoomRuntimeState());
+
+        lock (state.SyncRoot)
+        {
+            state.PlaySlug = string.IsNullOrWhiteSpace(playSlug)
+                ? PlayRepository.DefaultPlaySlug
+                : playSlug.Trim().ToLowerInvariant();
+            state.CurrentLineIndex = 0;
+            state.TotalLines = totalLines;
+            state.RoleToConnectionId.Clear();
+            state.RoleToPlayerName.Clear();
+
+            return BuildSnapshotLocked(normalizedRoomId, state);
+        }
+    }
+
     public LineTransitionResult AdvanceLine(string roomId, int expectedIndex, int totalLines)
     {
         string normalizedRoomId = NormalizeRoomId(roomId);
@@ -107,8 +177,6 @@ public class RoomManager : IRoomManager
 
             int upperBound = state.TotalLines > 0 ? state.TotalLines : int.MaxValue;
 
-            // Optimistic concurrency guard: only advance if caller saw the current index
-            // and we haven't already reached the end of the play.
             if (state.CurrentLineIndex != expectedIndex || state.CurrentLineIndex >= upperBound)
             {
                 return new LineTransitionResult
@@ -163,6 +231,32 @@ public class RoomManager : IRoomManager
         }
     }
 
+    public LineTransitionResult JumpToLine(string roomId, int targetIndex, int totalLines)
+    {
+        string normalizedRoomId = NormalizeRoomId(roomId);
+        RoomRuntimeState state = _rooms.GetOrAdd(normalizedRoomId, _ => new RoomRuntimeState());
+
+        lock (state.SyncRoot)
+        {
+            if (totalLines > 0)
+            {
+                state.TotalLines = totalLines;
+            }
+
+            int upperBound = state.TotalLines > 0 ? state.TotalLines : int.MaxValue;
+            int clampedIndex = Math.Clamp(targetIndex, 0, upperBound);
+            bool changed = clampedIndex != state.CurrentLineIndex;
+            state.CurrentLineIndex = clampedIndex;
+
+            return new LineTransitionResult
+            {
+                Changed = changed,
+                CurrentLineIndex = state.CurrentLineIndex,
+                Snapshot = BuildSnapshotLocked(normalizedRoomId, state)
+            };
+        }
+    }
+
     public RoomStateSnapshot ResetRoom(string roomId, int totalLines)
     {
         string normalizedRoomId = NormalizeRoomId(roomId);
@@ -209,12 +303,10 @@ public class RoomManager : IRoomManager
                     return false;
                 }
 
-                // Already owned by this connection; update display name if changed.
                 state.RoleToPlayerName[trimmedCharacter] = safePlayerName;
                 return true;
             }
 
-            // Release any previous role held by this connection in the same room.
             ReleaseConnectionRolesLocked(state, connectionId);
 
             state.RoleToConnectionId[trimmedCharacter] = connectionId;
@@ -299,6 +391,7 @@ public class RoomManager : IRoomManager
         return new RoomStateSnapshot
         {
             RoomId = roomId,
+            PlaySlug = state.PlaySlug,
             CurrentLineIndex = state.CurrentLineIndex,
             TotalLines = state.TotalLines,
             TakenRoles = state.RoleToConnectionId.Keys.ToList(),

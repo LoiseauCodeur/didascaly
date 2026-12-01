@@ -92,4 +92,32 @@ public class RoomManagerTests
         Assert.Contains("ARGAN", disconnectUpdates[0].Snapshot.TakenRoles);
         Assert.Equal(1, disconnectUpdates[0].Snapshot.ConnectedCount);
     }
+
+    [Fact]
+    public void SelectPlay_JumpToLine_And_GetActiveRooms_WorkCorrectly()
+    {
+        RoomManager manager = new RoomManager();
+        string roomId = "SALLE_CATALOG";
+
+        RoomStateSnapshot joined = manager.JoinRoom(roomId, "conn-1", "Claire", 268, "phedre");
+        RoomStateSnapshot secondJoined = manager.JoinRoom(roomId, "conn-2", "Marc", 990, "l-avare");
+        Assert.Equal("phedre", joined.PlaySlug);
+        Assert.Equal("phedre", secondJoined.PlaySlug);
+        Assert.Equal(268, secondJoined.TotalLines);
+        Assert.Single(manager.GetActiveRooms());
+        manager.HandleDisconnect("conn-2");
+
+        manager.TakeRole(roomId, "conn-1", "PHÈDRE", "Claire");
+        LineTransitionResult jumped = manager.JumpToLine(roomId, 42, 268);
+        Assert.True(jumped.Changed);
+        Assert.Equal(42, jumped.CurrentLineIndex);
+
+        RoomStateSnapshot switched = manager.SelectPlay(roomId, "cyrano-de-bergerac", 2218);
+        Assert.Equal("cyrano-de-bergerac", switched.PlaySlug);
+        Assert.Equal(0, switched.CurrentLineIndex);
+        Assert.Empty(switched.TakenRoles);
+
+        manager.HandleDisconnect("conn-1");
+        Assert.Empty(manager.GetActiveRooms());
+    }
 }

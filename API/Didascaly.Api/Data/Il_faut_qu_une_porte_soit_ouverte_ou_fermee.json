@@ -1,0 +1,1512 @@
+{
+  "metadata": {
+    "title": "Il faut qu'une porte soit ouverte ou fermée",
+    "subtitle": "Proverbe dramatique en un acte (duo)",
+    "author": "Alfred de Musset",
+    "year": 1845,
+    "source": "Théâtre Classique / DraCor (CC BY-NC-SA 4.0)"
+  },
+  "characters": [
+    {
+      "name": "LE COMTE",
+      "description": "106 répliques"
+    },
+    {
+      "name": "LA MARQUISE",
+      "description": "105 répliques"
+    }
+  ],
+  "script": [
+    {
+      "lineId": 1,
+      "type": "header",
+      "character": null,
+      "didascaly": "Un petit salon.",
+      "content": "IL FAUT QU'UNE PORTE SOIT OUVERTE OU FERMÉE."
+    },
+    {
+      "lineId": 2,
+      "type": "header",
+      "character": null,
+      "didascaly": "La marquise assise sur un canapé, près de la cheminée, fait de la tapisserie. Le comte entre et salue.",
+      "content": "IL FAUT QU'UNE PORTE SOIT OUVERTE OU FERMÉE. — LE COMTE, LA MARQUISE"
+    },
+    {
+      "lineId": 3,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Je ne sais pas quand je me guérirai de ma maladresse, mais je suis d'une cruelle étourderie. Il m'est impossible de prendre sur moi de me rappeler votre jour, et toutes les fois que j'ai envie de vous voir, cela ne manque jamais d'être un mardi."
+    },
+    {
+      "lineId": 4,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Est-ce que vous avez quelque chose à me dire ?"
+    },
+    {
+      "lineId": 5,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Non ; mais, en le supposant, je ne le pourrais pas, car c'est un hasard que vous soyez seule, et vous allez avoir, d'ici à un quart d'heure, une cohue d'amis intimes qui me fera sauver, je vous en avertis."
+    },
+    {
+      "lineId": 6,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Il est vrai que c'est aujourd'hui mon jour, et je ne sais trop pourquoi j'en ai un. C'est une mode qui a pourtant sa raison. Nos mères laissaient leur porte ouverte ; la bonne compagnie n'était pas nombreuse, et se bornait, pour chaque cercle, à une fournée d'ennuyeux qu'on avalait à la rigueur. Maintenant, dès qu'on reçoit, on reçoit tout Paris ; et tout Paris, au temps où nous sommes, c'est bien réellement Paris tout entier, ville et faubourgs. Quand on est chez soi, on est dans la rue. Il fallait bien trouver un remède ; de là vient que chacun a son jour. C'est le seul moyen de se voir le moins possible, et quand on dit : Je suis chez moi le mardi, il est clair que c'est comme si on disait : Le reste du temps, laissez-moi tranquille."
+    },
+    {
+      "lineId": 7,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Je n'en ai que plus de tort de venir aujourd'hui, puisque vous me permettez de vous voir dans la semaine."
+    },
+    {
+      "lineId": 8,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Prenez votre parti et mettez-vous là. Si vous êtes de bonne humeur, vous parlerez ; sinon, chauffez-vous. Je ne compte pas sur grand monde aujourd'hui, vous regarderez défiler ma petite lanterne magique. Mais qu'avez-vous donc ? Vous me semblez..."
+    },
+    {
+      "lineId": 9,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Quoi ?"
+    },
+    {
+      "lineId": 10,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Pour ma gloire, je ne veux pas le dire."
+    },
+    {
+      "lineId": 11,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Ma foi, je vous l'avouerai ; avant d'entrer ici, je l'étais un peu."
+    },
+    {
+      "lineId": 12,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Quoi ? Je le demande à mon tour."
+    },
+    {
+      "lineId": 13,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Vous fâcherez-vous si je vous le dis ?"
+    },
+    {
+      "lineId": 14,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "J'ai un bal ce soir où je veux être jolie : je ne me fâcherai pas de la journée."
+    },
+    {
+      "lineId": 15,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Eh bien ! J'étais un peu ennuyé. Je ne sais ce que j'ai ; c'est un mal à la mode, comme vos réceptions. Je me désole depuis midi ; j'ai fait quatre visites sans trouver personne. Je devais dîner quelque part ; je me suis excusé sans raison. Il n'y a pas un spectacle ce soir. Je suis sorti par un temps glacé ; je n'ai vu que des nez rouges et des joues violettes. Je ne sais que faire, je suis bête comme un feuilleton."
+    },
+    {
+      "lineId": 16,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Je vous en offre autant ; je m'ennuie à crier. C'est le temps qu'il fait, sans aucun doute."
+    },
+    {
+      "lineId": 17,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Le fait est que le froid est odieux ; l'hiver est une maladie. Les badauds voient le pavé propre, le ciel clair, et, quand un vent bien sec leur coupe les oreilles, ils appellent cela une belle gelée. C'est comme qui dirait une belle fluxion de poitrine. Bien obligé de ces beautés-là."
+    },
+    {
+      "lineId": 18,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Je suis plus que de votre avis. Il me semble que mon ennui me vient moins de l'air du dehors, tout froid qu'il est, que de celui que les autres respirent. C'est peut-être que nous vieillissons. Je commence à avoir trente ans, et je perds le talent de vivre."
+    },
+    {
+      "lineId": 19,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Je n'ai jamais eu ce talent-là, et ce qui m'épouvante, c'est que je le gagne. En prenant des années, on devient plat ou fou, et j'ai une peur atroce de mourir comme un sage."
+    },
+    {
+      "lineId": 20,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": "On entend le bruit d'une sonnette au dehors.",
+      "content": "Sonnez pour qu'on mette une bûche au feu ; votre idée me gèle."
+    },
+    {
+      "lineId": 21,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Ce n'est pas la peine ; on sonne à la porte, et votre procession arrive."
+    },
+    {
+      "lineId": 22,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Voyons quelle sera la bannière, et surtout, tâchez de rester."
+    },
+    {
+      "lineId": 23,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Non ; décidément je m'en vais."
+    },
+    {
+      "lineId": 24,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Où allez-vous ?"
+    },
+    {
+      "lineId": 25,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "Il se lève, salue et ouvre la porte.",
+      "content": "Je n'en sais rien.\nAdieu, Madame, à jeudi soir."
+    },
+    {
+      "lineId": 26,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Pourquoi jeudi ?"
+    },
+    {
+      "lineId": 27,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "debout, tenant le bouton de la porte",
+      "content": "N'est-ce pas votre jour aux Italiens ? J'irai vous faire une petite visite."
+    },
+    {
+      "lineId": 28,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Je ne veux pas de vous ; vous êtes trop maussade. D'ailleurs, j'y mène Monsieur_Camus."
+    },
+    {
+      "lineId": 29,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Monsieur_Camus, votre voisin de campagne ?"
+    },
+    {
+      "lineId": 30,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Oui ; il m'a vendu des pommes et du foin avec beaucoup de galanterie, et je veux lui rendre sa politesse."
+    },
+    {
+      "lineId": 31,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "C'est bien vous, par exemple ! L'être le plus ennuyeux ! On devrait le nourrir de sa marchandise. Et, à propos, savez-vous ce qu'on dit ?"
+    },
+    {
+      "lineId": 32,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Non. Mais on ne vient pas : qui avait donc sonné ?"
+    },
+    {
+      "lineId": 33,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "regardant à la fenêtre",
+      "content": "Personne, une petite fille, je crois, avec un carton, je ne sais quoi, une blanchisseuse. Elle est là, dans la cour, qui parle à vos gens."
+    },
+    {
+      "lineId": 34,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Vous appelez cela je_ne_sais_quoi ; vous êtes poli, c'est mon bonnet. Eh bien ! qu'est-ce qu'on dit de moi et de Monsieur_Camus ? - Fermez donc cette porte... Il vient un vent horrible."
+    },
+    {
+      "lineId": 35,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "fermant la porte",
+      "content": "On dit que vous pensez à vous remarier, que Monsieur_Camus est millionnaire, et qu'il vient chez vous bien souvent."
+    },
+    {
+      "lineId": 36,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "En vérité ! Pas plus que cela ? Et vous me dites cela au nez tout bonnement ?"
+    },
+    {
+      "lineId": 37,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Je vous le dis, parce qu'on en parle."
+    },
+    {
+      "lineId": 38,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "C'est une belle raison. Est-ce que je vous répète tout ce qu'on dit de vous aussi par le monde ?"
+    },
+    {
+      "lineId": 39,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "De moi, Madame ? Que peut-on dire, s'il vous plaît, qui ne puisse pas se répéter ?"
+    },
+    {
+      "lineId": 40,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Mais vous voyez bien que tout peut se répéter, puisque vous m'apprenez que je suis à la veille d'être annoncée madame Camus. Ce qu'on dit de vous est au moins aussi grave, car il paraît malheureusement que c'est vrai."
+    },
+    {
+      "lineId": 41,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Et quoi donc ? Vous me feriez peur."
+    },
+    {
+      "lineId": 42,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Preuve de plus qu'on ne se trompe pas."
+    },
+    {
+      "lineId": 43,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Expliquez-vous, je vous en prie."
+    },
+    {
+      "lineId": 44,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Ah ! Pas du tout ; ce sont vos affaires."
+    },
+    {
+      "lineId": 45,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "se rasseyant",
+      "content": "Je vous en supplie, Marquise, je vous le demande en grâce. Vous êtes la personne du monde dont l'opinion a le plus de prix pour moi."
+    },
+    {
+      "lineId": 46,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "L'une des personnes, vous voulez dire."
+    },
+    {
+      "lineId": 47,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Non, Madame, je dis la personne, celle dont l'esprit, le sentiment, la..."
+    },
+    {
+      "lineId": 48,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Ah, ciel ! Vous allez faire une phrase."
+    },
+    {
+      "lineId": 49,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Pas du tout. Si vous ne voyez rien, c'est qu'apparemment vous ne voulez rien voir."
+    },
+    {
+      "lineId": 50,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Voir quoi ?"
+    },
+    {
+      "lineId": 51,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Cela s'entend de reste."
+    },
+    {
+      "lineId": 52,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Je n'entends que ce qu'on me dit, et encore pas des deux oreilles."
+    },
+    {
+      "lineId": 53,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Vous riez de tout ; mais, sincèrement, serait-il possible que, depuis un an, vous voyant presque tous les jours, faite comme vous êtes, avec votre esprit, votre grâce et votre beauté..."
+    },
+    {
+      "lineId": 54,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Mais mon_Dieu ! C'est bien pis qu'une phrase, c'est une déclaration que vous me faites là. Avertissez au moins : est-ce une déclaration, ou un compliment de bonne année ?"
+    },
+    {
+      "lineId": 55,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Et si c'était une déclaration ?"
+    },
+    {
+      "lineId": 56,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Oh ! C'est que je n'en veux pas ce matin. Je vous ai dit que j'allais au bal, je suis exposée à en entendre ce soir ; ma santé ne me permet pas ces choses-là deux fois par jour."
+    },
+    {
+      "lineId": 57,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "En vérité, vous êtes décourageante, et je me réjouirai de bon coeur quand vous y serez prise à votre tour."
+    },
+    {
+      "lineId": 58,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Moi aussi, je m'en réjouirai. Je vous jure qu'il y a des instants où je donnerais de grosses sommes pour avoir seulement un petit chagrin. Tenez, j'étais comme cela pendant qu'on me coiffait, pas plus tard que tout à l'heure. Je poussais des soupirs à me fendre l'âme, de désespoir de ne penser à rien."
+    },
+    {
+      "lineId": 59,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Raillez, raillez ! Vous y viendrez."
+    },
+    {
+      "lineId": 60,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "C'est bien possible ; nous sommes tous mortels. Si je suis raisonnable, à qui la faute ? Je vous assure que je ne me défends pas."
+    },
+    {
+      "lineId": 61,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Vous ne voulez pas qu'on vous fasse la cour ?"
+    },
+    {
+      "lineId": 62,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Non. Je suis très bonne personne, mais quant à cela, c'est par trop bête. Dites-moi un peu, vous qui avez le sens commun, qu'est-ce que signifie cette chose-là : faire la cour à une femme ?"
+    },
+    {
+      "lineId": 63,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Cela signifie que cette femme vous plaît, et qu'on est bien aise de le lui dire."
+    },
+    {
+      "lineId": 64,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "À la bonne heure ; mais cette femme, cela lui plaît-il, à elle, de vous plaire ? Vous me trouvez jolie, je suppose, et cela vous amuse de m'en faire part. Eh bien, après ? Qu'est-ce que cela prouve ? Est-ce une raison pour que je vous aime ? J'imagine que, si quelqu'un me plaît, ce n'est pas parce que je suis jolie. Qu'y gagne-t-il à ces compliments ? La belle manière de se faire aimer que de venir se planter devant une femme avec un lorgnon, de la regarder des pieds à la tête, comme une poupée dans un étalage, et de lui dire bien agréablement : Madame, je vous trouve charmante ! Joignez à cela quelques phrases bien fades, un tour de valse et un bouquet, voilà pourtant ce qu'on appelle faire sa cour. Fi donc ! Comment un homme d'esprit peut-il prendre goût à ces niaiseries-là ? Cela me met en colère, quand j'y pense."
+    },
+    {
+      "lineId": 65,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Il n'y a pourtant pas de quoi se fâcher."
+    },
+    {
+      "lineId": 66,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Ma foi, si. Il faut supposer à une femme une tête bien vide et un grand fonds de sottise, pour se figurer qu'on la charme avec de pareils ingrédients. Croyez-vous que ce soit bien divertissant de passer sa vie au milieu d'un déluge de fadaises, et d'avoir du matin au soir les oreilles pleines de balivernes ? Il me semble, en vérité, que, si j'étais homme et si je voyais une jolie femme, je me dirais : Voilà une pauvre créature qui doit être bien assommée de compliments. Je l'épargnerais, j'aurais pitié d'elle, et, si je voulais essayer de lui plaire, je lui ferais l'honneur de lui parler d'autre chose que de son malheureux visage. Mais non, toujours : Vous êtes jolie, et puis : Vous êtes jolie, et encore jolie. Eh, mon_Dieu ! On le sait bien. Voulez-vous que je vous dise ? Vous autres hommes à la mode, vous n'êtes que des confiseurs déguisés."
+    },
+    {
+      "lineId": 67,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "On entend la sonnette. ; Il se lève et ouvre la porte.",
+      "content": "Eh bien ! Madame, vous êtes charmante, prenez-le comme vous voudrez.\nOn sonne de nouveau ; adieu, je me sauve."
+    },
+    {
+      "lineId": 68,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Attendez donc, j'avais à vous dire,... je ne sais plus ce que c'était... Ah ! Passez-vous par hasard du côté de Fossin, dans vos courses ?"
+    },
+    {
+      "lineId": 69,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Ce ne sera pas par hasard, Madame, si je puis vous être bon à quelque chose."
+    },
+    {
+      "lineId": 70,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Encore un compliment ! Mon_Dieu, que vous m'ennuyez ! C'est une bague que j'ai cassée ; je pourrais bien l'envoyer tout bonnement, mais c'est qu'il faut que je vous explique... Elle ôte la bague de son doigt. Tenez, voyez-vous, c'est le chaton. Il y a là une petite pointe, vous voyez bien, n'est-ce pas ? Ça s'ouvrait de côté, par là ; je l'ai heurté ce matin je ne sais où, le ressort a été forcé."
+    },
+    {
+      "lineId": 71,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Dites donc, marquise, sans indiscrétion, il y avait des cheveux là dedans."
+    },
+    {
+      "lineId": 72,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Peut-être bien. Qu'avez-vous à rire ?"
+    },
+    {
+      "lineId": 73,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Je ne ris pas le moins du monde."
+    },
+    {
+      "lineId": 74,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Vous êtes un impertinent ; ce sont des cheveux de mon mari. Mais je n'entends personne. Qui avait donc sonné encore ?"
+    },
+    {
+      "lineId": 75,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "regardant à la fenêtre",
+      "content": "Une autre petite fille, et un autre carton. Encore un bonnet, je suppose. À propos, avec tout cela, vous me devez une confidence."
+    },
+    {
+      "lineId": 76,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Fermez donc cette porte, vous me glacez."
+    },
+    {
+      "lineId": 77,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Je m'en vais. Mais vous me promettez de me répéter ce qu'on vous a dit de moi, n'est-ce pas, Marquise ?"
+    },
+    {
+      "lineId": 78,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Venez ce soir au bal, nous causerons."
+    },
+    {
+      "lineId": 79,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Ah, parbleu ! Oui, causer dans un bal ! Joli endroit de conversation, avec accompagnement de trombones et un tintamarre de verres d'eau sucrée ! L'un vous marche sur le pied, l'autre vous pousse le coude, pendant qu'un laquais tout poissé vous fourre une glace dans votre poche. Je vous demande un peu si c'est là..."
+    },
+    {
+      "lineId": 80,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Voulez-vous rester ou sortir ? Je vous répète que vous m'enrhumez. Puisque personne ne vient, qu'est-ce qui vous chasse ?"
+    },
+    {
+      "lineId": 81,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "fermant la porte et venant se rasseoir",
+      "content": "C'est que je me sens, malgré moi, de si mauvaise humeur, que je crains vraiment de vous excéder. Il faut décidément que je cesse de venir chez vous."
+    },
+    {
+      "lineId": 82,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "C'est honnête ; et à propos de quoi ?"
+    },
+    {
+      "lineId": 83,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Je ne sais pas, mais je vous ennuie, vous me le disiez vous-même tout à l'heure, et je le sens bien ; c'est très naturel. C'est ce malheureux logement que j'ai là en face ; je ne peux pas sortir sans regarder vos fenêtres, et j'entre ici machinalement, sans réfléchir à ce que j'y viens faire."
+    },
+    {
+      "lineId": 84,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Si je vous ai dit que vous m'ennuyez ce matin, c'est que ce n'est pas une habitude. Sérieusement, vous me feriez de la peine ; j'ai beaucoup de plaisir à vous voir."
+    },
+    {
+      "lineId": 85,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Vous ? Pas du tout. Savez-vous ce que je vais faire ? Je vais retourner en Italie."
+    },
+    {
+      "lineId": 86,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Ah ! Qu'est-ce que dira mademoiselle..."
+    },
+    {
+      "lineId": 87,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Quelle demoiselle, s'il vous plaît ?"
+    },
+    {
+      "lineId": 88,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Mademoiselle je ne sais qui, mademoiselle votre protégée. Est-ce que je sais le nom de vos danseuses ?"
+    },
+    {
+      "lineId": 89,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Ah ! C'est donc là ce beau propos qu'on vous a tenu sur mon compte ?"
+    },
+    {
+      "lineId": 90,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Précisément. Est-ce que vous niez ?"
+    },
+    {
+      "lineId": 91,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "C'est un conte à dormir debout."
+    },
+    {
+      "lineId": 92,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Il est fâcheux qu'on vous ait vu très distinctement au spectacle avec un certain chapeau rose à fleurs, comme il n'en fleurit qu'à l'Opéra. Vous êtes dans les choeurs, mon voisin ; cela est connu de tout le monde."
+    },
+    {
+      "lineId": 93,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Comme votre mariage avec Monsieur_Camus."
+    },
+    {
+      "lineId": 94,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Vous y revenez ? Eh bien ! Pourquoi pas ? Monsieur_Camus est un fort honnête homme ; il est plusieurs fois millionnaire ; son âge, bien qu'assez respectable, est juste à point pour un mari. Je suis veuve, et il est garçon ; il est très bien quand il a des gants."
+    },
+    {
+      "lineId": 95,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Et un bonnet de nuit : cela doit lui aller."
+    },
+    {
+      "lineId": 96,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Voulez-vous bien vous taire, s'il vous plaît ! Est-ce qu'on parle de choses pareilles ?"
+    },
+    {
+      "lineId": 97,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Dame ! À quelqu'un qui peut les voir."
+    },
+    {
+      "lineId": 98,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Ce sont apparemment ces demoiselles qui vous apprennent ces jolies façons-là."
+    },
+    {
+      "lineId": 99,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "se levant et prenant son chapeau",
+      "content": "Tenez, Marquise, je vous dis adieu. Vous me feriez dire quelque sottise."
+    },
+    {
+      "lineId": 100,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Quel excès de délicatesse !"
+    },
+    {
+      "lineId": 101,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Non, mais, en vérité, vous êtes trop cruelle. C'est bien assez de défendre qu'on vous aime, sans m'accuser d'aimer ailleurs."
+    },
+    {
+      "lineId": 102,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "De mieux en mieux. Quel ton tragique ! Moi, je vous ai défendu de m'aimer ?"
+    },
+    {
+      "lineId": 103,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Certainement, - de vous en parler, du moins."
+    },
+    {
+      "lineId": 104,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Eh bien ! Je vous le permets ; voyons votre éloquence."
+    },
+    {
+      "lineId": 105,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Si vous le disiez sérieusement..."
+    },
+    {
+      "lineId": 106,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Que vous importe ? Pourvu que je le dise."
+    },
+    {
+      "lineId": 107,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "C'est que, tout en riant, il pourrait bien y avoir quelqu'un ici qui courût des risques..."
+    },
+    {
+      "lineId": 108,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Oh ! Oh ! De grands périls, monsieur ?"
+    },
+    {
+      "lineId": 109,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Peut-être, madame ; mais, par malheur, le danger ne serait que pour moi."
+    },
+    {
+      "lineId": 110,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Quand on a peur, on ne fait pas le brave. Eh bien ! Voyons. Vous ne dites rien ? Vous me menacez, je m'expose, et vous ne bougez pas ? Je m'attendais à vous voir au moins vous précipiter à mes pieds comme Rodrigue, ou Monsieur_Camus lui-même. Il y serait déjà, à votre place."
+    },
+    {
+      "lineId": 111,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Cela vous divertit donc beaucoup de vous moquer du pauvre monde ?"
+    },
+    {
+      "lineId": 112,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Et vous, cela vous surprend donc bien de ce qu'on ose vous braver en face ?"
+    },
+    {
+      "lineId": 113,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Prenez garde ! Si vous êtes brave, j'ai été hussard, moi, Madame, je suis bien aise de vous le dire, et il n'y a pas encore si longtemps."
+    },
+    {
+      "lineId": 114,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": "On entend la sonnette.",
+      "content": "Vraiment ! Eh bien ! À la bonne heure. Une déclaration de hussard, cela doit être curieux ; je n'ai jamais vu cela de ma vie. Voulez-vous que j'appelle ma femme de chambre ? Je suppose qu'elle saura vous répondre. Vous me donnerez une représentation."
+    },
+    {
+      "lineId": 115,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "Il ouvre la porte.",
+      "content": "Encore cette sonnerie ! Adieu donc, Marquise. Je ne vous en tiens pas quitte, au moins."
+    },
+    {
+      "lineId": 116,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "À ce soir, toujours, n'est-ce pas ? Mais qu'est-ce donc que ce bruit que j'entends ?"
+    },
+    {
+      "lineId": 117,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "regardant à la fenêtre",
+      "content": "C'est le temps qui vient de changer. Il pleut et il grêle à faire plaisir. On vous apporte un troisième bonnet, et je crains bien qu'il n'y ait un rhume dedans."
+    },
+    {
+      "lineId": 118,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Mais ce tapage-là, est-ce que c'est le tonnerre ? En plein mois de janvier ! Et les almanachs ?"
+    },
+    {
+      "lineId": 119,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Non ; c'est seulement un ouragan, une espèce de trombe qui passe."
+    },
+    {
+      "lineId": 120,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "C'est effrayant. Mais fermez donc la porte ; vous ne pouvez pas sortir de ce temps-là. Qu'est-ce qui peut produire une chose pareille ?"
+    },
+    {
+      "lineId": 121,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "fermant la porte",
+      "content": "Madame, c'est la colère céleste qui châtie les carreaux de vitre, les parapluies, les mollets des dames et les tuyaux de cheminée."
+    },
+    {
+      "lineId": 122,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Et mes chevaux qui sont sortis !"
+    },
+    {
+      "lineId": 123,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Il n'y a pas de danger pour eux, s'il ne leur tombe rien sur la tête."
+    },
+    {
+      "lineId": 124,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Plaisantez donc à votre tour ! Je suis très propre, moi, Monsieur, je n'aime pas à crotter mes chevaux. C'est inconcevable ! Tout à l'heure il faisait le plus beau ciel du monde."
+    },
+    {
+      "lineId": 125,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Vous pouvez bien compter, par exemple, qu'avec cette grêle vous n'aurez personne. Voilà un jour de moins parmi vos jours."
+    },
+    {
+      "lineId": 126,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Non pas, puisque vous êtes venu. Posez donc votre chapeau, qui m'impatiente."
+    },
+    {
+      "lineId": 127,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Un compliment, Madame ! Prenez garde. Vous qui faites profession de les haïr, on pourrait prendre les vôtres pour la vérité."
+    },
+    {
+      "lineId": 128,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Mais je vous le dis, et c'est très vrai. Vous me faites grand plaisir en venant me voir."
+    },
+    {
+      "lineId": 129,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "se rasseyant près de la marquise",
+      "content": "Alors laissez-moi vous aimer."
+    },
+    {
+      "lineId": 130,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Mais je vous le dis aussi, je le veux bien ; cela ne me fâche pas le moins du monde."
+    },
+    {
+      "lineId": 131,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Alors laissez-moi vous en parler."
+    },
+    {
+      "lineId": 132,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "À_la_hussarde, n'est-il pas vrai ?"
+    },
+    {
+      "lineId": 133,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Non, madame ; soyez convaincue qu'à défaut de coeur, j'ai assez de bon sens pour vous respecter. Mais il me semble qu'on a bien le droit, sans offenser une personne qu'on respecte..."
+    },
+    {
+      "lineId": 134,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "D'attendre que la pluie soit passée, n'est-ce pas ? Vous êtes entré ici tout à l'heure sans savoir pourquoi, vous l'avez dit vous-même ; vous étiez ennuyé, vous ne saviez que faire, vous pouviez même passer pour assez grognon. Si vous aviez trouvé ici trois personnes, les premières venues, là, au coin de ce feu, vous parleriez, à l'heure qu'il est, littérature ou chemins de fer, après quoi vous iriez dîner. C'est donc parce que je me suis trouvée seule que vous vous croyez tout à coup obligé, oui, obligé, pour votre honneur, de me faire cette même cour, cette éternelle, insupportable cour, qui est une chose si inutile, si ridicule, si rebattue. Mais qu'est-ce que je vous ai donc fait ? Qu'il arrive ici une visite, vous allez peut-être avoir de l'esprit ; mais je suis seule, vous voilà plus banal qu'un vieux couplet de vaudeville ; et vite, vous abordez votre thème, et si je voulais vous écouter, vous m'exhiberiez une déclaration, vous me réciteriez votre amour. Savez-vous de quoi les hommes ont l'air en pareil cas ? De ces pauvres auteurs sifflés qui ont toujours un manuscrit dans leur poche, quelque tragédie inédite et injouable, et qui vous tirent cela pour vous en assommer, dès que vous êtes seul un quart d'heure avec eux."
+    },
+    {
+      "lineId": 135,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Ainsi, vous me dites que je ne vous déplais pas, je vous réponds que je vous aime, et puis c'est tout, à votre avis ?"
+    },
+    {
+      "lineId": 136,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Vous ne m'aimez pas plus que le Grand_Turc."
+    },
+    {
+      "lineId": 137,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Oh ! Par exemple, c'est trop fort. Écoutez-moi un seul instant, et si vous ne me croyez pas sincère..."
+    },
+    {
+      "lineId": 138,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Non, non, et non ! Mon_Dieu ! Croyez-vous que je ne sache pas ce que vous pourriez me dire ? J'ai très bonne opinion de vos études ; mais, parce que vous avez de l'éducation, pensez-vous que je n'aie rien lu ? Tenez, je connaissais un homme d'esprit qui avait acheté, je ne sais où, une collection de cinquante lettres, assez bien faites, très proprement écrites, des lettres d'amour, bien entendu. Ces cinquante lettres étaient graduées de façon à composer une sorte de petit roman, où toutes les situations étaient prévues. Il y en avait pour les déclarations, pour les dépits, pour les espérances, pour les moments d'hypocrisie où l'on se rabat sur l'amitié, pour les brouilles, pour les désespoirs, pour les instants de jalousie, pour la mauvaise humeur, même pour les jours de pluie comme aujourd'hui. J'ai lu ces lettres. L'auteur prétendait, dans une sorte de préface, en avoir fait usage pour lui-même, et n'avoir jamais trouvé une femme qui résistât plus tard que le trente-troisième numéro. Eh bien ! J'ai résisté, moi, à toute la collection. Je vous demande si j'ai de la littérature, et si vous pourriez vous flatter de m'apprendre quelque chose de nouveau."
+    },
+    {
+      "lineId": 139,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Vous êtes bien blasée, Marquise."
+    },
+    {
+      "lineId": 140,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Des injures ? J'aime mieux cela ; c'est moins fade que vos sucreries."
+    },
+    {
+      "lineId": 141,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Oui, en vérité, vous êtes bien blasée."
+    },
+    {
+      "lineId": 142,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Vous le croyez ? Eh bien ! Pas du tout."
+    },
+    {
+      "lineId": 143,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Comme une vieille Anglaise, mère de quatorze enfants."
+    },
+    {
+      "lineId": 144,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Comme la plume qui danse sur mon chapeau. Vous vous figurez donc que c'est une science bien profonde que de vous savoir tous par coeur ? Mais il n'y a pas besoin d'étudier pour apprendre ; il n'y a qu'à vous laisser faire. Réfléchissez ; c'est un calcul bien simple. Les hommes assez braves pour respecter nos pauvres oreilles, et pour ne pas tomber dans la sucrerie, sont extrêmement rares. D'un autre côté, il n'est pas contestable que, dans ces tristes instants où vous tâchez de mentir pour essayer de plaire, vous vous ressemblez tous comme des capucins_de_cartes. Heureusement pour nous, la justice du ciel n'a pas mis à votre disposition un vocabulaire très varié. Vous n'avez tous, comme on dit, qu'une chanson, en sorte que le seul fait d'entendre les mêmes phrases, la seule répétition des mêmes mots, des mêmes gestes apprêtés, des mêmes regards tendres, le spectacle seul de ces figures diverses qui peuvent être plus_ou_moins bien par elles-mêmes, mais qui prennent toutes, dans ces moments funestes, la même physionomie humblement conquérante, cela nous sauve par l'envie de rire, ou du moins par le simple ennui. Si j'avais une fille, et si je voulais la préserver de ces entreprises qu'on appelle dangereuses, je me garderais bien de lui défendre d'écouter les pastorales de ses valseurs. Je lui dirais seulement : N'en écoute pas un seul, écoute les tous ; ne ferme pas le livre et ne marque pas la page ; laisse-le ouvert, laisse ces messieurs te raconter leurs petites drôleries. Si, par malheur, il y en a un qui te plaît, ne t'en défends pas, attends seulement ; il en viendra un autre tout pareil qui te dégoûtera de tous les deux. Tu as quinze ans, je suppose ; eh bien ! mon enfant, cela ira ainsi jusqu'à trente, et ce sera toujours la même chose. Voilà mon histoire et ma science ; appelez-vous cela être blasée ?"
+    },
+    {
+      "lineId": 145,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Horriblement, si ce que vous dites est vrai ; et cela semble si peu naturel, que le doute pourrait être permis."
+    },
+    {
+      "lineId": 146,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Qu'est-ce que cela me fait que vous me croyiez ou non ?"
+    },
+    {
+      "lineId": 147,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Encore mieux. Est-ce bien possible ? Quoi ! À votre âge, vous méprisez l'amour ? Les paroles d'un homme qui vous aime vous font l'effet d'un méchant roman ? Ses regards, ses gestes, ses sentiments vous semblent une comédie ? Vous vous piquez de dire vrai, et vous ne voyez que mensonge dans les autres ? Mais d'où revenez-vous donc, Marquise ? Qu'est-ce qui vous a donné ces maximes-là ?"
+    },
+    {
+      "lineId": 148,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Je reviens de loin, mon voisin."
+    },
+    {
+      "lineId": 149,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Oui, de nourrice. Les femmes s'imaginent qu'elles savent toute chose au monde ; elles ne savent rien du tout. Je vous le demande à vous-même, quelle expérience pouvez-vous avoir ? Celle de ce voyageur qui, à l'auberge, avait vu une femme rousse, et qui écrivait sur son journal : « Les femmes sont rousses dans ce pays-ci. »"
+    },
+    {
+      "lineId": 150,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Je vous avais prié de mettre une bûche au feu."
+    },
+    {
+      "lineId": 151,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "mettant la bûche",
+      "content": "Être prude, cela se conçoit ; dire non, se boucher les oreilles, haïr l'amour, cela se peut ; mais le nier, quelle plaisanterie ! Vous découragez un pauvre diable en lui disant : Je sais ce que vous allez me dire. Mais n'est-il pas en droit de vous répondre : Oui, madame, vous le savez peut-être ; et moi aussi, je sais ce qu'on dit quand on aime, mais je l'oublie en vous parlant ! Rien n'est nouveau sous le soleil ; mais je dis à mon tour : Qu'est-ce que cela prouve ?"
+    },
+    {
+      "lineId": 152,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "À la bonne heure, au moins ! Vous parlez très bien ; à peu de chose près, c'est comme un livre."
+    },
+    {
+      "lineId": 153,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Oui, je parle, et je vous assure que, si vous êtes telle qu'il vous plaît de le paraître, je vous plains très sincèrement."
+    },
+    {
+      "lineId": 154,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "À votre aise ; faites comme chez vous."
+    },
+    {
+      "lineId": 155,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Il n'y a rien là qui puisse vous blesser. Si vous avez le droit de nous attaquer, n'avons-nous pas raison de nous défendre ? Quand vous nous comparez à des auteurs sifflés, quel reproche croyez-vous nous faire ? Eh ! Mon_Dieu ! Si l'amour est une comédie..."
+    },
+    {
+      "lineId": 156,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Le feu ne va pas ; la bûche est de travers."
+    },
+    {
+      "lineId": 157,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "arrangeant le feu",
+      "content": "Si l'amour est une comédie, cette comédie, vieille comme le monde, sifflée ou non, est, au bout du compte, ce qu'on a encore trouvé de moins mauvais. Les rôles sont rebattus, j'y consens ; mais, si la pièce ne valait rien, tout l'univers ne la saurait pas par coeur ; - et je me trompe en disant qu'elle est vieille. Est-ce être vieux que d'être immortel ?"
+    },
+    {
+      "lineId": 158,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Monsieur, voilà de la poésie."
+    },
+    {
+      "lineId": 159,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Non, Madame ; mais ces fadaises, ces balivernes qui vous ennuient, ces compliments, ces déclarations, tout ce radotage, sont de très bonnes anciennes choses, convenues, si vous voulez, fatigantes, ridicules parfois, mais qui en accompagnent une autre, laquelle est toujours jeune."
+    },
+    {
+      "lineId": 160,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Vous vous embrouillez ; qu'est-ce qui est toujours vieux, et qu'est-ce qui est toujours jeune ?"
+    },
+    {
+      "lineId": 161,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "L'amour."
+    },
+    {
+      "lineId": 162,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Monsieur, voilà de l'éloquence."
+    },
+    {
+      "lineId": 163,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Non, madame ; je veux dire ceci : que l'amour est immortellement jeune, et que les façons de l'exprimer sont et demeureront éternellement vieilles. Les formes usées, les redites, ces lambeaux de romans qui vous sortent du coeur on ne sait pas pourquoi, tout cet entourage, tout cet attirail, c'est un cortège de vieux chambellans, de vieux diplomates, de vieux ministres, c'est le caquet de l'antichambre d'un roi ; tout cela passe, mais ce roi-là ne meurt pas. L'amour est mort, vive l'amour !"
+    },
+    {
+      "lineId": 164,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "L'amour ?"
+    },
+    {
+      "lineId": 165,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "L'amour. Et quand même on ne ferait que s'imaginer..."
+    },
+    {
+      "lineId": 166,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Donnez-moi l'écran qui est là."
+    },
+    {
+      "lineId": 167,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Celui-là ?"
+    },
+    {
+      "lineId": 168,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Non, celui de taffetas ; voilà votre feu qui m'aveugle."
+    },
+    {
+      "lineId": 169,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "donnant l'écran à la marquise",
+      "content": "Quand même on ne ferait que s'imaginer qu'on aime, est-ce que ce n'est pas une chose charmante ?"
+    },
+    {
+      "lineId": 170,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Mais je vous dis, c'est toujours la même chose."
+    },
+    {
+      "lineId": 171,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Et toujours nouveau, comme dit la chanson. Que voulez-vous donc qu'on invente ? Il faut apparemment qu'on vous aime en hébreu. Cette Vénus qui est là sur votre pendule, c'est aussi toujours la même chose ; en est-elle moins belle, s'il vous plaît ? Si vous ressemblez à votre grand'mère, est-ce que vous en êtes moins jolie ?"
+    },
+    {
+      "lineId": 172,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Bon, voilà le refrain : jolie. Donnez-moi le coussin qui est près de vous."
+    },
+    {
+      "lineId": 173,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "prenant le coussin et le tenant à la main",
+      "content": "Cette Vénus est faite pour être belle, pour être aimée et admirée, cela ne l'ennuie pas du tout. Si le beau corps trouvé à Milo a jamais eu un modèle vivant, assurément cette grande gaillarde a eu plus d'amoureux qu'il ne lui en fallait, et elle s'est laissé aimer comme une autre, comme sa cousine Astarté, comme Aspasie et Manon_Lescaut."
+    },
+    {
+      "lineId": 174,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Monsieur, voilà de la mythologie."
+    },
+    {
+      "lineId": 175,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "tenant toujours le coussin",
+      "content": "Non, Madame ; mais je ne puis dire combien cette indifférence à la mode, cette froideur qui raille et dédaigne, cet air d'expérience qui réduit tout à rien, me font peine à voir à une jeune femme. Vous n'êtes pas la première chez qui je les rencontre ; c'est une maladie qui court les salons. On se détourne, on bâille, comme vous en ce moment, on dit qu'on ne veut pas entendre parler d'amour. Alors, pourquoi mettez-vous de la dentelle ? Qu'est-ce que ce pompon-là fait sur votre tête ?"
+    },
+    {
+      "lineId": 176,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Et qu'est-ce que ce coussin fait dans votre main ? Je vous l'avais demandé pour mettre sous mes pieds."
+    },
+    {
+      "lineId": 177,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "Il pose le coussin à terre devant la marquise, et se met à genoux dessus.",
+      "content": "Eh bien ! L'y voilà, et moi aussi ; et je vous ferai une déclaration, bon gré, mal gré, vieille comme les rues, et bête comme une oie ; car je suis furieux contre vous."
+    },
+    {
+      "lineId": 178,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Voulez-vous me faire la grâce de vous ôter de là, s'il vous plaît ?"
+    },
+    {
+      "lineId": 179,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Non ; il faut d'abord que vous m'écoutiez."
+    },
+    {
+      "lineId": 180,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Vous ne voulez pas vous lever ?"
+    },
+    {
+      "lineId": 181,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Non, non, et non ! Comme vous le disiez tout à l'heure, à moins que vous ne consentiez à m'entendre."
+    },
+    {
+      "lineId": 182,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": "Elle se lève.",
+      "content": "J'ai bien l'honneur de vous saluer."
+    },
+    {
+      "lineId": 183,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "toujours à genoux",
+      "content": "Marquise, au nom du ciel ! Cela est trop cruel. Vous me rendrez fou, vous me désespérez."
+    },
+    {
+      "lineId": 184,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Cela vous passera au Café de Paris."
+    },
+    {
+      "lineId": 185,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "de même",
+      "content": "Non, sur l'honneur, je parle du fond de l'âme. Je conviendrai, tant que vous voudrez, que j'étais entré ici sans dessein ; je ne comptais que vous voir en passant, témoin cette porte que j'ai ouverte trois fois pour m'en aller. La conversation que nous venons d'avoir, vos railleries, votre froideur même, m'ont entraîné plus loin qu'il ne fallait peut-être ; mais ce n'est pas d'aujourd'hui seulement, c'est du premier jour où je vous ai vue, que je vous aime, que je vous adore... Je n'exagère pas en m'exprimant ainsi ;... oui, depuis plus d'un an, je vous adore, je ne songe..."
+    },
+    {
+      "lineId": 186,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": "La marquise sort et laisse la porte ouverte.",
+      "content": "Adieu."
+    },
+    {
+      "lineId": 187,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": "demeuré seul, reste un moment encore à genoux, puis il se lève et dit : ; Il va pour sortir, et voit la marquise.",
+      "content": "C'est la vérité que cette porte est glaciale."
+    },
+    {
+      "lineId": 188,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Ah ! Marquise, vous vous moquez de moi."
+    },
+    {
+      "lineId": 189,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": "appuyée sur la porte entr'ouverte",
+      "content": "Vous voilà debout ?"
+    },
+    {
+      "lineId": 190,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Oui, et je m'en vais pour ne plus jamais vous revoir."
+    },
+    {
+      "lineId": 191,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Venez ce soir au bal, je vous garde une valse."
+    },
+    {
+      "lineId": 192,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Jamais, jamais je ne vous reverrai ! Je suis au désespoir, je suis perdu."
+    },
+    {
+      "lineId": 193,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Qu'avez-vous ?"
+    },
+    {
+      "lineId": 194,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Je suis perdu, je vous aime comme un enfant. Je vous jure sur ce qu'il y a de plus sacré au monde..."
+    },
+    {
+      "lineId": 195,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": "Elle veut sortir.",
+      "content": "Adieu."
+    },
+    {
+      "lineId": 196,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "C'est moi qui sors, Madame ; restez, je vous en supplie. Ah ! je sens combien je vais souffrir !"
+    },
+    {
+      "lineId": 197,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": "d'un ton sérieux",
+      "content": "Mais, enfin, monsieur, qu'est-ce que vous me voulez ?"
+    },
+    {
+      "lineId": 198,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Mais, madame, je veux,... je désirerais..."
+    },
+    {
+      "lineId": 199,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Quoi ? Car enfin vous m'impatientez. Vous imaginez-vous que je vais être votre maîtresse, et hériter de vos chapeaux roses ? Je vous préviens qu'une pareille idée fait plus que me déplaire, elle me révolte."
+    },
+    {
+      "lineId": 200,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Vous, marquise ! Grand Dieu ! S'il était possible, ce serait ma vie entière que je mettrais à vos pieds ; ce serait mon nom, mes biens, mon honneur même que je voudrais vous confier. Moi, vous confondre un seul instant, je ne dis pas seulement avec ces créatures dont vous ne parlez que pour me chagriner, mais avec aucune femme au monde ! L'avez-vous bien pu supposer ? Me croyez-vous si dépourvu de sens ? Mon étourderie ou ma déraison a-t-elle donc été si loin, que de vous faire douter de mon respect ? Vous qui me disiez tantôt que vous aviez quelque plaisir à me voir, peut-être quelque amitié pour moi (n'est-il pas vrai, marquise ?), pouvez-vous penser qu'un homme ainsi distingué par vous, que vous avez pu trouver digne d'une si précieuse, d'une si douce indulgence, ne saurait pas ce que vous valez ? Suis-je donc aveugle ou insensé ? Vous, ma maîtresse ! Non pas, mais ma femme !"
+    },
+    {
+      "lineId": 201,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Ah ! - Eh bien ! Si vous m'aviez dit cela en arrivant, nous ne nous serions pas disputés. - Ainsi, vous voulez m'épouser ?"
+    },
+    {
+      "lineId": 202,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Mais certainement, j'en meurs d'envie, je n'ai jamais osé vous le dire, mais je ne pense pas à autre chose depuis un an ; je donnerais mon sang pour qu'il me fût permis d'avoir la plus légère espérance..."
+    },
+    {
+      "lineId": 203,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Attendez donc, vous êtes plus riche que moi."
+    },
+    {
+      "lineId": 204,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Oh, mon_Dieu ! Je ne crois pas, et qu'est-ce que cela vous fait ? Je vous en supplie, ne parlons pas de ces choses-là ! Votre sourire, en ce moment, me fait frémir d'espoir et de crainte. Un mot, par grâce ! Ma vie est dans vos mains."
+    },
+    {
+      "lineId": 205,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Je vais vous dire deux proverbes : le premier, c'est qu'il n'y a rien de tel que de s'entendre. Par conséquent, nous causerons de ceci."
+    },
+    {
+      "lineId": 206,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Ce que j'ai osé vous dire ne vous déplaît donc pas ?"
+    },
+    {
+      "lineId": 207,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Mais non. Voici mon second proverbe : c'est qu'il faut qu'une porte soit ouverte ou fermée. Or, voilà trois quarts d'heure que celle-ci, grâce à vous, n'est ni l'un ni l'autre, et cette chambre est parfaitement gelée. Par conséquent aussi, vous allez me donner le bras pour aller dîner chez ma mère. Après cela, vous irez chez Fossin."
+    },
+    {
+      "lineId": 208,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Chez Fossin, madame ? Pour quoi faire ?"
+    },
+    {
+      "lineId": 209,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Ma bague."
+    },
+    {
+      "lineId": 210,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Ah ! C'est vrai, je n'y pensais plus. Eh bien ! Votre bague, marquise ?"
+    },
+    {
+      "lineId": 211,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Marquise, dites-vous ? Eh bien ! À ma bague, il y a justement sur le chaton une petite couronne de marquise ; et comme cela peut servir de cachet... Dites donc, comte, qu'en pensez-vous ? Il faudra peut-être ôter les fleurons ? Allons, je vais mettre un chapeau."
+    },
+    {
+      "lineId": 212,
+      "type": "dialogue",
+      "character": "LE COMTE",
+      "didascaly": null,
+      "content": "Vous me comblez de joie !... Comment vous exprimer..."
+    },
+    {
+      "lineId": 213,
+      "type": "dialogue",
+      "character": "LA MARQUISE",
+      "didascaly": null,
+      "content": "Mais fermez donc cette malheureuse porte ! Cette chambre ne sera plus habitable."
+    }
+  ]
+}

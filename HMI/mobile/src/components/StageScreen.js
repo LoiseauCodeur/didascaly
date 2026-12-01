@@ -1,6 +1,7 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ActivityIndicator,
+  Modal,
   ScrollView,
   StyleSheet,
   Text,
@@ -23,15 +24,18 @@ export function StageScreen({
   iaHealth,
   onNextLine,
   onPreviousLine,
+  onJumpToLine,
   onResetRoom,
   onChangeRole,
 }) {
   const [botMuted, setBotMuted] = useState(false);
-  const [botStatus, setBotStatus] = useState(null); // { active, engine, awaitingManual }
+  const [botStatus, setBotStatus] = useState(null);
   const [isRecording, setIsRecording] = useState(false);
   const [isTranscribing, setIsTranscribing] = useState(false);
   const [lastTranscript, setLastTranscript] = useState(null);
   const [sttError, setSttError] = useState(null);
+  const [showSceneModal, setShowSceneModal] = useState(false);
+  const [fontScale, setFontScale] = useState(1);
 
   const recordingRef = useRef(null);
 
@@ -40,6 +44,32 @@ export function StageScreen({
   const currentLine = script[currentLineIndex] || null;
   const previousLine = currentLineIndex > 0 ? script[currentLineIndex - 1] : null;
   const upcomingLine = currentLineIndex + 1 < totalLines ? script[currentLineIndex + 1] : null;
+
+  const sceneHeaders = useMemo(() => {
+    const items = [];
+    for (let i = 0; i < script.length; i += 1) {
+      if (script[i]?.type === 'header') {
+        items.push({
+          index: i,
+          title: script[i].content || `Scène ${items.length + 1}`,
+          didascaly: script[i].didascaly || '',
+        });
+      }
+    }
+    return items;
+  }, [script]);
+
+  const currentSceneIndex = useMemo(() => {
+    let activeIdx = 0;
+    for (const scene of sceneHeaders) {
+      if (scene.index <= currentLineIndex) {
+        activeIdx = scene.index;
+      } else {
+        break;
+      }
+    }
+    return activeIdx;
+  }, [sceneHeaders, currentLineIndex]);
 
   const isSpectator = myCharacter === SPECTATOR_ROLE;
   const isMyTurn =
@@ -55,7 +85,7 @@ export function StageScreen({
     !currentLine.content &&
     Boolean(currentLine.didascaly);
 
-  // Critical multiplayer fix: a character is only played by the Bot if NO human has taken that role!
+  // Multiplayer guard: a character is played by the Bot only if no human reserved that role.
   const isRoleTakenByHuman =
     Boolean(currentLine?.character) && takenRoles.includes(currentLine.character);
 
@@ -66,13 +96,11 @@ export function StageScreen({
     currentLine.character !== myCharacter &&
     !isRoleTakenByHuman;
 
-  // Reset STT feedback whenever the line advances
   useEffect(() => {
     setLastTranscript(null);
     setSttError(null);
   }, [currentLineIndex]);
 
-  // Bot TTS orchestration with AbortController cleanup and optimistic expectedIndex
   useEffect(() => {
     if (!isBotTurn || !currentLine?.content) {
       setBotStatus(null);
@@ -105,10 +133,8 @@ export function StageScreen({
 
       if (result.completed) {
         setBotStatus(null);
-        // Optimistic concurrency: pass expectedIndex so multiple clients never skip 2 lines!
         onNextLine(expectedIndex);
       } else {
-        // Never fast-forward the play on TTS failure; invite manual step instead.
         setBotStatus({ active: false, engine: result.engine, awaitingManual: true });
       }
     });
@@ -173,23 +199,22 @@ export function StageScreen({
     ? Math.min(100, Math.round((Math.min(currentLineIndex, totalLines) / totalLines) * 100))
     : 0;
 
-  // --- ÉCRAN DE FIN DE SCÈNE ---
   if (!currentLine) {
     return (
       <View style={styles.root}>
         <View style={styles.endContainer}>
           <Text style={styles.endEmoji}>🎭</Text>
-          <Text style={styles.endTitle}>Fin de la scène !</Text>
+          <Text style={styles.endTitle}>Fin de la pièce !</Text>
           <Text style={styles.endSubtitle}>
             Bravo à toute la troupe pour cette répétition de {playData?.metadata?.title}.
           </Text>
 
           <View style={styles.endActions}>
             <TouchableOpacity style={styles.primaryButton} onPress={onResetRoom}>
-              <Text style={styles.primaryButtonText}>🔄 Rejouer la scène</Text>
+              <Text style={styles.primaryButtonText}>🔄 Rejouer depuis le début</Text>
             </TouchableOpacity>
             <TouchableOpacity style={styles.secondaryButton} onPress={onChangeRole}>
-              <Text style={styles.secondaryButtonText}>🎭 Changer de rôle</Text>
+              <Text style={styles.secondaryButtonText}>🎭 Changer de rôle / pièce</Text>
             </TouchableOpacity>
           </View>
         </View>
@@ -206,6 +231,9 @@ export function StageScreen({
         : botStatus?.engine === 'muted'
           ? 'Muet'
           : 'Hors-ligne';
+
+  const dialogueFontSize = Math.round(18 * fontScale);
+  const dialogueLineHeight = Math.round(29 * fontScale);
 
   return (
     <View style={styles.root}>
@@ -227,6 +255,20 @@ export function StageScreen({
         </View>
 
         <View style={styles.topBarActions}>
+          {sceneHeaders.length > 1 && (
+            <TouchableOpacity
+              style={styles.smallOutlineButton}
+              onPress={() => setShowSceneModal(true)}
+            >
+              <Text style={styles.smallOutlineText}>📖 Scènes</Text>
+            </TouchableOpacity>
+          )}
+          <TouchableOpacity
+            style={styles.iconButton}
+            onPress={() => setFontScale((prev) => (prev >= 1.3 ? 0.85 : Number((prev + 0.15).toFixed(2))))}
+          >
+            <Text style={styles.iconButtonText}>Aa</Text>
+          </TouchableOpacity>
           <TouchableOpacity
             style={[styles.iconButton, botMuted && styles.iconButtonMuted]}
             onPress={() => setBotMuted((prev) => !prev)}
@@ -252,7 +294,6 @@ export function StageScreen({
       {/* Zone du script */}
       <ScrollView contentContainerStyle={styles.stageScroll}>
         <View style={styles.stageColumn}>
-          {/* Réplique précédente (contexte) */}
           {previousLine && (
             <View style={styles.contextCard}>
               <Text style={styles.contextLabel}>
@@ -264,7 +305,6 @@ export function StageScreen({
             </View>
           )}
 
-          {/* Carte principale : réplique courante */}
           {isHeader ? (
             <View style={styles.headerCard}>
               <Text style={styles.headerBadge}>NOUVELLE SCÈNE</Text>
@@ -299,12 +339,18 @@ export function StageScreen({
               )}
 
               {!!currentLine.content && (
-                <Text style={styles.dialogueText}>{currentLine.content}</Text>
+                <Text
+                  style={[
+                    styles.dialogueText,
+                    { fontSize: dialogueFontSize, lineHeight: dialogueLineHeight },
+                  ]}
+                >
+                  {currentLine.content}
+                </Text>
               )}
             </View>
           )}
 
-          {/* Souffleur : aperçu de la réplique suivante */}
           {upcomingLine && (
             <View style={styles.cueCard}>
               <Text style={styles.cueLabel}>
@@ -390,7 +436,6 @@ export function StageScreen({
             </Text>
           )}
 
-          {/* Barre utilitaire Précédent / Recommencer */}
           <View style={styles.utilityRow}>
             <TouchableOpacity
               style={[styles.utilityButton, currentLineIndex === 0 && styles.utilityDisabled]}
@@ -406,6 +451,52 @@ export function StageScreen({
           </View>
         </View>
       </View>
+
+      {/* Modale de navigation directe par Acte / Scène */}
+      <Modal
+        visible={showSceneModal}
+        transparent
+        animationType="fade"
+        onRequestClose={() => setShowSceneModal(false)}
+      >
+        <View style={styles.modalBackdrop}>
+          <View style={styles.modalCard}>
+            <View style={styles.modalHeader}>
+              <Text style={styles.modalTitle}>📖 Aller à une scène ({sceneHeaders.length})</Text>
+              <TouchableOpacity onPress={() => setShowSceneModal(false)}>
+                <Text style={styles.modalClose}>✕</Text>
+              </TouchableOpacity>
+            </View>
+            <ScrollView style={styles.modalList}>
+              {sceneHeaders.map((scene) => {
+                const isCurrent = scene.index === currentSceneIndex;
+                return (
+                  <TouchableOpacity
+                    key={`${scene.index}-${scene.title}`}
+                    style={[styles.sceneItem, isCurrent && styles.sceneItemActive]}
+                    onPress={() => {
+                      setShowSceneModal(false);
+                      onJumpToLine(scene.index);
+                    }}
+                  >
+                    <View style={styles.sceneItemTop}>
+                      <Text style={[styles.sceneItemTitle, isCurrent && styles.sceneItemTitleActive]}>
+                        {scene.title}
+                      </Text>
+                      <Text style={styles.sceneItemLine}>#{scene.index + 1}</Text>
+                    </View>
+                    {!!scene.didascaly && (
+                      <Text style={styles.sceneItemMeta} numberOfLines={1}>
+                        {scene.didascaly}
+                      </Text>
+                    )}
+                  </TouchableOpacity>
+                );
+              })}
+            </ScrollView>
+          </View>
+        </View>
+      </Modal>
     </View>
   );
 }
@@ -455,14 +546,14 @@ const styles = StyleSheet.create({
   topBarActions: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
+    gap: 6,
   },
   iconButton: {
     backgroundColor: COLORS.surfaceElevated,
     borderWidth: 1,
     borderColor: COLORS.border,
     borderRadius: 10,
-    paddingHorizontal: 10,
+    paddingHorizontal: 9,
     paddingVertical: 7,
   },
   iconButtonMuted: {
@@ -470,18 +561,20 @@ const styles = StyleSheet.create({
     backgroundColor: COLORS.crimsonSoft,
   },
   iconButtonText: {
-    fontSize: 15,
+    fontSize: 13,
+    fontWeight: '700',
+    color: COLORS.text,
   },
   smallOutlineButton: {
     borderWidth: 1,
     borderColor: COLORS.border,
     borderRadius: 10,
-    paddingHorizontal: 12,
+    paddingHorizontal: 10,
     paddingVertical: 7,
   },
   smallOutlineText: {
     color: COLORS.text,
-    fontSize: 13,
+    fontSize: 12,
     fontWeight: '600',
   },
   progressContainer: {
@@ -631,8 +724,6 @@ const styles = StyleSheet.create({
     lineHeight: 22,
   },
   dialogueText: {
-    fontSize: 18,
-    lineHeight: 29,
     color: COLORS.ink,
   },
   cueCard: {
@@ -828,5 +919,78 @@ const styles = StyleSheet.create({
     color: COLORS.gold,
     fontSize: 15,
     fontWeight: '700',
+  },
+  modalBackdrop: {
+    flex: 1,
+    backgroundColor: 'rgba(0,0,0,0.72)',
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: 20,
+  },
+  modalCard: {
+    width: '100%',
+    maxWidth: 540,
+    maxHeight: '80%',
+    backgroundColor: COLORS.surface,
+    borderRadius: 18,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    padding: 18,
+  },
+  modalHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 14,
+  },
+  modalTitle: {
+    color: COLORS.gold,
+    fontSize: 17,
+    fontWeight: '800',
+  },
+  modalClose: {
+    color: COLORS.textMuted,
+    fontSize: 20,
+    paddingHorizontal: 6,
+  },
+  modalList: {
+    maxHeight: 440,
+  },
+  sceneItem: {
+    padding: 12,
+    borderRadius: 12,
+    marginBottom: 8,
+    backgroundColor: COLORS.bg,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+  },
+  sceneItemActive: {
+    borderColor: COLORS.gold,
+    backgroundColor: COLORS.goldSoft,
+  },
+  sceneItemTop: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    gap: 8,
+  },
+  sceneItemTitle: {
+    color: COLORS.text,
+    fontWeight: '700',
+    fontSize: 14,
+    flex: 1,
+  },
+  sceneItemTitleActive: {
+    color: COLORS.gold,
+  },
+  sceneItemLine: {
+    color: COLORS.textMuted,
+    fontSize: 12,
+  },
+  sceneItemMeta: {
+    color: COLORS.textMuted,
+    fontSize: 12,
+    marginTop: 4,
+    fontStyle: 'italic',
   },
 });

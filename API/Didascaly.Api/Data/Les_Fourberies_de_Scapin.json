@@ -1,0 +1,5639 @@
+{
+  "metadata": {
+    "title": "Les Fourberies de Scapin",
+    "subtitle": "Comédie en trois actes",
+    "author": "Molière",
+    "year": 1671,
+    "source": "Théâtre Classique / DraCor (CC BY-NC-SA 4.0)"
+  },
+  "characters": [
+    {
+      "name": "SCAPIN",
+      "description": "valet de Léandre, et fourbe"
+    },
+    {
+      "name": "GÉRONTE",
+      "description": "père de Léandre et de Hyacinte"
+    },
+    {
+      "name": "ARGANTE",
+      "description": "père d'Octave et de Zerbinette"
+    },
+    {
+      "name": "OCTAVE",
+      "description": "fils d'Argante, et amant de Hyacinte"
+    },
+    {
+      "name": "LÉANDRE",
+      "description": "fils de Géronte, et amant de Zerbinette"
+    },
+    {
+      "name": "SILVESTRE",
+      "description": "valet d'Octave"
+    },
+    {
+      "name": "ZERBINETTE",
+      "description": "crue Égyptienne, et reconnue fille d'Argante, et amante de Léandre"
+    },
+    {
+      "name": "HYACINTHE",
+      "description": "16 répliques"
+    },
+    {
+      "name": "CARLE",
+      "description": "fourbe"
+    },
+    {
+      "name": "NÉRINE",
+      "description": "nourrice de Hyacinte"
+    }
+  ],
+  "script": [
+    {
+      "lineId": 1,
+      "type": "header",
+      "character": null,
+      "didascaly": "Octave, Silvestre.",
+      "content": "ACTE I — SCÈNE I"
+    },
+    {
+      "lineId": 2,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Ah ! Fâcheuses nouvelles pour un coeur amoureux ! Dures extrémités où je me vois réduit ! Tu viens, Silvestre, d'apprendre au port, que mon père revient ?"
+    },
+    {
+      "lineId": 3,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 4,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Qu'il arrive ce matin même ?"
+    },
+    {
+      "lineId": 5,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Ce matin même"
+    },
+    {
+      "lineId": 6,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Et qu'il revient dans la résolution de me marier ?"
+    },
+    {
+      "lineId": 7,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 8,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Avec une fille du seigneur Géronte ?"
+    },
+    {
+      "lineId": 9,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Du seigneur Géronte."
+    },
+    {
+      "lineId": 10,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Et que cette fille est mandée de Tarente ici pour cela ?"
+    },
+    {
+      "lineId": 11,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 12,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Et tu tiens ces nouvelles de mon oncle ?"
+    },
+    {
+      "lineId": 13,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "De votre oncle."
+    },
+    {
+      "lineId": 14,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "À qui mon père les a mandées par une lettre ?"
+    },
+    {
+      "lineId": 15,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Par une lettre."
+    },
+    {
+      "lineId": 16,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Et cet oncle, dis-tu, suit toutes nos affaires."
+    },
+    {
+      "lineId": 17,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Toutes nos affaires."
+    },
+    {
+      "lineId": 18,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Ah parle, si tu veux, et ne te fais point de la sorte, arracher les mots de la bouche."
+    },
+    {
+      "lineId": 19,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Qu'ai-je à parler davantage ! Vous n'oubliez aucune circonstance, et vous dites les choses tout justement comme elles sont."
+    },
+    {
+      "lineId": 20,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Conseille-moi, du moins, et me dis ce que je dois faire dans ces cruelles conjonctures."
+    },
+    {
+      "lineId": 21,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Ma foi, je m'y trouve autant embarrassé que vous, et j'aurais bon besoin que l'on me conseillât moi-même."
+    },
+    {
+      "lineId": 22,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Je suis assassiné par ce maudit retour."
+    },
+    {
+      "lineId": 23,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Je ne le suis pas moins."
+    },
+    {
+      "lineId": 24,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Lorsque mon père apprendra les choses, je vais voir fondre sur moi un orage soudain d'impétueuses réprimandes."
+    },
+    {
+      "lineId": 25,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Les réprimandes ne sont rien ; et plût au Ciel que j'en fusse quitte à ce prix ! Mais j'ai bien la mine, pour moi, de payer plus cher vos folies, et je vois se former de loin un nuage de coups de bâton qui crèvera sur mes épaules."
+    },
+    {
+      "lineId": 26,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Ô Ciel ! Par où sortir de l'embarras où je me trouve !"
+    },
+    {
+      "lineId": 27,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "C'est à quoi vous deviez songer, avant que de vous y jeter."
+    },
+    {
+      "lineId": 28,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Ah tu me fais mourir, par tes leçons hors de saison."
+    },
+    {
+      "lineId": 29,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Vous me faites bien plus mourir par vos actions étourdies."
+    },
+    {
+      "lineId": 30,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Que dois-je faire ? Quelle résolution prendre ? À quel remède recourir ?"
+    },
+    {
+      "lineId": 31,
+      "type": "header",
+      "character": null,
+      "didascaly": "Scapin, Octave, Silvestre.",
+      "content": "ACTE I — SCÈNE II"
+    },
+    {
+      "lineId": 32,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Qu'est-ce, Seigneur Octave, qu'avez-vous ? Qu'y a-t-il ? Quel désordre est-ce là ? Je vous vois tout troublé."
+    },
+    {
+      "lineId": 33,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Ah, mon pauvre Scapin, je suis perdu ; je suis désespéré ; je suis le plus infortuné de tous les hommes."
+    },
+    {
+      "lineId": 34,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Comment ?"
+    },
+    {
+      "lineId": 35,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "N'as-tu rien appris de ce qui me regarde ?"
+    },
+    {
+      "lineId": 36,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non."
+    },
+    {
+      "lineId": 37,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Mon père arrive avec le Seigneur Géronte, et ils me veulent marier."
+    },
+    {
+      "lineId": 38,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Hé bien, qu'y a-t-il là de si funeste ?"
+    },
+    {
+      "lineId": 39,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Hélas ! Tu ne sais pas la cause de mon inquiétude ?"
+    },
+    {
+      "lineId": 40,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non ; mais il ne tiendra qu'à vous que je ne la sache bientôt ; et je suis homme consolatif, homme à m'intéresser aux affaires des jeunes gens."
+    },
+    {
+      "lineId": 41,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Ah ! Scapin, si tu pouvais trouver quelque invention, forger quelque machine, pour me tirer de la peine où je suis, je croirais t'être redevable de plus que de la vie."
+    },
+    {
+      "lineId": 42,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "À vous dire la vérité, il y a peu de choses qui me soient impossibles, quand je m'en veux mêler. J'ai sans doute reçu du Ciel un génie assez beau pour toutes les fabriques de ces gentillesses d'esprit, de ces galanteries ingénieuses à qui le vulgaire ignorant donne le nom de fourberies ; et je puis dire, sans vanité, qu'on n'a guère vu d'homme qui fût plus habile ouvrier de ressorts et d'intrigues ; qui ait acquis plus de gloire que moi dans ce noble métier : mais, ma foi, le mérite est trop maltraité aujourd'hui, et j'ai renoncé à toutes choses depuis certain chagrin d'une affaire qui m'arriva."
+    },
+    {
+      "lineId": 43,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Comment ? Quelle affaire, Scapin ?"
+    },
+    {
+      "lineId": 44,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Une aventure où je me brouillai avec la justice."
+    },
+    {
+      "lineId": 45,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "La justice !"
+    },
+    {
+      "lineId": 46,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui, nous eûmes un petit démêlé ensemble."
+    },
+    {
+      "lineId": 47,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Toi, et la Justice !"
+    },
+    {
+      "lineId": 48,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui. Elle en usa fort mal avec moi, et je me dépitai de telle sorte contre l'ingratitude du siècle, que je résolus de ne plus rien faire. Baste. Ne laissez pas de me conter votre aventure."
+    },
+    {
+      "lineId": 49,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Tu sais, Scapin, qu'il y a deux mois que le seigneur Géronte, et mon père, s'embarquèrent ensemble pour un voyage qui regarde certain commerce où leurs intérêts sont mêlés."
+    },
+    {
+      "lineId": 50,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je sais cela."
+    },
+    {
+      "lineId": 51,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Et que Léandre et moi nous fûmes laissés par nos pères ; moi sous la conduite de Silvestre ; et Léandre sous ta direction."
+    },
+    {
+      "lineId": 52,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui : je me suis fort bien acquitté de ma charge."
+    },
+    {
+      "lineId": 53,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Quelque temps après, Léandre fit rencontre d'une jeune égyptienne dont il devint amoureux."
+    },
+    {
+      "lineId": 54,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je sais cela encore."
+    },
+    {
+      "lineId": 55,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Comme nous sommes grands amis, il me fit aussitôt confidence de son amour, et me mena voir cette fille, que je trouvai belle à la vérité, mais non pas tant qu'il voulait que je la trouvasse. Il ne m'entretenait que d'elle chaque jour ; m'exagérait à tous moments sa beauté et sa grâce ; me louait son esprit, et me parlait avec transport des charmes de son entretien, dont il me rapportait jusqu'aux moindres paroles, qu'il s'efforçait toujours de me faire trouver les plus spirituelles du monde. Il me querellait quelquefois de n'être pas assez sensible aux choses qu'il me venait dire, et me blâmait sans cesse de l'indifférence où j'étais pour les jeux de l'amour."
+    },
+    {
+      "lineId": 56,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je ne vois pas encore où ceci veut aller."
+    },
+    {
+      "lineId": 57,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Un jour que je l'accompagnais pour aller chez les gens qui gardent l'objet de ses voeux, nous entendîmes, dans une petite maison d'une rue écartée, quelques plaintes mêlées de beaucoup de sanglots. Nous demandons ce que c'est. Une femme nous dit, en soupirant, que nous pouvions voir là quelque chose de pitoyable en des personnes étrangères ; et qu'à moins que d'être insensibles, nous en serions touchés."
+    },
+    {
+      "lineId": 58,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Où est-ce que cela nous mène ?"
+    },
+    {
+      "lineId": 59,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "La curiosité me fit presser Léandre de voir ce que c'était. Nous entrons dans une salle, où nous voyons une vieille femme mourante, assistée d'une servante qui faisait des regrets, et d'une jeune fille toute fondante en larmes, la plus belle et la plus touchante qu'on puisse jamais voir."
+    },
+    {
+      "lineId": 60,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ah, ah."
+    },
+    {
+      "lineId": 61,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Un autre aurait paru effroyable en l'état où elle était ; car elle n'avait pour habillement qu'une méchante petite jupe, avec des brassières de nuit qui étaient de simple futaine ; et sa coiffure était une cornette jaune, retroussée au haut de sa tête, qui laissait tomber en désordre ses cheveux sur ses épaules ; et cependant, faite comme cela, elle brillait de mille attraits, et ce n'était qu'agréments et que charmes que toute sa personne."
+    },
+    {
+      "lineId": 62,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je sens venir les choses."
+    },
+    {
+      "lineId": 63,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Si tu l'avais vue, Scapin, en l'état que je dis, tu l'aurais trouvée admirable."
+    },
+    {
+      "lineId": 64,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oh je n'en doute point ; et sans l'avoir vue, je vois bien qu'elle était tout à fait charmante."
+    },
+    {
+      "lineId": 65,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Ses larmes n'étaient point de ces larmes désagréables qui défigurent un visage ; elle avait à pleurer, une grâce touchante ; et sa douleur était la plus belle du monde."
+    },
+    {
+      "lineId": 66,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je vois tout cela."
+    },
+    {
+      "lineId": 67,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Elle faisait fondre chacun en larmes, en se jetant amoureusement sur le corps de cette mourante, qu'elle appelait sa chère mère ; et il n'y avait personne qui n'eût l'âme percée de voir un si bon naturel."
+    },
+    {
+      "lineId": 68,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "En effet, cela est touchant ; et je vois bien que ce bon naturel-là vous la fit aimer."
+    },
+    {
+      "lineId": 69,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Ah ! Scapin, un barbare l'aurait aimée."
+    },
+    {
+      "lineId": 70,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Assurément. Le moyen de s'en empêcher ?"
+    },
+    {
+      "lineId": 71,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Après quelques paroles, dont je tâchai d'adoucir la douleur de cette charmante affligée, nous sortîmes de là ; et demandant à Léandre ce qu'il lui semblait de cette personne, il me répondit froidement qu'il la trouvait assez jolie. Je fus piqué de la froideur avec laquelle il m'en parlait, et je ne voulus point lui découvrir l'effet que ses beautés avaient fait sur mon âme."
+    },
+    {
+      "lineId": 72,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Si vous n'abrégez ce récit, nous en voilà pour jusqu'à demain. Laissez-le-moi finir en deux mots. Son coeur prend feu dès ce moment. Il ne saurait plus vivre, qu'il n'aille consoler son aimable affligée. Ses fréquentes visites sont rejetées de la servante, devenue la gouvernante par le trépas de la mère : voilà mon homme au désespoir. Il presse, supplie, conjure ; point d'affaire. On lui dit que la fille, quoique sans bien, et sans appui, est de famille honnête ; et qu'à moins que de l'épouser, on ne peut souffrir ses poursuites. Voilà son amour augmenté par les difficultés. Il consulte dans sa tête, agite, raisonne, balance, prend sa résolution ; le voilà marié avec elle depuis trois jours."
+    },
+    {
+      "lineId": 73,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "J'entends."
+    },
+    {
+      "lineId": 74,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Maintenant mets avec cela le retour imprévu du père, qu'on n'attendait que dans deux mois ; la découverte que l'oncle a faite du secret de notre mariage, et l'autre mariage qu'on veut faire de lui avec la fille que le Seigneur Géronte a eue d'une seconde femme qu'on dit qu'il a épousée à Tarente."
+    },
+    {
+      "lineId": 75,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Et par-dessus tout cela mets encore l'indigence où se trouve cette aimable personne, et l'impuissance où je me vois d'avoir de quoi la secourir."
+    },
+    {
+      "lineId": 76,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Est-ce là tout, vous voilà bien embarrassés tous deux pour une bagatelle. C'est bien là de quoi se tant alarmer. N'as-tu point de honte, toi, de demeurer court à si peu de chose ? Que diable ! Te voilà grand et gros comme père et mère, et tu ne saurais trouver dans ta tête, forger dans ton esprit quelque ruse galante, quelque honnête petit stratagème, pour ajuster vos affaires ? Fi. Peste soit du butor ! Je voudrais bien que l'on m'eût donné autrefois nos vieillards à duper ; je les aurais joués tous deux par-dessous la jambe ; et je n'étais pas plus grand que cela, que je me signalais déjà par cent tours d'adresse jolis."
+    },
+    {
+      "lineId": 77,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "J'avoue que le Ciel ne m'a pas donné tes talents, et que je n'ai pas l'esprit, comme toi, de me brouiller avec la Justice."
+    },
+    {
+      "lineId": 78,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Voici mon aimable Hyacinte."
+    },
+    {
+      "lineId": 79,
+      "type": "header",
+      "character": null,
+      "didascaly": "Hyacinte, Octave, Scapin, Silvestre.",
+      "content": "ACTE I — SCÈNE III"
+    },
+    {
+      "lineId": 80,
+      "type": "dialogue",
+      "character": "HYACINTHE",
+      "didascaly": null,
+      "content": "Ah ! Octave, est-il vrai ce que Silvestre vient de dire à Nérine ? Que votre père est de retour, et qu'il veut vous marier ?"
+    },
+    {
+      "lineId": 81,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Oui, belle Hyacinte, et ces nouvelles m'ont donné une atteinte cruelle. Mais que vois-je ? Vous pleurez ! Pourquoi ces larmes ? Me soupçonnez-vous, dites-moi, de quelque infidélité, et n'êtes-vous pas assurée de l'amour que j'ai pour vous ?"
+    },
+    {
+      "lineId": 82,
+      "type": "dialogue",
+      "character": "HYACINTHE",
+      "didascaly": null,
+      "content": "Oui, Octave, je suis sûre que vous m'aimez ; mais je ne le suis pas que vous m'aimiez toujours."
+    },
+    {
+      "lineId": 83,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Eh peut-on vous aimer, qu'on ne vous aime toute sa vie ?"
+    },
+    {
+      "lineId": 84,
+      "type": "dialogue",
+      "character": "HYACINTHE",
+      "didascaly": null,
+      "content": "J'ai ouï dire, Octave, que votre sexe aime moins longtemps que le nôtre, et que les ardeurs que les hommes font voir sont des feux qui s'éteignent aussi facilement qu'ils naissent."
+    },
+    {
+      "lineId": 85,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Ah ! Ma chère Hyacinte, mon coeur n'est donc pas fait comme celui des autres hommes, et je sens bien pour moi que je vous aimerai jusqu'au tombeau."
+    },
+    {
+      "lineId": 86,
+      "type": "dialogue",
+      "character": "HYACINTHE",
+      "didascaly": null,
+      "content": "Je veux croire que vous sentez ce que vous dites, et je ne doute point que vos paroles ne soient sincères ; mais je crains un pouvoir qui combattra dans votre coeur les tendres sentiments que vous pouvez avoir pour moi. Vous dépendez d'un père, qui veut vous marier à une autre personne ; et je suis sûre que je mourrai, si ce malheur m'arrive."
+    },
+    {
+      "lineId": 87,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Non, belle Hyacinte, il n'y a point de père qui puisse me contraindre à vous manquer de foi, et je me résoudrai à quitter mon pays, et le jour même, s'il est besoin, plutôt qu'à vous quitter. J'ai déjà pris, sans l'avoir vue, une aversion effroyable pour celle que l'on me destine ; et, sans être cruel, je souhaiterais que la mer l'écartât d'ici pour jamais. Ne pleurez donc point, je vous prie, mon aimable Hyacinte, car vos larmes me tuent, et je ne les puis voir sans me sentir percer le coeur."
+    },
+    {
+      "lineId": 88,
+      "type": "dialogue",
+      "character": "HYACINTHE",
+      "didascaly": null,
+      "content": "Puisque vous le voulez, je veux bien essuyer mes pleurs, et j'attendrai d'un oeil constant ce qu'il plaira au Ciel de résoudre de moi."
+    },
+    {
+      "lineId": 89,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Le Ciel nous sera favorable."
+    },
+    {
+      "lineId": 90,
+      "type": "dialogue",
+      "character": "HYACINTHE",
+      "didascaly": null,
+      "content": "Il ne saurait m'être contraire, si vous m'êtes fidèle."
+    },
+    {
+      "lineId": 91,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Je le serai assurément."
+    },
+    {
+      "lineId": 92,
+      "type": "dialogue",
+      "character": "HYACINTHE",
+      "didascaly": null,
+      "content": "Je serai donc heureuse."
+    },
+    {
+      "lineId": 93,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "à part",
+      "content": "Elle n'est pas tant sotte, ma foi, et je la trouve assez passable."
+    },
+    {
+      "lineId": 94,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": "montrant Scapin",
+      "content": "Voici un homme qui pourrait bien, s'il le voulait, nous être, dans tous nos besoins, d'un secours merveilleux."
+    },
+    {
+      "lineId": 95,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "J'ai fait de grands serments de ne me mêler plus du monde ; mais, si vous m'en priez bien fort tous deux, peut-être..."
+    },
+    {
+      "lineId": 96,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Ah ! S'il ne tient qu'à te prier bien fort, pour obtenir ton aide, je te conjure de tout mon coeur de prendre la conduite de notre barque."
+    },
+    {
+      "lineId": 97,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "à Hyacinthe",
+      "content": "Et vous, ne me dites-vous rien ?"
+    },
+    {
+      "lineId": 98,
+      "type": "dialogue",
+      "character": "HYACINTHE",
+      "didascaly": null,
+      "content": "Je vous conjure, à son exemple, par tout ce qui vous est le plus cher au monde, de vouloir servir notre amour."
+    },
+    {
+      "lineId": 99,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Il faut se laisser vaincre, et avoir de l'humanité. Allez, je veux m'employer pour vous."
+    },
+    {
+      "lineId": 100,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Crois que..."
+    },
+    {
+      "lineId": 101,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Chut ! Allez-vous-en, vous, et soyez en repos. Et vous, préparez-vous à soutenir avec fermeté l'abord de votre père."
+    },
+    {
+      "lineId": 102,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Je t'avoue que cet abord me fait trembler par avance, et j'ai une timidité naturelle que je ne saurais vaincre."
+    },
+    {
+      "lineId": 103,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Il faut pourtant paraître ferme au premier choc, de peur que sur votre faiblesse il ne prenne le pied de vous mener comme un enfant. Là, tâchez de vous composer par étude. Un peu de hardiesse, et songez à répondre résolument sur tout ce qu'il pourra vous dire."
+    },
+    {
+      "lineId": 104,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Je ferai du mieux que je pourrai."
+    },
+    {
+      "lineId": 105,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Çà, essayons un peu, pour vous accoutumer. Répétons un peu votre rôle et voyons si vous ferez bien. Allons. La mine résolue, la tête haute, les regards assurés."
+    },
+    {
+      "lineId": 106,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Comme cela ?"
+    },
+    {
+      "lineId": 107,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Encore un peu davantage."
+    },
+    {
+      "lineId": 108,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Ainsi ?"
+    },
+    {
+      "lineId": 109,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Bon. Imaginez-vous que je suis votre père qui arrive, et répondez-moi fermement, comme si c'était à lui-même. Comment, pendard, vaurien, infâme, fils indigne d'un père comme moi, oses-tu bien paraître devant mes yeux après tes bons déportements, après le lâche tour que tu m'as joué pendant mon absence ? Est-ce là le fruit de mes soins, maraud, est-ce là le fruit de mes soins ? Le respect qui m'est dû ? Le respect que tu me conserves ? \" Allons donc. Tu as l'insolence, fripon, de t'engager sans le consentement de ton père, de contracter un mariage clandestin ? Réponds-moi, coquin, réponds-moi. Voyons un peu tes belles raisons. Oh que diable, vous demeurez interdit."
+    },
+    {
+      "lineId": 110,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "C'est que je m'imagine que c'est mon père que j'entends."
+    },
+    {
+      "lineId": 111,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Eh oui. C'est par cette raison qu'il ne faut pas être comme un innocent."
+    },
+    {
+      "lineId": 112,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Je m'en vais prendre plus de résolution, et je répondrai fermement."
+    },
+    {
+      "lineId": 113,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Assurément ?"
+    },
+    {
+      "lineId": 114,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Assurément."
+    },
+    {
+      "lineId": 115,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Voilà votre père qui vient."
+    },
+    {
+      "lineId": 116,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Ô Ciel ! Je suis perdu."
+    },
+    {
+      "lineId": 117,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Holà, Octave, demeurez. Octave. Le voilà enfui. Quelle pauvre espèce d'homme ! Ne laissons pas d'attendre le vieillard."
+    },
+    {
+      "lineId": 118,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Que lui dirai-je ?"
+    },
+    {
+      "lineId": 119,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Laisse-moi dire, moi, et ne fais que me suivre."
+    },
+    {
+      "lineId": 120,
+      "type": "header",
+      "character": null,
+      "didascaly": "Argante, Scapin, Silvestre.",
+      "content": "ACTE I — SCÈNE IV"
+    },
+    {
+      "lineId": 121,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": "se croyant seul",
+      "content": "A-t-on jamais ouï parler d'une action pareille à celle-là ?"
+    },
+    {
+      "lineId": 122,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "à Silvestre",
+      "content": "Il a déjà appris l'affaire, et elle lui tient si fort en tête, que tout seul il en parle haut."
+    },
+    {
+      "lineId": 123,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": "se croyant seul",
+      "content": "Voilà une témérité bien grande !"
+    },
+    {
+      "lineId": 124,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "à Silvestre",
+      "content": "Écoutons-le un peu."
+    },
+    {
+      "lineId": 125,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": "se croyant seul",
+      "content": "Je voudrais bien savoir ce qu'ils me pourront dire sur ce beau mariage."
+    },
+    {
+      "lineId": 126,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "à part",
+      "content": "Nous y avons songé."
+    },
+    {
+      "lineId": 127,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": "se croyant seul",
+      "content": "Tâcheront-ils de me nier la chose ?"
+    },
+    {
+      "lineId": 128,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non, nous n'y pensons pas."
+    },
+    {
+      "lineId": 129,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Ou s'ils entreprendront de l'excuser ?"
+    },
+    {
+      "lineId": 130,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "à part",
+      "content": "Celui-là se pourra faire."
+    },
+    {
+      "lineId": 131,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": "se croyant seul",
+      "content": "Prétendront-ils m'amuser par des contes en l'air ?"
+    },
+    {
+      "lineId": 132,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Peut-être."
+    },
+    {
+      "lineId": 133,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Tous leurs discours seront inutiles."
+    },
+    {
+      "lineId": 134,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Nous allons voir."
+    },
+    {
+      "lineId": 135,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Ils ne m'en donneront point à garder."
+    },
+    {
+      "lineId": 136,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ne jurons de rien."
+    },
+    {
+      "lineId": 137,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je saurai mettre mon pendard de fils en lieu de sûreté."
+    },
+    {
+      "lineId": 138,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Nous y pourvoirons."
+    },
+    {
+      "lineId": 139,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Et pour le coquin de Silvestre, je le rouerai de coups."
+    },
+    {
+      "lineId": 140,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "J'étais bien étonné s'il m'oubliait."
+    },
+    {
+      "lineId": 141,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Ah, Ah, Vous voilà donc, sage gouverneur de famille, beau directeur de jeunes gens."
+    },
+    {
+      "lineId": 142,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Monsieur, je suis ravi de vous voir de retour."
+    },
+    {
+      "lineId": 143,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Bonjour, Scapin, vous avez suivi mes ordres vraiment d'une belle manière, et mon fils s'est comporté fort sagement pendant mon absence."
+    },
+    {
+      "lineId": 144,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Vous vous portez bien, à ce que je vois ?"
+    },
+    {
+      "lineId": 145,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": "À Silvestre.",
+      "content": "Assez bien.\nTu ne dis mot, coquin, tu ne dis mot."
+    },
+    {
+      "lineId": 146,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Votre voyage a-t-il été bon ?"
+    },
+    {
+      "lineId": 147,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Mon_Dieu, fort bon. Laisse-moi un peu quereller en repos."
+    },
+    {
+      "lineId": 148,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Vous voulez quereller ?"
+    },
+    {
+      "lineId": 149,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Oui, je veux quereller."
+    },
+    {
+      "lineId": 150,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Et qui, Monsieur ?"
+    },
+    {
+      "lineId": 151,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Ce maraud-là."
+    },
+    {
+      "lineId": 152,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Pourquoi ?"
+    },
+    {
+      "lineId": 153,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Tu n'as pas ouï parler de ce qui s'est passé dans mon absence ?"
+    },
+    {
+      "lineId": 154,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "J'ai bien ouï parler de quelque petite chose."
+    },
+    {
+      "lineId": 155,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Comment quelque petite chose ! Une action de cette nature ?"
+    },
+    {
+      "lineId": 156,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Vous avez quelque raison."
+    },
+    {
+      "lineId": 157,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Une hardiesse pareille à celle-là ?"
+    },
+    {
+      "lineId": 158,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Cela est vrai."
+    },
+    {
+      "lineId": 159,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Un fils qui se marie sans le consentement de son père ?"
+    },
+    {
+      "lineId": 160,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui, il y a quelque chose à dire à cela. Mais je serais d'avis que vous ne fissiez point de bruit."
+    },
+    {
+      "lineId": 161,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je ne suis pas de cet avis, moi, et je veux faire du bruit tout mon soûl. Quoi? Tu ne trouves pas que j'ai tous les sujets du monde d'être en colère ?"
+    },
+    {
+      "lineId": 162,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Si fait. J'y ai d'abord été, moi, lorsque j'ai su la chose, et je me suis intéressé pour vous, jusqu'à quereller votre fils. Demandez-lui un peu quelles belles réprimandes je lui ai faites, et comme je l'ai chapitré sur le peu de respect qu'il gardait à un père dont il devait baiser les pas ? On ne peut pas lui mieux parler, quand ce serait vous-même. Mais quoi, je me suis rendu à la raison, et j'ai considéré que, dans le fond, il n'a pas tant de tort qu'on pourrait croire."
+    },
+    {
+      "lineId": 163,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Que me viens-tu conter ? Il n'a pas tant de tort de s'aller marier de but en blanc avec une inconnue ?"
+    },
+    {
+      "lineId": 164,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Que voulez-vous ? Il y a été poussé par sa destinée."
+    },
+    {
+      "lineId": 165,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Ah, ah, voici une raison la plus belle du monde. On n'a plus qu'à commettre tous les crimes imaginables, tromper, voler, assassiner, et dire pour excuse qu'on y a été poussé par sa destinée."
+    },
+    {
+      "lineId": 166,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Mon_Dieu, vous prenez mes paroles trop en philosophe. Je veux dire qu'il s'est trouvé fatalement engagé dans cette affaire."
+    },
+    {
+      "lineId": 167,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Et pourquoi s'y engageait-il ?"
+    },
+    {
+      "lineId": 168,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Voulez-vous qu'il soit aussi sage que vous ? Les jeunes gens sont jeunes, et n'ont pas toute la prudence qu'il leur faudrait pour ne rien faire que de raisonnable ; témoin notre Léandre, qui malgré toutes mes leçons, malgré toutes mes remontrances, est allé faire de son côté pis encore que votre fils. Je voudrais bien savoir si vous-même n'avez pas été jeune, et n'avez pas dans votre temps fait des fredaines comme les autres. J'ai ouï dire, moi, que vous avez été autrefois un compagnon parmi les femmes, que vous faisiez de votre drôle avec les plus galantes de ce temps-là ; et que vous n'en approchiez point que vous ne poussassiez à bout."
+    },
+    {
+      "lineId": 169,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Cela est vrai, j'en demeure d'accord ; mais je m'en suis toujours tenu à la galanterie, et je n'ai point été jusqu'à faire ce qu'il a fait."
+    },
+    {
+      "lineId": 170,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Que vouliez-vous qu'il fît ? Il voit une jeune personne qui lui veut du bien ; (car il tient cela de vous, d'être aimé de toutes les femmes.) Il la trouve charmante. Il lui rend des visites ; lui conte des douceurs, soupire galamment, fait le passionné. Elle se rend à sa poursuite. Il pousse sa fortune. Le voilà surpris avec elle par ses parents, qui la force à la main le contraignent de l'épouser."
+    },
+    {
+      "lineId": 171,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": "à part",
+      "content": "L'habile fourbe que voilà !"
+    },
+    {
+      "lineId": 172,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Eussiez-vous voulu qu'il se fût laissé tuer ? Il vaut mieux encore être marié qu'être mort."
+    },
+    {
+      "lineId": 173,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "On ne m'a pas dit que l'affaire se soit ainsi passée."
+    },
+    {
+      "lineId": 174,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "montrant Silvestre",
+      "content": "Demandez-lui plutôt. Il ne vous dira pas le contraire."
+    },
+    {
+      "lineId": 175,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": "à Silvestre",
+      "content": "C'est par force qu'il a été marié ?"
+    },
+    {
+      "lineId": 176,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Oui, Monsieur."
+    },
+    {
+      "lineId": 177,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Voudrais-je vous mentir ?"
+    },
+    {
+      "lineId": 178,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Il devait donc aller tout aussitôt protester de violence chez un notaire."
+    },
+    {
+      "lineId": 179,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "C'est ce qu'il n'a pas voulu faire."
+    },
+    {
+      "lineId": 180,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Cela m'aurait donné plus de facilité à rompre ce mariage."
+    },
+    {
+      "lineId": 181,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Rompre ce mariage !"
+    },
+    {
+      "lineId": 182,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 183,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Vous ne le romprez point."
+    },
+    {
+      "lineId": 184,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je ne le romprai point ?"
+    },
+    {
+      "lineId": 185,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non."
+    },
+    {
+      "lineId": 186,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Quoi ? Je n'aurai pas pour moi les droits de père, et la raison de la violence qu'on a faite à mon fils ?"
+    },
+    {
+      "lineId": 187,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "C'est une chose dont il ne demeurera pas d'accord."
+    },
+    {
+      "lineId": 188,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Il n'en demeurera pas d'accord ?"
+    },
+    {
+      "lineId": 189,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non."
+    },
+    {
+      "lineId": 190,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Mon fils ?"
+    },
+    {
+      "lineId": 191,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Votre fils. Voulez-vous qu'il confesse qu'il ait été capable de crainte, et que ce soit par force qu'on lui ait fait faire les choses ? Il n'a garde d'aller avouer cela. Ce serait se faire tort, et se montrer indigne d'un père comme vous."
+    },
+    {
+      "lineId": 192,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je me moque de cela."
+    },
+    {
+      "lineId": 193,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Il faut, pour son honneur, et pour le vôtre, qu'il dise dans le monde que c'est de bon gré qu'il l'a épousée."
+    },
+    {
+      "lineId": 194,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Et je veux moi, pour mon honneur et pour le sien, qu'il dise le contraire."
+    },
+    {
+      "lineId": 195,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non, je suis sûr qu'il ne le fera pas."
+    },
+    {
+      "lineId": 196,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je l'y forcerai bien."
+    },
+    {
+      "lineId": 197,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Il ne le fera pas, vous dis-je."
+    },
+    {
+      "lineId": 198,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Il le fera, ou je le déshériterai."
+    },
+    {
+      "lineId": 199,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Vous ?"
+    },
+    {
+      "lineId": 200,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Moi."
+    },
+    {
+      "lineId": 201,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Bon."
+    },
+    {
+      "lineId": 202,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Comment, bon ?"
+    },
+    {
+      "lineId": 203,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Vous ne le déshériterez point."
+    },
+    {
+      "lineId": 204,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je ne le déshériterai point ?"
+    },
+    {
+      "lineId": 205,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non."
+    },
+    {
+      "lineId": 206,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Non ?"
+    },
+    {
+      "lineId": 207,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non."
+    },
+    {
+      "lineId": 208,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Hoy. Voici qui est plaisant. Je ne déshériterai pas mon fils."
+    },
+    {
+      "lineId": 209,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non, vous dis-je."
+    },
+    {
+      "lineId": 210,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Qui m'en empêchera ?"
+    },
+    {
+      "lineId": 211,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Vous-même."
+    },
+    {
+      "lineId": 212,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Moi ?"
+    },
+    {
+      "lineId": 213,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui. Vous n'aurez pas ce coeur-là."
+    },
+    {
+      "lineId": 214,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je l'aurai."
+    },
+    {
+      "lineId": 215,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Vous vous moquez."
+    },
+    {
+      "lineId": 216,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je ne me moque point."
+    },
+    {
+      "lineId": 217,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "La tendresse paternelle fera son office."
+    },
+    {
+      "lineId": 218,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Elle ne fera rien."
+    },
+    {
+      "lineId": 219,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui, oui."
+    },
+    {
+      "lineId": 220,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je vous dis que cela sera."
+    },
+    {
+      "lineId": 221,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Bagatelles."
+    },
+    {
+      "lineId": 222,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Il ne faut point dire bagatelles."
+    },
+    {
+      "lineId": 223,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Mon_Dieu, je vous connais, vous êtes bon naturellement."
+    },
+    {
+      "lineId": 224,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je ne suis point bon, et je suis méchant quand je veux. Finissons ce discours qui m'échauffe la bile. Va-t'en, pendard, va-t'en me chercher mon fripon, tandis que j'irai rejoindre le seigneur Géronte, pour lui conter ma disgrâce."
+    },
+    {
+      "lineId": 225,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Monsieur, si je vous puis être utile en quelque chose, vous n'avez qu'à me commander."
+    },
+    {
+      "lineId": 226,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je vous remercie. Ah ! Pourquoi faut-il qu'il soit fils unique ! Et que n'ai-je à cette heure la fille que le Ciel m'a ôtée, pour la faire mon héritière !"
+    },
+    {
+      "lineId": 227,
+      "type": "header",
+      "character": null,
+      "didascaly": "Scapin, Silvestre.",
+      "content": "ACTE I — SCÈNE V"
+    },
+    {
+      "lineId": 228,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "J'avoue que tu es un grand homme, et voilà l'affaire en bon train ; mais l'argent, d'autre part nous presse, pour notre subsistance, et nous avons de tous côtés des gens qui aboient après nous."
+    },
+    {
+      "lineId": 229,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Laisse-moi faire, la machine est trouvée. Je cherche seulement dans ma tête un homme qui nous soit affidé, pour jouer un personnage dont j'ai besoin. Attends. Tiens-toi un peu. Enfonce ton bonnet en méchant garçon. Campe-toi sur un pied. Mets la main au côté. Fais les yeux furibonds. Marche un peu en roi de théâtre. Voilà qui est bien. Suis-moi. J'ai des secrets pour déguiser ton visage et ta voix."
+    },
+    {
+      "lineId": 230,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Je te conjure au moins de ne m'aller point brouiller avec la Justice."
+    },
+    {
+      "lineId": 231,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Va, va : nous partagerons les périls en frères ; et trois ans de galère de plus ou de moins, ne sont pas pour arrêter un noble coeur."
+    },
+    {
+      "lineId": 232,
+      "type": "header",
+      "character": null,
+      "didascaly": "Géronte, Argante.",
+      "content": "ACTE II — SCÈNE I"
+    },
+    {
+      "lineId": 233,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Oui, sans doute, par le temps qu'il fait, nous aurons ici nos gens aujourd'hui ; et un matelot qui vient de Tarente, m'a assuré qu'il avait vu mon homme qui était près de s'embarquer. Mais l'arrivée de ma fille trouvera les choses mal disposées à ce que nous nous proposions ; et ce que vous venez de m'apprendre de votre fils, rompt étrangement les mesures que nous avions prises ensemble."
+    },
+    {
+      "lineId": 234,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Ne vous mettez pas en peine : je vous réponds de renverser tout cet obstacle, et j'y vais travailler de ce pas."
+    },
+    {
+      "lineId": 235,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ma foi, Seigneur Argante, voulez-vous que je vous dise ; l'éducation des enfants est une chose à quoi il faut s'attacher fortement."
+    },
+    {
+      "lineId": 236,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Sans doute. À quel propos cela ?"
+    },
+    {
+      "lineId": 237,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "À propos de ce que les mauvais déportements des jeunes gens viennent le plus souvent de la mauvaise éducation que leurs pères leur donnent."
+    },
+    {
+      "lineId": 238,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Cela arrive parfois. Mais que voulez-vous dire par là ?"
+    },
+    {
+      "lineId": 239,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ce que je veux dire par là ?"
+    },
+    {
+      "lineId": 240,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 241,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Que si vous aviez, en brave père, bien morigéné votre fils, il ne vous aurait pas joué le tour qu'il vous a fait."
+    },
+    {
+      "lineId": 242,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Fort bien. De sorte donc que vous avez bien mieux morig[é]né le vôtre ?"
+    },
+    {
+      "lineId": 243,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Sans doute, et je serais bien fâché qu'il m'eût rien fait approchant de cela."
+    },
+    {
+      "lineId": 244,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Et si ce fils que vous avez en brave père si bien morigéné, avait fait pis encore que le mien ; eh ?"
+    },
+    {
+      "lineId": 245,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Comment ?"
+    },
+    {
+      "lineId": 246,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Comment."
+    },
+    {
+      "lineId": 247,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Qu'est-ce que cela veut dire ?"
+    },
+    {
+      "lineId": 248,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Cela veut dire, Seigneur Géronte, qu'il ne faut pas être si prompt à condamner la conduite des autres ; et que ceux qui veulent gloser, doivent bien regarder chez eux s'il n'y a rien qui cloche."
+    },
+    {
+      "lineId": 249,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Je n'entends point cette énigme."
+    },
+    {
+      "lineId": 250,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "On vous l'expliquera."
+    },
+    {
+      "lineId": 251,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Est-ce que vous auriez ouï dire quelque chose de mon fils ?"
+    },
+    {
+      "lineId": 252,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Cela se peut faire."
+    },
+    {
+      "lineId": 253,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Et quoi encore ?"
+    },
+    {
+      "lineId": 254,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Votre Scapin, dans mon dépit, ne m'a dit la chose qu'en gros ; et vous pourrez de lui, ou de quelque autre, être instruit du détail. Pour moi, je vais vite consulter un avocat, et aviser des biais que j'ai à prendre. Jusqu'au revoir."
+    },
+    {
+      "lineId": 255,
+      "type": "header",
+      "character": null,
+      "didascaly": "Léandre, Géronte.",
+      "content": "ACTE II — SCÈNE II"
+    },
+    {
+      "lineId": 256,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Que pourrait-ce être que cette affaire-ci ? Pis encore que le sien ? Pour moi, je ne vois pas ce que l'on peut faire de pis ; et je trouve que se marier sans le consentement de son père est une action qui passe tout ce qu'on peut s'imaginer. Ah vous voilà."
+    },
+    {
+      "lineId": 257,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": "en courant à lui pour l'embrasser",
+      "content": "Ah ! Mon père, que j'ai de joie de vous voir de retour !"
+    },
+    {
+      "lineId": 258,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": "refusant de l'embrasser",
+      "content": "Doucement. Parlons un peu d'affaire."
+    },
+    {
+      "lineId": 259,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Souffrez que je vous embrasse, et que..."
+    },
+    {
+      "lineId": 260,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": "le repoussant encore",
+      "content": "Doucement, vous dis-je."
+    },
+    {
+      "lineId": 261,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Quoi, vous me refusez, mon père, de vous exprimer mon transport par mes embrassements !"
+    },
+    {
+      "lineId": 262,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Oui, nous avons quelque chose à démêler ensemble."
+    },
+    {
+      "lineId": 263,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Et quoi ?"
+    },
+    {
+      "lineId": 264,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Tenez-vous, que je vous vois en face."
+    },
+    {
+      "lineId": 265,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Comment ?"
+    },
+    {
+      "lineId": 266,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Regardez-moi entre deux yeux."
+    },
+    {
+      "lineId": 267,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Hé bien ?"
+    },
+    {
+      "lineId": 268,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Qu'est-ce donc qu'il s'est passé ici ?"
+    },
+    {
+      "lineId": 269,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Ce qui s'est passé ?"
+    },
+    {
+      "lineId": 270,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Oui. Qu'avez-vous fait dans mon absence ?"
+    },
+    {
+      "lineId": 271,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Que voulez-vous, mon père, que j'ai fait ?"
+    },
+    {
+      "lineId": 272,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ce n'est pas moi qui veux que vous ayez fait, mais qui demande ce que c'est que vous avez fait."
+    },
+    {
+      "lineId": 273,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Moi, je n'ai fait aucune chose dont vous ayez lieu de vous plaindre."
+    },
+    {
+      "lineId": 274,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Aucune chose ?"
+    },
+    {
+      "lineId": 275,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Non."
+    },
+    {
+      "lineId": 276,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Vous êtes bien résolu."
+    },
+    {
+      "lineId": 277,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "C'est que je suis sûr de mon innocence."
+    },
+    {
+      "lineId": 278,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Scapin pourtant a dit de vos nouvelles."
+    },
+    {
+      "lineId": 279,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Scapin !"
+    },
+    {
+      "lineId": 280,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ah, ah, ce mot vous fait rougir."
+    },
+    {
+      "lineId": 281,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Il vous a dit quelque chose de moi ?"
+    },
+    {
+      "lineId": 282,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ce lieu n'est pas tout à fait propre à vuider cette affaire, et nous allons l'examiner ailleurs. Qu'on se rende au logis. J'y vais revenir tout à l'heure. Ah, traître, s'il faut que tu me déshonores, je te renonce pour mon fils ; et tu peux bien pour jamais te résoudre à fuir de ma présence."
+    },
+    {
+      "lineId": 283,
+      "type": "header",
+      "character": null,
+      "didascaly": "Octave, Scapin, Léandre.",
+      "content": "ACTE II — SCÈNE III"
+    },
+    {
+      "lineId": 284,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Me trahir de cette manière ! Un coquin, qui doit par cent raisons être le premier à cacher les choses que je lui confie, est le premier à les aller découvrir à mon père. Ah ! Je jure le Ciel, que cette trahison ne demeurera pas impunie."
+    },
+    {
+      "lineId": 285,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Mon cher Scapin, que ne dois-je point à tes soins ! Que tu es un homme admirable ! Et que le Ciel m'est favorable, de t'envoyer à mon secours !"
+    },
+    {
+      "lineId": 286,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Ah, ah, vous voilà. Je suis ravi de vous trouver, Monsieur le coquin."
+    },
+    {
+      "lineId": 287,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Monsieur, votre serviteur. C'est trop d'honneur que vous me faites."
+    },
+    {
+      "lineId": 288,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": "en mettant l'épée à la main",
+      "content": "Vous faites le méchant plaisant. Ah ! Je vous apprendrai..."
+    },
+    {
+      "lineId": 289,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "se mettant à genoux",
+      "content": "Monsieur."
+    },
+    {
+      "lineId": 290,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": "se mettant entre-deux pour empêcher Léandre de le frapper",
+      "content": "Ah, Léandre."
+    },
+    {
+      "lineId": 291,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Non, Octave, ne me retenez point, je vous prie."
+    },
+    {
+      "lineId": 292,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Eh, Monsieur."
+    },
+    {
+      "lineId": 293,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": "le retenant",
+      "content": "De grâce !"
+    },
+    {
+      "lineId": 294,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": "voulant frapper Scapin",
+      "content": "Laissez-moi contenter mon ressentiment."
+    },
+    {
+      "lineId": 295,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Au nom de l'amitié, Léandre, ne le maltraitez point."
+    },
+    {
+      "lineId": 296,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Monsieur, que vous ai-je fait ?"
+    },
+    {
+      "lineId": 297,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": "voulant le frapper",
+      "content": "Ce que tu m'as fait, traître !"
+    },
+    {
+      "lineId": 298,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": "le retenant",
+      "content": "Eh doucement."
+    },
+    {
+      "lineId": 299,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Non, Octave, je veux qu'il me confesse lui-même tout à l'heure la perfidie qu'il m'a faite. Oui, coquin, je sais le trait que tu m'as joué, on vient de me l'apprendre ; et tu ne croyais pas peut-être que l'on me dût révéler ce secret ; mais je veux en avoir la confession de ta propre bouche, ou je vais te passer cette épée au travers du corps."
+    },
+    {
+      "lineId": 300,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ah ! Monsieur, auriez-vous bien ce coeur-là ?"
+    },
+    {
+      "lineId": 301,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Parle donc."
+    },
+    {
+      "lineId": 302,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je vous ai fait quelque chose, Monsieur ?"
+    },
+    {
+      "lineId": 303,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Oui, coquin ; et ta conscience ne te dit que trop ce que c'est."
+    },
+    {
+      "lineId": 304,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je vous assure que je l'ignore."
+    },
+    {
+      "lineId": 305,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": "s'avançant pour le frapper",
+      "content": "Tu l'ignores !"
+    },
+    {
+      "lineId": 306,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": "le retenant",
+      "content": "Léandre."
+    },
+    {
+      "lineId": 307,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Hé bien, Monsieur, puisque vous le voulez, je vous confesse que j'ai bu avec mes amis ce petit quartaut de vin d'Espagne dont on vous fit présent il y a quelques jours ; et que c'est moi qui fis une fente au tonneau, et répandis de l'eau autour, pour faire croire que le vin s'était échappé."
+    },
+    {
+      "lineId": 308,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "C'est toi, pendard, qui m'as bu mon vin d'Espagne, et qui as été cause que j'ai tant querellé la servante, croyant que c'était elle qui m'avait fait le tour ?"
+    },
+    {
+      "lineId": 309,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui, Monsieur, je vous en demande pardon."
+    },
+    {
+      "lineId": 310,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Je suis bien aise d'apprendre cela ; mais ce n'est pas l'affaire dont il est question maintenant."
+    },
+    {
+      "lineId": 311,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ce n'est pas cela, Monsieur ?"
+    },
+    {
+      "lineId": 312,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Non, c'est une autre affaire qui me touche bien plus, et je veux que tu me la dises."
+    },
+    {
+      "lineId": 313,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Monsieur, je ne me souviens pas d'avoir fait autre chose."
+    },
+    {
+      "lineId": 314,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": "voulant le frapper",
+      "content": "Tu ne veux pas parler ?"
+    },
+    {
+      "lineId": 315,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Eh."
+    },
+    {
+      "lineId": 316,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": "le retenant",
+      "content": "Tout doux."
+    },
+    {
+      "lineId": 317,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui, Monsieur, il est vrai qu'il y a trois semaines que vous m'envoyâtes porter, le soir, une petite montre à la jeune égyptienne que vous aimez. Je revins au logis mes habits tout couverts de boue, et le visage plein de sang, et vous dis que j'avais trouvé des voleurs qui m'avaient bien battu, et m'avaient dérobé la montre. C'était moi, Monsieur, qui l'avais retenue."
+    },
+    {
+      "lineId": 318,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "C'est toi qui as retenu ma montre ?"
+    },
+    {
+      "lineId": 319,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui, Monsieur, afin de voir quelle heure il est."
+    },
+    {
+      "lineId": 320,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Ah, ah, j'apprends ici de jolies choses, et j'ai un serviteur fort fidèle vraiment. Mais ce n'est pas encore cela que je demande."
+    },
+    {
+      "lineId": 321,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ce n'est pas cela ?"
+    },
+    {
+      "lineId": 322,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Non, infâme, c'est autre chose encore que je veux que tu me confesses."
+    },
+    {
+      "lineId": 323,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Peste !"
+    },
+    {
+      "lineId": 324,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Parle vite, j'ai hâte."
+    },
+    {
+      "lineId": 325,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Monsieur, voilà tout ce que j'ai fait."
+    },
+    {
+      "lineId": 326,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": "voulant frapper Scapin",
+      "content": "Voilà tout ?"
+    },
+    {
+      "lineId": 327,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": "se mettant au-devant",
+      "content": "Eh."
+    },
+    {
+      "lineId": 328,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Hé bien oui, Monsieur, vous vous souvenez de ce loup-garou il y a six mois qui vous donna tant de coups de bâton la nuit, et vous pensa faire rompre le cou dans une cave où vous tombâtes en fuyant."
+    },
+    {
+      "lineId": 329,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Hé bien ?"
+    },
+    {
+      "lineId": 330,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "C'était moi, Monsieur, qui faisais le loup-garou."
+    },
+    {
+      "lineId": 331,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "C'était toi, traître, qui faisais le loup-garou ?"
+    },
+    {
+      "lineId": 332,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui, Monsieur, seulement pour vous faire peur, et vous ôter l'envie de nous faire courir toutes les nuits comme vous aviez de coutume."
+    },
+    {
+      "lineId": 333,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Je saurai me souvenir en temps et lieu de tout ce que je viens d'apprendre. Mais je veux venir au fait, et que tu me confesses ce que tu as dit à mon père."
+    },
+    {
+      "lineId": 334,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "À votre père ?"
+    },
+    {
+      "lineId": 335,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Oui, fripon, à mon père."
+    },
+    {
+      "lineId": 336,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je ne l'ai pas seulement vu depuis son retour."
+    },
+    {
+      "lineId": 337,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Tu ne l'as pas vu ?"
+    },
+    {
+      "lineId": 338,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non, Monsieur."
+    },
+    {
+      "lineId": 339,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Assurément."
+    },
+    {
+      "lineId": 340,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Assurément. C'est une chose que je vais vous faire dire par lui-même."
+    },
+    {
+      "lineId": 341,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "C'est de sa bouche que je le tiens pourtant."
+    },
+    {
+      "lineId": 342,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Avec votre permission, il n'a pas dit la vérité."
+    },
+    {
+      "lineId": 343,
+      "type": "header",
+      "character": null,
+      "didascaly": "Carle, Scapin, Léandre, Octave.",
+      "content": "ACTE II — SCÈNE IV"
+    },
+    {
+      "lineId": 344,
+      "type": "dialogue",
+      "character": "CARLE",
+      "didascaly": null,
+      "content": "Monsieur, je vous apporte une nouvelle qui est fâcheuse pour votre amour ?"
+    },
+    {
+      "lineId": 345,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Comment ?"
+    },
+    {
+      "lineId": 346,
+      "type": "dialogue",
+      "character": "CARLE",
+      "didascaly": null,
+      "content": "Vos égyptiens sont sur le point de vous enlever Zerbinette ; et elle-même, les larmes aux yeux, m'a chargé de venir promptement vous dire, que si dans deux heures vous ne songez à leur porter l'argent qu'il vous ont demandé pour elle, vous l'allez perdre pour jamais."
+    },
+    {
+      "lineId": 347,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Dans deux heures ?"
+    },
+    {
+      "lineId": 348,
+      "type": "dialogue",
+      "character": "CARLE",
+      "didascaly": null,
+      "content": "Dans deux heures."
+    },
+    {
+      "lineId": 349,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Ah, mon pauvre Scapin, j'implore ton secours."
+    },
+    {
+      "lineId": 350,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "passant devant lui avec un air fier",
+      "content": "Ah, mon pauvre Scapin. Je suis mon pauvre Scapin à cette heure qu'on a besoin de moi."
+    },
+    {
+      "lineId": 351,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Va, je te pardonne tout ce que tu viens de me dire, et pis encore, si tu me l'as fait."
+    },
+    {
+      "lineId": 352,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non, non, ne me pardonnez rien. Passez-moi votre épée au travers du corps. Je serai ravi que vous me tuiez."
+    },
+    {
+      "lineId": 353,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Non. Je te conjure plutôt de me donner la vie, en servant mon amour."
+    },
+    {
+      "lineId": 354,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Point, point, vous ferez mieux de me tuer."
+    },
+    {
+      "lineId": 355,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Tu m'es trop précieux ; et je te prie de vouloir employer pour moi ce génie admirable, qui vient à bout de toute chose."
+    },
+    {
+      "lineId": 356,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non, tuez-moi, vous dis-je."
+    },
+    {
+      "lineId": 357,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Ah, de grâce, ne songe plus à tout cela, et pense à me donner le secours que je te demande."
+    },
+    {
+      "lineId": 358,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Scapin, il faut faire quelque chose pour lui."
+    },
+    {
+      "lineId": 359,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Le moyen, après une avanie de la sorte ?"
+    },
+    {
+      "lineId": 360,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Je te conjure d'oublier mon emportement, et de me prêter ton adresse."
+    },
+    {
+      "lineId": 361,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Je joins mes prières aux siennes."
+    },
+    {
+      "lineId": 362,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "J'ai cette insulte-là sur le coeur."
+    },
+    {
+      "lineId": 363,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Il faut quitter ton ressentiment."
+    },
+    {
+      "lineId": 364,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Voudrais-tu m'abandonner, Scapin, dans la cruelle extrémité où se voit mon amour ?"
+    },
+    {
+      "lineId": 365,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Me venir faire à l'improviste un affront comme celui-là !"
+    },
+    {
+      "lineId": 366,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "J'ai tort, je le confesse."
+    },
+    {
+      "lineId": 367,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Me traiter de coquin, de fripon, de pendard, d'infâme !"
+    },
+    {
+      "lineId": 368,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "J'en ai tous les regrets du monde."
+    },
+    {
+      "lineId": 369,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Me vouloir passer son épée au travers du corps !"
+    },
+    {
+      "lineId": 370,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Je t'en demande pardon de tout mon coeur ; et s'il ne tient qu'à me jeter à tes genoux, tu m'y vois, Scapin, pour te conjurer encore une fois de ne me point abandonner."
+    },
+    {
+      "lineId": 371,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Ah ma foi, Scapin, il se faut rendre à cela."
+    },
+    {
+      "lineId": 372,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Levez-vous. Une autre fois, ne soyez point si prompt."
+    },
+    {
+      "lineId": 373,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Me promets-tu de travailler pour moi ?"
+    },
+    {
+      "lineId": 374,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "On y songera."
+    },
+    {
+      "lineId": 375,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Mais tu sais que le temps presse."
+    },
+    {
+      "lineId": 376,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ne vous mettez pas en peine. Combien est-ce qu'il vous faut ?"
+    },
+    {
+      "lineId": 377,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Cinq cents écus."
+    },
+    {
+      "lineId": 378,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Et à vous ?"
+    },
+    {
+      "lineId": 379,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Deux cents pistoles."
+    },
+    {
+      "lineId": 380,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je veux tirer cet argent de vos pères. Pour ce qui est du vôtre, la machine est déjà toute trouvée : et quant au vôtre, bien qu'avare au dernier degré, il y faudra moins de façons encore ; car vous savez que, pour l'esprit, il n'en a pas grâces à Dieu grande provision, et je le livre pour une espèce d'homme à qui l'on fera toujours croire tout ce que l'on voudra. Cela ne vous offense point, il ne tombe entre lui et vous aucun soupçon de ressemblance ; et vous savez assez l'opinion de tout le monde, qui veut qu'il ne soit votre père que pour la forme."
+    },
+    {
+      "lineId": 381,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Tout beau, Scapin."
+    },
+    {
+      "lineId": 382,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Bon, bon ; on fait bien scrupule de cela, vous moquez-vous ? Mais j'aperçois venir le père d'Octave. Commençons par lui, puisqu'il se présente. Allez-vous-en tous deux. Et vous, avertissez votre Silvestre de venir vite jouer son rôle."
+    },
+    {
+      "lineId": 383,
+      "type": "header",
+      "character": null,
+      "didascaly": "Argante, Scapin.",
+      "content": "ACTE II — SCÈNE V"
+    },
+    {
+      "lineId": 384,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "à part",
+      "content": "Le voilà qui rumine."
+    },
+    {
+      "lineId": 385,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": "se croyant seul",
+      "content": "Avoir si peu de conduite et de considération ! S'aller jeter dans un engagement comme celui-là ! Ah, ah, jeunesse impertinente !"
+    },
+    {
+      "lineId": 386,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Monsieur, votre serviteur."
+    },
+    {
+      "lineId": 387,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Bonjour, Scapin."
+    },
+    {
+      "lineId": 388,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Vous rêvez à l'affaire de votre fils."
+    },
+    {
+      "lineId": 389,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je t'avoue que cela me donne un furieux chagrin."
+    },
+    {
+      "lineId": 390,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Monsieur, la vie est mêlée de traverses. Il est bon de s'y tenir sans cesse préparé ; et j'ai ouï dire il y a longtemps une parole d'un ancien, que j'ai toujours retenue."
+    },
+    {
+      "lineId": 391,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Quoi ?"
+    },
+    {
+      "lineId": 392,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Que pour peu qu'un père de famille ait été absent de chez lui, il doit promener son esprit sur tous les fâcheux accidents que son retour peut rencontrer ; se figurer sa maison brûlée, son argent dérobé, sa femme morte, son fils estropié, sa fille subornée ; et ce qu'il trouve qu'il ne lui est point arrivé, l'imputer à bonne fortune. Pour moi, j'ai pratiqué toujours cette leçon dans ma petite philosophie ; et je ne suis jamais revenu au logis, que je ne me sois tenu prêt à la colère de mes maîtres, aux réprimandes, aux injures, aux coups de pied au cul, aux bastonnades, aux étrivières ; et ce qui a manqué à m'arriver, j'en ai rendu grâce à mon bon destin."
+    },
+    {
+      "lineId": 393,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Voilà qui est bien ; mais ce mariage impertinent qui trouble celui que nous voulons faire, est une chose que je ne puis souffrir, et je viens de consulter des avocats pour le faire casser."
+    },
+    {
+      "lineId": 394,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ma foi, Monsieur, si vous m'en croyez, vous tâcherez, par quelque autre voie, d'accommoder l'affaire. Vous savez ce que c'est que les procès en ce pays-ci, et vous allez vous enfoncer dans d'étranges épines."
+    },
+    {
+      "lineId": 395,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Tu as raison, je le vois bien. Mais quelle autre voie ?"
+    },
+    {
+      "lineId": 396,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je pense que j'en ai trouvé une. La compassion que m'a donnée tantôt votre chagrin m'a obligé à chercher dans ma tête quelque moyen pour vous tirer d'inquiétude : car je ne saurais voir d'honnêtes pères chagrinés par leurs enfants que cela ne m'émeuve ; et de tout temps je me suis senti pour votre personne une inclination particulière."
+    },
+    {
+      "lineId": 397,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je te suis obligé."
+    },
+    {
+      "lineId": 398,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "J'ai donc été trouver le frère de cette fille qui a été épousée. C'est un de ces braves de profession, de ces gens qui sont tous coups d'épée ; qui ne parlent que d'échiner, et ne font non plus de conscience de tuer un homme, que d'avaler un verre de vin. Je l'ai mis sur ce mariage ; lui ai fait voir quelle facilité offrait la raison de la violence pour le faire casser, vos prérogatives du nom de père, et l'appui que vous donnerait auprès de la Justice et votre droit, et votre argent, et vos amis. Enfin je l'ai tant tourné de tous les côtés, qu'il a prêté l'oreille aux propositions que je lui ai faites d'ajuster l'affaire pour quelque somme ; et il donnera son consentement à rompre le mariage, pourvu que vous lui donniez de l'argent."
+    },
+    {
+      "lineId": 399,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Et qu'a-t-il demandé ?"
+    },
+    {
+      "lineId": 400,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oh d'abord, des choses par-dessus les maisons."
+    },
+    {
+      "lineId": 401,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Et quoi ?"
+    },
+    {
+      "lineId": 402,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Des choses extravagantes."
+    },
+    {
+      "lineId": 403,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Mais encore ?"
+    },
+    {
+      "lineId": 404,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Il ne parlait pas moins que de cinq ou six cents pistoles."
+    },
+    {
+      "lineId": 405,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Cinq ou six cents fièvres quartaines qui le puissent serrer. Se moque-t-il des gens ?"
+    },
+    {
+      "lineId": 406,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "C'est ce que je lui ai dit. J'ai rejeté bien loin de pareilles propositions, et je lui ai bien fait entendre que vous n'étiez point une dupe, pour vous demander des cinq ou six cents pistoles. Enfin, après plusieurs discours, voici où s'est réduit le résultat de notre conférence. Nous voilà au temps, m'a-t-il dit, que je dois partir pour l'armée. Je suis après à m'équiper, et le besoin que j'ai de quelque argent, me fait consentir, malgré moi à ce qu'on me propose. Il me faut un cheval de service, et je n'en saurais avoir un qui soit tant soit peu raisonnable à moins de soixante pistoles."
+    },
+    {
+      "lineId": 407,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Hé bien ! Pour soixante pistoles, je les donne."
+    },
+    {
+      "lineId": 408,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Il faudra le harnais et les pistolets ; et cela ira bien à vingt pistoles encore."
+    },
+    {
+      "lineId": 409,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Vingt pistoles, et soixante, ce serait quatre-vingts."
+    },
+    {
+      "lineId": 410,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Justement."
+    },
+    {
+      "lineId": 411,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "C'est beaucoup ; mais soit, je consens à cela."
+    },
+    {
+      "lineId": 412,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Il me faut aussi un cheval pour monter mon valet, qui coûtera bien trente pistoles."
+    },
+    {
+      "lineId": 413,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Comment, diantre ! Qu'il se promène ; il n'aura rien du tout."
+    },
+    {
+      "lineId": 414,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Monsieur."
+    },
+    {
+      "lineId": 415,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Non, c'est un impertinent."
+    },
+    {
+      "lineId": 416,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Voulez-vous que son valet aille à pied ?"
+    },
+    {
+      "lineId": 417,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Qu'il aille comme il lui plaira, et le maître aussi."
+    },
+    {
+      "lineId": 418,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Mon_Dieu ! Monsieur, ne vous arrêtez point à peu de chose. N'allez point plaider, je vous prie, et donnez tout pour vous sauver des mains de la justice."
+    },
+    {
+      "lineId": 419,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Hé bien soit, je me résous à donner encore ces trente pistoles."
+    },
+    {
+      "lineId": 420,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Il me faut encore, a-t-il dit, un mulet pour porter..."
+    },
+    {
+      "lineId": 421,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Oh qu'il aille au diable avec son mulet ; c'en est trop, et nous irons devant les juges."
+    },
+    {
+      "lineId": 422,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "De grâce, Monsieur..."
+    },
+    {
+      "lineId": 423,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Non, je n'en ferai rien."
+    },
+    {
+      "lineId": 424,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Monsieur, un petit mulet."
+    },
+    {
+      "lineId": 425,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je ne lui donnerais pas seulement un âne."
+    },
+    {
+      "lineId": 426,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Considérez..."
+    },
+    {
+      "lineId": 427,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Non j'aime mieux plaider."
+    },
+    {
+      "lineId": 428,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Eh, Monsieur, de quoi parlez-vous là, et à quoi vous résolvez-vous ? Jetez les yeux sur les détours de la justice. Voyez combien d'appels et de degrés de juridiction, combien de procédures embarrassantes ; combien d'animaux ravissants, par les griffes desquels il vous faudra passer, sergents, procureurs, avocats, greffiers, substituts, rapporteurs, juges, et leurs clercs. Il n'y pas un de tous ces gens-là qui, pour la moindre chose, ne soit capable de donner un soufflet au meilleur droit du monde. Un sergent baillera de faux exploits, sur quoi vous serez condamné sans que vous le sachiez. Votre procureur s'entendra avec votre partie, et vous vendra à beaux deniers comptants. Votre avocat, gagné de même, ne se trouvera point lorsqu'on plaidera votre cause, ou dira des raisons qui ne feront que battre la campagne, et n'iront point au fait. Le greffier délivrera par contumace des sentences et arrêts contre vous. Le clerc du rapporteur soustraira des pièces, ou le rapporteur même ne dira pas ce qu'il a vu. Et quand, par les plus grandes précautions du monde vous aurez paré tout cela, vous serez ébahi que vos juges auront été sollicités contre vous ou par des gens dévots, ou par des femmes qu'ils aimeront. Eh, Monsieur, si vous le pouvez sauvez-vous de cet enfer-là. C'est être damné dès ce monde, que d'avoir à plaider ; et la seule pensée d'un procès serait capable de me faire fuir jusqu'aux Indes."
+    },
+    {
+      "lineId": 429,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "À combien est-ce qu'il fait monter le mulet ?"
+    },
+    {
+      "lineId": 430,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Monsieur, pour le mulet, pour son cheval, et celui de son homme, pour le harnais et les pistolets, et pour payer quelque petite chose qu'il doit à son hôtesse, il demande en tout deux cents pistoles."
+    },
+    {
+      "lineId": 431,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Deux cents pistoles ?"
+    },
+    {
+      "lineId": 432,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 433,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": "se promenant en colère le long du théâtre",
+      "content": "Allons, allons, nous plaiderons."
+    },
+    {
+      "lineId": 434,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Faites réflexion..."
+    },
+    {
+      "lineId": 435,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je plaiderai."
+    },
+    {
+      "lineId": 436,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ne vous allez point jeter..."
+    },
+    {
+      "lineId": 437,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je veux plaider."
+    },
+    {
+      "lineId": 438,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Mais pour plaider, il vous faudra de l'argent. Il vous en faudra pour l'exploit ; il vous en faudra pour le contrôle. Il vous en faudra pour la procuration, pour la présentation, conseils, productions ; et journées du procureur. Il vous en faudra pour les consultations et plaidoiries des avocats ; pour le droit de retirer le sac, et pour les grosses d'écritures. Il vous en faudra pour le rapport des substituts ; pour les épices de conclusion ; pour l'enregistrement du greffier, façon d'appointement, sentences et arrêts, contrôles, signatures, et expéditions de leurs clercs, sans parler de tous les présents qu'il vous faudra faire. Donnez cet argent-là à cet homme-ci, vous voilà hors d'affaire."
+    },
+    {
+      "lineId": 439,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Comment, deux cents pistoles ?"
+    },
+    {
+      "lineId": 440,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui, vous y gagnerez. J'ai fait un petit calcul en moi-même de tous les frais de la justice ; et j'ai trouvé qu'en donnant deux cents pistoles à votre homme, vous en aurez de reste pour le moins cent cinquante, sans compter les soins, les pas, et les chagrins que vous épargnerez. Quand il n'y aurait à essuyer que les sottises que disent devant tout le monde de méchants plaisants d'avocats, j'aimerais mieux donner trois cents pistoles, que de plaider."
+    },
+    {
+      "lineId": 441,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je me moque de cela, et je défie les avocats de rien dire de moi."
+    },
+    {
+      "lineId": 442,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Vous ferez ce qu'il vous plaira ; mais si j'étais que de vous, je fuirais les procès."
+    },
+    {
+      "lineId": 443,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je ne donnerai point deux cents pistoles."
+    },
+    {
+      "lineId": 444,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Voici l'homme dont il s'agit."
+    },
+    {
+      "lineId": 445,
+      "type": "header",
+      "character": null,
+      "didascaly": "Silvestre, Argante, Scapin.",
+      "content": "ACTE II — SCÈNE VI"
+    },
+    {
+      "lineId": 446,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Scapin, fais-moi connaître un peu cet Argante, qui est père d'Octave."
+    },
+    {
+      "lineId": 447,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Pourquoi, Monsieur ?"
+    },
+    {
+      "lineId": 448,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Je viens d'apprendre qu'il veut me mettre en procès, et faire rompre par justice le mariage de ma soeur."
+    },
+    {
+      "lineId": 449,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je ne sais pas s'il a cette pensée ; mais il ne veut point consentir aux deux cents pistoles que vous voulez, et il dit que c'est trop."
+    },
+    {
+      "lineId": 450,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": "Argante, pour n'être point vu, se tient, en tremblant, couvert de Scapin.",
+      "content": "Par la mort, par la tête, par le ventre, si je le trouve, je le veux échiner, dussé-je être roué tout vif."
+    },
+    {
+      "lineId": 451,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Monsieur, ce père d'Octave a du coeur, et peut-être ne vous craindra-t-il point."
+    },
+    {
+      "lineId": 452,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Lui ? Lui ? Par le sang, par la tête, s'il était là, je lui donnerais tout à l'heure de l'épée dans le ventre. Qui est cet homme-là ?"
+    },
+    {
+      "lineId": 453,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ce n'est pas lui, Monsieur, ce n'est pas lui."
+    },
+    {
+      "lineId": 454,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "N'est-ce point quelqu'un de ses amis ?"
+    },
+    {
+      "lineId": 455,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non, Monsieur, au contraire, c'est son ennemi capital."
+    },
+    {
+      "lineId": 456,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Son ennemi capital ?"
+    },
+    {
+      "lineId": 457,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 458,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Ah, parbleu, j'en suis ravi. Vous êtes ennemi, Monsieur, de ce faquin d'Argante ; eh ?"
+    },
+    {
+      "lineId": 459,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui, oui, je vous en réponds."
+    },
+    {
+      "lineId": 460,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": "lui prend rudement la main",
+      "content": "Touchez là, touchez. Je vous donne ma parole, et vous jure sur mon honneur, par l'épée que je porte, par tous les serments que je saurais faire, qu'avant la fin du jour je vous déferai de ce maraud fieffé, de ce faquin d'Argante. Reposez-vous sur moi."
+    },
+    {
+      "lineId": 461,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Monsieur, les violences en ce pays-ci ne sont guère souffertes."
+    },
+    {
+      "lineId": 462,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Je me moque de tout, et je n'ai rien à perdre."
+    },
+    {
+      "lineId": 463,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Il se tiendra sur ses gardes assurément ; et il a des parents, des amis, et des domestiques, dont il se fera un secours contre votre ressentiment."
+    },
+    {
+      "lineId": 464,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": "Il met l'épée à la main et pousse de tous les côtés, comme s'il y avait plusieurs personnes devant lui.",
+      "content": "C'est ce que je demande, morbleu ! C'est ce que je demande.\nAh, tête ! Ah, ventre ! Que ne le trouvé-je à cette heure avec tout son secours ! Que ne paraît-il à mes yeux au milieu de trente personnes ! Que ne les vois-je fondre sur moi les armes à la main ! Comment, marauds, vous avez la hardiesse de vous attaquer à moi ? Allons, morbleu, tue, point de quartier. Donnons. Ferme. Poussons. Bon pied, bon oeil. Ah coquins, ah Canaille, vous en voulez par là ; je vous en ferai tâter votre soûl. Soutenez, marauds, soutenez. Allons. À cette botte. À cette autre. À celle-ci. À celle-là. Comment, vous reculez ? Pied ferme, morbleu, pied ferme."
+    },
+    {
+      "lineId": 465,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Eh, eh, eh, Monsieur, nous n'en sommes pas."
+    },
+    {
+      "lineId": 466,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Voilà qui vous apprendra à vous oser jouer de moi."
+    },
+    {
+      "lineId": 467,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Hé bien, vous voyez combien de personnes tuées pour deux cents pistoles. Oh sus, je vous souhaite une bonne fortune."
+    },
+    {
+      "lineId": 468,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": "tout tremblant",
+      "content": "Scapin."
+    },
+    {
+      "lineId": 469,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Plaît-il ?"
+    },
+    {
+      "lineId": 470,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je me résous à donner les deux cents pistoles."
+    },
+    {
+      "lineId": 471,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "J'en suis ravi, pour l'amour de vous."
+    },
+    {
+      "lineId": 472,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Allons le trouver, je les ai sur moi."
+    },
+    {
+      "lineId": 473,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Vous n'avez qu'à me les donner. Il ne faut pas pour votre honneur que vous paraissiez là, après avoir passé ici pour autre que ce que vous êtes ; et de plus, je craindrais qu'en vous faisant connaître il n'allât s'aviser de vous demander davantage."
+    },
+    {
+      "lineId": 474,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Oui ; mais j'aurais été bien aise de voir comme je donne mon argent."
+    },
+    {
+      "lineId": 475,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Est-ce que vous vous défiez de moi ?"
+    },
+    {
+      "lineId": 476,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Non pas, mais..."
+    },
+    {
+      "lineId": 477,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Parbleu, Monsieur, je suis un fourbe, ou je suis honnête homme ; c'est l'un des deux. Est-ce que je voudrais vous tromper, et que dans tout ceci j'ai d'autre intérêt que le vôtre, et celui de mon maître, à qui vous voulez vous allier ? Si je vous suis suspect, je ne me mêle plus de rien, et vous n'avez qu'à chercher, dès cette heure, qui accommodera vos affaires."
+    },
+    {
+      "lineId": 478,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Tiens donc."
+    },
+    {
+      "lineId": 479,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non, Monsieur, ne me confiez point votre argent. Je serai bien aise que vous vous serviez de quelque autre."
+    },
+    {
+      "lineId": 480,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Mon_Dieu, tiens."
+    },
+    {
+      "lineId": 481,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non, vous dis-je, ne vous fiez point à moi. Que sait-on si je ne veux point vous attraper votre argent ?"
+    },
+    {
+      "lineId": 482,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Tiens, te dis-je, ne me fais point contester davantage. Mais songe à bien prendre tes sûretés avec lui."
+    },
+    {
+      "lineId": 483,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Laissez-moi faire, il n'a pas affaire à un sot."
+    },
+    {
+      "lineId": 484,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je vais t'attendre chez moi."
+    },
+    {
+      "lineId": 485,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je ne manquerai pas d'y aller. Et un. Je n'ai qu'à chercher l'autre. Ah, ma foi, le voici. Il semble que le Ciel, l'un après l'autre, les amène dans mes filets."
+    },
+    {
+      "lineId": 486,
+      "type": "header",
+      "character": null,
+      "didascaly": "Géronte, Scapin.",
+      "content": "ACTE II — SCÈNE VII"
+    },
+    {
+      "lineId": 487,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ô Ciel ! Ô disgrâce imprévue ! Ô misérable père ! Pauvre Géronte, que feras-tu ?"
+    },
+    {
+      "lineId": 488,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Que dit-il là de moi, avec ce visage affligé ?"
+    },
+    {
+      "lineId": 489,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "N'y a-t-il personne qui puisse me dire où est le Seigneur Géronte ?"
+    },
+    {
+      "lineId": 490,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Qu'y a-t-il, Scapin ?"
+    },
+    {
+      "lineId": 491,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Où pourrai-je le rencontrer, pour lui dire cette infortune ?"
+    },
+    {
+      "lineId": 492,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Qu'est-ce que c'est donc ?"
+    },
+    {
+      "lineId": 493,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "En vain je cours de tous côtés pour le pouvoir trouver."
+    },
+    {
+      "lineId": 494,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Me voici."
+    },
+    {
+      "lineId": 495,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Il faut qu'il soit caché en quelque endroit qu'on ne puisse point deviner."
+    },
+    {
+      "lineId": 496,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Holà, es-tu aveugle, que tu ne me vois pas ?"
+    },
+    {
+      "lineId": 497,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ah, Monsieur, il n'y a pas moyen de vous rencontrer."
+    },
+    {
+      "lineId": 498,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Il y a une heure que je suis devant toi. Qu'est-ce que c'est donc qu'il y a ?"
+    },
+    {
+      "lineId": 499,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Monsieur..."
+    },
+    {
+      "lineId": 500,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Quoi ?"
+    },
+    {
+      "lineId": 501,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Monsieur, votre fils..."
+    },
+    {
+      "lineId": 502,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Hé bien mon fils..."
+    },
+    {
+      "lineId": 503,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Est tombé dans une disgrâce la plus étrange du monde."
+    },
+    {
+      "lineId": 504,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Et quelle ?"
+    },
+    {
+      "lineId": 505,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je l'ai trouvé tantôt tout triste, de je ne sais quoi que vous lui avez dit, où vous m'avez mêlé assez mal à propos ; et, cherchant à divertir cette tristesse, nous nous sommes allés promener sur le port. Là, entre autres plusieurs choses, nous avons arrêté nos yeux sur une galère turque assez bien équipée. Un jeune Turc de bonne mine nous a invités d'y entrer, et nous a présenté la main. Nous y avons passé ; il nous a fait mille civilités, nous a donné la collation, où nous avons mangé des fruits les plus excellents qui se puissent voir, et bu du vin que nous avons trouvé le meilleur du monde."
+    },
+    {
+      "lineId": 506,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Qu'y a-t-il de si affligeant à tout cela ?"
+    },
+    {
+      "lineId": 507,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Attendez, Monsieur, nous y voici. Pendant que nous mangions, il a fait mettre la galère en mer, et se voyant éloigné du port, il m'a fait mettre dans un esquif, et m'envoie vous dire que, si vous ne lui envoyez par moi tout à l'heure cinq cents écus, il va vous emmener votre fils en Alger."
+    },
+    {
+      "lineId": 508,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Comment, diantre, cinq cents écus ?"
+    },
+    {
+      "lineId": 509,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui, Monsieur ; et de plus, il ne m'a donné pour cela que deux heures."
+    },
+    {
+      "lineId": 510,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ah le pendard de Turc, m'assassiner de la façon !"
+    },
+    {
+      "lineId": 511,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "C'est à vous, Monsieur, d'aviser promptement aux moyens de sauver des fers un fils que vous aimez avec tant de tendresse."
+    },
+    {
+      "lineId": 512,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Que diable allait-il faire dans cette galère ?"
+    },
+    {
+      "lineId": 513,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Il ne songeait pas à ce qui est arrivé."
+    },
+    {
+      "lineId": 514,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Va-t'en, Scapin, va-t'en vite dire à ce Turc, que je vais envoyer la Justice après lui."
+    },
+    {
+      "lineId": 515,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "La justice en pleine mer ! Vous moquez-vous des gens ?"
+    },
+    {
+      "lineId": 516,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Que diable allait-il faire dans cette galère ?"
+    },
+    {
+      "lineId": 517,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Une méchante destinée conduit quelquefois les personnes."
+    },
+    {
+      "lineId": 518,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Il faut, Scapin, il faut que tu fasses ici l'action d'un serviteur fidèle."
+    },
+    {
+      "lineId": 519,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Quoi, Monsieur ?"
+    },
+    {
+      "lineId": 520,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Que tu ailles dire à ce Turc qu'il me renvoie mon fils, et que tu te mets à sa place jusqu'à ce que j'aie amassé la somme qu'il demande."
+    },
+    {
+      "lineId": 521,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Eh, Monsieur, songez-vous à ce que vous dites ? Et vous figurez-vous que ce Turc ait si peu de sens, que d'aller recevoir un misérable comme moi, à la place de votre fils ?"
+    },
+    {
+      "lineId": 522,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Que diable allait-il faire dans cette galère ?"
+    },
+    {
+      "lineId": 523,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Il ne devinait pas ce malheur. Songez, Monsieur, qu'il ne m'a donné que deux heures."
+    },
+    {
+      "lineId": 524,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Tu dis qu'il demande..."
+    },
+    {
+      "lineId": 525,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Cinq cents écus."
+    },
+    {
+      "lineId": 526,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Cinq cents écus ! N'a-t-il point de conscience ?"
+    },
+    {
+      "lineId": 527,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Vraiment oui, de la conscience à un Turc."
+    },
+    {
+      "lineId": 528,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Sait-il bien ce que c'est que cinq cents écus ?"
+    },
+    {
+      "lineId": 529,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui, Monsieur, il sait que c'est mille cinq cents livres."
+    },
+    {
+      "lineId": 530,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Croit-il, le traître, que mille cinq cents livres se trouvent dans le pas d'un cheval ?"
+    },
+    {
+      "lineId": 531,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ce sont des gens qui n'entendent point de raison."
+    },
+    {
+      "lineId": 532,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Mais que diable allait-il faire à cette galère ?"
+    },
+    {
+      "lineId": 533,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Il est vrai ; mais quoi ! On ne prévoyait pas les choses. De grâce, Monsieur, dépêchez."
+    },
+    {
+      "lineId": 534,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Tiens, voilà la clef de mon armoire."
+    },
+    {
+      "lineId": 535,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Bon."
+    },
+    {
+      "lineId": 536,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Tu l'ouvriras."
+    },
+    {
+      "lineId": 537,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Fort bien."
+    },
+    {
+      "lineId": 538,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Tu trouveras une grosse clef du côté gauche, qui est celle de mon grenier."
+    },
+    {
+      "lineId": 539,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 540,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Tu iras prendre toutes les hardes qui sont dans cette grande manne, et tu les vendras aux fripiers, pour aller racheter mon fils."
+    },
+    {
+      "lineId": 541,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "en lui rendant la clef",
+      "content": "Eh, Monsieur, rêvez-vous ? Je n'aurais pas cent francs de tout ce que vous dites ; et de plus, vous savez le peu de temps qu'on m'a donné."
+    },
+    {
+      "lineId": 542,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Mais que diable allait-il faire à cette galère ?"
+    },
+    {
+      "lineId": 543,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oh que de paroles perdues ! Laissez là cette galère, et songez que le temps presse, et que vous courez risque de perdre votre fils. Hélas ! Mon pauvre maître, peut-être que je ne te verrai de ma vie, et qu'à l'heure que je parle, on t'emmène esclave en Alger. Mais le Ciel me sera témoin que j'ai fait pour toi tout ce que j'ai pu ; et que si tu manques à être racheté, il n'en faut accuser que le peu d'amitié d'un père."
+    },
+    {
+      "lineId": 544,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Attends, Scapin, je m'en vais quérir cette somme."
+    },
+    {
+      "lineId": 545,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Dépêchez donc vite, Monsieur, je tremble que l'heure ne sonne."
+    },
+    {
+      "lineId": 546,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "N'est-ce pas quatre cents écus que tu dis ?"
+    },
+    {
+      "lineId": 547,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non, cinq cents écus."
+    },
+    {
+      "lineId": 548,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Cinq cents écus ?"
+    },
+    {
+      "lineId": 549,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 550,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Que diable allait-il faire à cette galère ?"
+    },
+    {
+      "lineId": 551,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Vous avez raison, mais hâtez-vous."
+    },
+    {
+      "lineId": 552,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "N'y avait-il point d'autre promenade ?"
+    },
+    {
+      "lineId": 553,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Cela est vrai. Mais faites promptement."
+    },
+    {
+      "lineId": 554,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ah maudite galère !"
+    },
+    {
+      "lineId": 555,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Cette galère lui tient au coeur."
+    },
+    {
+      "lineId": 556,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": "Il lui présente sa bourse, qu'il ne laisse pourtant pas aller ; et dans ses transports, il fait aller son bras de côté et d'autre, et Scapin le sien pour avoir la bourse.",
+      "content": "Tiens, Scapin, je ne me souvenais pas que je viens justement de recevoir cette somme en or, et je ne croyais pas qu'elle dût m'être si tôt ravie.\nTiens. Va-t'en racheter mon fils."
+    },
+    {
+      "lineId": 557,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui, Monsieur."
+    },
+    {
+      "lineId": 558,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Mais dis à ce Turc que c'est un scélérat."
+    },
+    {
+      "lineId": 559,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 560,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Un infâme."
+    },
+    {
+      "lineId": 561,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 562,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Un homme sans foi, un voleur."
+    },
+    {
+      "lineId": 563,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Laissez-moi faire."
+    },
+    {
+      "lineId": 564,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Qu'il me tire cinq cents écus contre toute sorte de droit."
+    },
+    {
+      "lineId": 565,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 566,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Que je ne les lui donne ni à la mort, ni à la vie."
+    },
+    {
+      "lineId": 567,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Fort bien."
+    },
+    {
+      "lineId": 568,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Et que si jamais je l'attrape, je saurai me venger de lui."
+    },
+    {
+      "lineId": 569,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 570,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": "remet la bourse dans sa poche, et s'en va",
+      "content": "Va, va, vite requérir mon fils."
+    },
+    {
+      "lineId": 571,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "allant après lui",
+      "content": "Holà ! Monsieur."
+    },
+    {
+      "lineId": 572,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Quoi ?"
+    },
+    {
+      "lineId": 573,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Où est donc cet argent ?"
+    },
+    {
+      "lineId": 574,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ne te l'ai-je pas donné ?"
+    },
+    {
+      "lineId": 575,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non vraiment, vous l'avez remis dans votre poche."
+    },
+    {
+      "lineId": 576,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ah, c'est la douleur qui me trouble l'esprit."
+    },
+    {
+      "lineId": 577,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je le vois bien."
+    },
+    {
+      "lineId": 578,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Que diable allait-il faire dans cette galère ? Ah maudite galère ! Traître de Turc à tous les diables !"
+    },
+    {
+      "lineId": 579,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Il ne peut digérer les cinq cents écus que je lui arrache ; mais il n'est pas quitte envers moi, et je veux qu'il me paye en une autre monnaie l'imposture qu'il m'a faite auprès de son fils."
+    },
+    {
+      "lineId": 580,
+      "type": "header",
+      "character": null,
+      "didascaly": "Octave, Léandre, Scapin.",
+      "content": "ACTE II — SCÈNE VIII"
+    },
+    {
+      "lineId": 581,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Hé bien ! Scapin, as-tu réussi pour moi dans ton entreprise ?"
+    },
+    {
+      "lineId": 582,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "As-tu fait quelque chose pour tirer mon amour de la peine où il est ?"
+    },
+    {
+      "lineId": 583,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Voilà deux cents pistoles que j'ai tirées de votre père."
+    },
+    {
+      "lineId": 584,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Ah que tu me donnes de joie !"
+    },
+    {
+      "lineId": 585,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Pour vous, je n'ai pu faire rien."
+    },
+    {
+      "lineId": 586,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": "veut s'en aller",
+      "content": "Il faut donc que j'aille mourir ; et je n'ai que faire de vivre si Zerbinette m'est ôtée."
+    },
+    {
+      "lineId": 587,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Holà, holà, tout doucement. Comme diantre vous allez vite !"
+    },
+    {
+      "lineId": 588,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": "se retourne",
+      "content": "Que veux-tu que je devienne ?"
+    },
+    {
+      "lineId": 589,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Allez, j'ai votre affaire ici."
+    },
+    {
+      "lineId": 590,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": "revient",
+      "content": "Ah tu me redonnes la vie."
+    },
+    {
+      "lineId": 591,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Mais à condition que vous me permettez à moi, une petite vengeance contre votre père, pour le tour qu'il m'a fait."
+    },
+    {
+      "lineId": 592,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Tout ce que tu voudras."
+    },
+    {
+      "lineId": 593,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Vous me le promettez devant témoin."
+    },
+    {
+      "lineId": 594,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 595,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Tenez, voilà cinq cents écus."
+    },
+    {
+      "lineId": 596,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Allons en promptement acheter celle que j'adore."
+    },
+    {
+      "lineId": 597,
+      "type": "header",
+      "character": null,
+      "didascaly": "Zerbinette, Hyacinte, Scapin, Silvestre.",
+      "content": "ACTE III — SCÈNE I"
+    },
+    {
+      "lineId": 598,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Oui, vos amants ont arrêté entre eux que vous fussiez ensemble ; et nous nous acquittons de l'ordre qu'ils nous ont donné."
+    },
+    {
+      "lineId": 599,
+      "type": "dialogue",
+      "character": "HYACINTHE",
+      "didascaly": null,
+      "content": "Un tel ordre n'a rien qui ne me soit fort agréable. Je reçois avec joie une compagnie de la sorte ; et il ne tiendra pas à moi que l'amitié qui est entre les personnes que nous aimons, ne se répande entre nous deux."
+    },
+    {
+      "lineId": 600,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "J'accepte la proposition, et ne suis point personne à reculer, lorsqu'on m'attaque d'amitié."
+    },
+    {
+      "lineId": 601,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Et lorsque c'est d'amour qu'on vous attaque ?"
+    },
+    {
+      "lineId": 602,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Pour l'amour, c'est une autre chose ; on y court un peu plus de risque, et je n'y suis pas si hardie."
+    },
+    {
+      "lineId": 603,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Vous l'êtes, que je crois, contre mon maître maintenant ; et ce qu'il vient de faire pour vous, doit vous donner du coeur pour répondre comme il faut à sa passion."
+    },
+    {
+      "lineId": 604,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Je ne m'y fie encore que de la bonne sorte ; et ce n'est pas assez pour m'assurer entièrement, que ce qu'il vient de faire. J'ai l'humeur enjouée, et sans cesse je ris ; mais tout en riant, je suis sérieuse sur de certains chapitres ; et ton maître s'abusera, s'il croit qu'il lui suffise de m'avoir achetée pour me voir toute à lui. Il doit lui en coûter autre chose que de l'argent ; et pour répondre à son amour de la manière qu'il souhaite, il me faut un don de sa foi qui soit assaisonné de certaines cérémonies qu'on trouve nécessaires."
+    },
+    {
+      "lineId": 605,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "C'est là aussi comme il l'entend. Il ne prétend à vous qu'en tout bien et en tout honneur ; et je n'aurais pas été homme à me mêler de cette affaire, s'il avait une autre pensée."
+    },
+    {
+      "lineId": 606,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "C'est ce que je veux croire, puisque vous me le dites ; mais du côté du père, j'y prévois des empêchements."
+    },
+    {
+      "lineId": 607,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Nous trouverons moyen d'accommoder les choses."
+    },
+    {
+      "lineId": 608,
+      "type": "dialogue",
+      "character": "HYACINTHE",
+      "didascaly": null,
+      "content": "La ressemblance de nos destins doit contribuer encore à faire naître notre amitié ; et nous nous voyons toutes deux dans les mêmes alarmes, toutes deux exposées à la même infortune."
+    },
+    {
+      "lineId": 609,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Vous avez cet avantage, au moins, que vous savez de qui vous êtes née ; et que l'appui de vos parents que vous pouvez faire connaître, est capable d'ajuster tout, peut assurer votre bonheur, et faire donner un consentement au mariage qu'on trouve fait. Mais pour moi je ne rencontre aucun secours dans ce que je puis être, et l'on me voit dans un état qui n'adoucira pas les volontés d'un père qui ne regarde que le bien."
+    },
+    {
+      "lineId": 610,
+      "type": "dialogue",
+      "character": "HYACINTHE",
+      "didascaly": null,
+      "content": "Mais aussi avez-vous cet avantage, que l'on ne tente point par un autre parti, celui que vous aimez."
+    },
+    {
+      "lineId": 611,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Le changement du coeur d'un amant, n'est pas ce qu'on peut le plus craindre. On se peut naturellement croire assez de mérite pour garder sa conquête ; et ce que je vois de plus redoutable dans ces sortes d'affaires, c'est la puissance paternelle, auprès de qui tout le mérite ne sert de rien."
+    },
+    {
+      "lineId": 612,
+      "type": "dialogue",
+      "character": "HYACINTHE",
+      "didascaly": null,
+      "content": "Hélas ! Pourquoi faut-il que de justes inclinations se trouvent traversées ? La douce chose que d'aimer, lorsque l'on ne voit point d'obstacle à ces aimables chaînes dont deux coeurs se lient ensemble !"
+    },
+    {
+      "lineId": 613,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Vous vous moquez ; la tranquillité en amour est un calme désagréable. Un bonheur tout uni, nous devient ennuyeux ; il faut du haut et du bas dans la vie ; et les difficultés qui se mêlent aux choses, réveillent les ardeurs, augmentent les plaisirs."
+    },
+    {
+      "lineId": 614,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Mon_Dieu, Scapin, fais-nous un peu ce récit, qu'on m'a dit qui est si plaisant, du stratagème dont tu t'es avisé pour tirer de l'argent de ton vieillard avare. Tu sais qu'on ne perd point sa peine lorsqu'on me fait un conte, et que je le paye assez bien par la joie qu'on m'y voit prendre."
+    },
+    {
+      "lineId": 615,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Voilà Silvestre qui s'en acquittera aussi bien que moi. J'ai dans la tête certaine petite vengeance, dont je vais goûter le plaisir."
+    },
+    {
+      "lineId": 616,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Pourquoi, de gaieté de coeur, veux-tu chercher à t'attirer de méchantes affaires ?"
+    },
+    {
+      "lineId": 617,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je me plais à tenter des entreprises hasardeuses."
+    },
+    {
+      "lineId": 618,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Je te l'ai déjà dit, tu quitterais le dessein que tu as, si tu m'en voulais croire."
+    },
+    {
+      "lineId": 619,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui, mais c'est moi que j'en croirai."
+    },
+    {
+      "lineId": 620,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "À quoi diable te vas-tu amuser ?"
+    },
+    {
+      "lineId": 621,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "De quoi diable te mets-tu en peine ?"
+    },
+    {
+      "lineId": 622,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "C'est que je vois que sans nécessité tu vas courir risque de t'attirer une venue de coups de bâton."
+    },
+    {
+      "lineId": 623,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Hé bien, c'est aux dépens de mon dos, et non pas du tien."
+    },
+    {
+      "lineId": 624,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Il est vrai que tu es maître de tes épaules, et tu en disposeras comme il te plaira."
+    },
+    {
+      "lineId": 625,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ces sortes de périls ne m'ont jamais arrêté, et je hais ces coeurs pusillanimes qui, pour trop prévoir les suites des choses, n'osent rien entreprendre."
+    },
+    {
+      "lineId": 626,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Nous aurons besoin de tes soins."
+    },
+    {
+      "lineId": 627,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Allez : je vous irai bientôt rejoindre. Il ne sera pas dit qu'impunément on m'ait mis en état de me trahir moi-même, et de découvrir des secrets qu'il était bon qu'on ne sût pas."
+    },
+    {
+      "lineId": 628,
+      "type": "header",
+      "character": null,
+      "didascaly": "Géronte, Scapin.",
+      "content": "ACTE III — SCÈNE II"
+    },
+    {
+      "lineId": 629,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Hé bien, Scapin, comment va l'affaire de mon fils ?"
+    },
+    {
+      "lineId": 630,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Votre fils, Monsieur, est en lieu de sûreté ; mais vous courez maintenant, vous, le péril le plus grand du monde, et je voudrais pour beaucoup que vous fussiez dans votre logis."
+    },
+    {
+      "lineId": 631,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Comment donc ?"
+    },
+    {
+      "lineId": 632,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "À l'heure que je parle, on vous cherche de toutes parts pour vous tuer."
+    },
+    {
+      "lineId": 633,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Moi ?"
+    },
+    {
+      "lineId": 634,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 635,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Et qui ?"
+    },
+    {
+      "lineId": 636,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Le frère de cette personne qu'Octave a épousée. Il croit que le dessein que vous avez de mettre votre fille à la place que tient sa soeur est ce qui pousse le plus fort à faire rompre leur mariage ; et dans cette pensée, il a résolu hautement de décharger son désespoir sur vous, et vous ôter la vie pour venger son honneur. Tous ses amis, gens d'épée comme lui, vous cherchent de tous les côtés, et demandent de vos nouvelles. J'ai vu même deçà et delà des soldats de sa compagnie qui interrogent ceux qu'ils trouvent, et occupent par pelotons toutes les avenues de votre maison. De sorte que vous ne sauriez aller chez vous ; vous ne sauriez faire un pas ni à droit, ni à gauche, que vous ne tombiez dans leurs mains."
+    },
+    {
+      "lineId": 637,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Que ferai-je, mon pauvre Scapin ?"
+    },
+    {
+      "lineId": 638,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "Il se retourne, et fait semblant d'aller voir au bout du théâtre s'il n'y a personne.",
+      "content": "Je ne sais pas, Monsieur ; et voici une étrange affaire. Je tremble pour vous depuis les pieds jusqu'à la tête, et... Attendez."
+    },
+    {
+      "lineId": 639,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": "en tremblant",
+      "content": "Eh ?"
+    },
+    {
+      "lineId": 640,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "en revenant",
+      "content": "Non, non, non, ce n'est rien."
+    },
+    {
+      "lineId": 641,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ne saurais-tu trouver quelque moyen, pour me tirer de peine ?"
+    },
+    {
+      "lineId": 642,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "J'en imagine bien un ; mais je courrais risque moi, de me faire assommer."
+    },
+    {
+      "lineId": 643,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Eh, Scapin, montre-toi serviteur zélé. Ne m'abandonne pas, je te prie."
+    },
+    {
+      "lineId": 644,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je le veux bien. J'ai une tendresse pour vous qui ne saurait souffrir que je vous laisse sans secours."
+    },
+    {
+      "lineId": 645,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Tu en seras récompensé, je t'assure ; et je te promets cet habit-ci, quand je l'aurai un peu usé."
+    },
+    {
+      "lineId": 646,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Attendez. Voici une affaire que je me suis trouvée fort à propos pour vous sauver. Il faut que vous vous mettiez dans ce sac, et que..."
+    },
+    {
+      "lineId": 647,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": "croyant voir quelqu'un",
+      "content": "Ah !"
+    },
+    {
+      "lineId": 648,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non, non, non, non, ce n'est personne. Il faut, dis-je, que vous vous mettiez là-dedans, et que vous gardiez de remuer en aucune façon. Je vous chargerai sur mon dos, comme un paquet de quelque chose, et je vous porterai ainsi au travers de vos ennemis, jusque dans votre maison, où quand nous serons une fois, nous pourrons nous barricader, et envoyer quérir main-forte contre la violence."
+    },
+    {
+      "lineId": 649,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "L'invention est bonne[.]"
+    },
+    {
+      "lineId": 650,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "À part.",
+      "content": "La meilleure du monde. Vous allez voir.\nTu me payeras l'imposture."
+    },
+    {
+      "lineId": 651,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Eh ?"
+    },
+    {
+      "lineId": 652,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Je dis que vos ennemis seront bien attrapés. Mettez-vous bien jusqu'au fond, et surtout prenez garde de ne vous point montrer, et de ne branler pas, quelque chose qui puisse arriver."
+    },
+    {
+      "lineId": 653,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Laisse-moi faire. Je saurai me tenir..."
+    },
+    {
+      "lineId": 654,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "En contrefaisant sa voix. ; À Géronte de sa voix ordinaire. ; Reprenant son ton contrefait. ; À Géronte avec son ton naturel. ; Tout le langage gascon est supposé de celui qu'il contrefait, et le reste de lui. ; Il donne plusieurs coups de bâton sur le sac. ; En se plaignant et remuant le dos, comme s'il avait reçu les coups de bâton.",
+      "content": "Cachez-vous. Voici un spadassin qui vous cherche.\nQuoi, jé n'aurai pas l'abantage dé tuer cé Géronte, et quelqu'un par charité né m'enseignera pas où il est ? »\nNe branlez pas.\n« Cadédis, jé lé trouberai, sé cachât-il au centre dé la terre. »\nNe vous montrez pas.\nOh, l'homme au sac ! Monsieur. Jé té vaille un louis, et m'enseigne où put être Géronte. Vous cherchez le seigneur Géronte ? Oui, mordi ! jé lé cherche. Et pour quelle affaire, Monsieur ? Pour quelle affaire ? Oui. Jé beux, cadédis, lé faire mourir sous les coups de vaton. Oh ! Monsieur, les coups de bâton ne se donnent point à des gens comme lui, et ce n'est pas un homme à être traité de la sorte. Qui, cé fat dé Géronte, cé maraut, cé velître ? Le seigneur Géronte, Monsieur, n'est ni fat, ni maraud, ni belître, et vous devriez, s'il vous plaît, parler d'autre façon. Comment, tu mé traites, à moi, avec cette hautur ? Je défends, comme je dois, un homme d'honneur qu'on offense. Est-ce que tu es des amis dé cé Géronte ? Oui, Monsieur, j'en suis. Ah ! Cadédis, tu es de ses amis, à la vonne hure.\nTiens. Boilà cé que jé té vaille pour lui. Ah, ah, ah ! Ah, Monsieur ! Ah, ah, Monsieur ! Tout beau. Ah, doucement, ah, ah, ah ! Va, porte-lui cela de ma part. Adiusias. Ah ! Diable soit le Gascon. Ah !"
+    },
+    {
+      "lineId": 655,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": "mettant la tête hors du sac",
+      "content": "Ah, Scapin, je n'en puis plus."
+    },
+    {
+      "lineId": 656,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ah, Monsieur, je suis tout moulu, et les épaules me font un mal épouvantable."
+    },
+    {
+      "lineId": 657,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Comment ? C'est sur les miennes qu'il a frappé."
+    },
+    {
+      "lineId": 658,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Nenni, Monsieur, c'était sur mon dos qu'il frappait."
+    },
+    {
+      "lineId": 659,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Que veux-tu dire ? J'ai bien senti les coups, et les sens bien encore."
+    },
+    {
+      "lineId": 660,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Non, vous dis-je, ce n'est que le bout du bâton qui a été jusque sur vos épaules."
+    },
+    {
+      "lineId": 661,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Tu devais donc te retirer un peu plus loin, pour m'épargner..."
+    },
+    {
+      "lineId": 662,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "lui remet la tête dans le sac ; Cet endroit est de même celui du Gascon, pour le changement de langage, et le jeu de théâtre.",
+      "content": "Prenez garde. En voici un autre qui a la mine d'un étranger.\nParti moi courir comme une Basque, et moi ne pouvre point troufair de tout le jour sti tiable de Gironte ? » Cachez-vous bien. Dites-moi un peu fous, Monsir l'homme, s'il ve plaist, fous savoir point où l'est sti Gironte que moi cherchair ? Non, Monsieur, je ne sais point où est Géronte. Dites-moi-le vous frenchemente, moi li fouloir pas grande chose à lui. L'est seulemente pour li donnair un petite régale sur le dos d'un douzaine de coups de bastonne, et de trois ou quatre petites coups d'épée au trafers de son poitrine. Je vous assure, Monsieur, que je ne sais pas où il est. Il me semble que j'y foi remuair quelque chose dans sti sac. Pardonnez-moi, Monsieur. Li est assurémente quelque histoire là tetans. Point du tout, Monsieur. Moi l'avoir enfie de tonner ain coup d'épée dans ste sac. Ah, Monsieur, gardez-vous-en bien. Montre-le-moi un peu fous, ce que c'estre là. Tout beau, Monsieur. Quement, tout beau. Vous n'avez que faire de vouloir voir ce que je porte. Et moi, je le fouloir foir, moi. Vous ne le verrez point. Ahi que de badinemente ! Ce sont hardes qui m'appartiennent. Montre-moi fous, te dis-je. Je n'en ferai rien. Toi ne faire rien ? Non. Moi pailler de ste bastonne dessus les épaules de toi. Je me moque de cela. Ah toi faire le trole. Ahi, ahi, ahi ; ah, Monsieur, ah, ah, ah, ah. Jusqu'au refoir : l'être là un petit leçon pour li apprendre à toi à parlair insolentemente ! Ah ! Peste soit du baragouineux ! Ah !"
+    },
+    {
+      "lineId": 663,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": "sortant sa tête du sac",
+      "content": "Ah ! Je suis roué !"
+    },
+    {
+      "lineId": 664,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ah ! Je suis mort !"
+    },
+    {
+      "lineId": 665,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Pourquoi diantre faut-il qu'ils frappent sur mon dos ?"
+    },
+    {
+      "lineId": 666,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "lui remettant la tête dans le sac ; Il contrefait plusieurs personnes ensemble. ; Géronte met doucement la tête hors du sac et aperçoit la fourberie de Scapin. ; Comme il est prêt de frapper, Géronte sort du sac, et Scapin s'enfuit.",
+      "content": "Prenez garde, voici une demi-douzaine de soldats tout ensemble.\nAllons, tâchons à trouver ce Géronte, cherchons partout. N'épargnons point nos pas. Courons toute la ville. N'oublions aucun lieu. Visitons tout. Furetons de tous les côtés. Par où irons-nous ? Tournons par là. Non, par ici. À gauche. À droit. Nenni. Si fait. Cachez-vous bien. Ah, Camarades, voici son valet. Allons, coquin, il faut que tu nous enseignes où est ton maître. Eh, Messieurs, ne me maltraitez point. Allons, dis-nous où il est. Parle. Hâte-toi. Expédions. Dépêche vite. Tôt. Eh, Messieurs, doucement.\nSi tu ne nous fais trouver ton maître tout à l'heure, nous allons faire pleuvoir sur toi une ondée de coups de bâton. J'aime mieux souffrir toute chose que de vous découvrir mon maître. Nous allons t'assommer. Faites tout ce qu'il vous plaira. Tu as envie d'être battu. Je ne trahirai point mon maître. Ah tu en veux tâter ? Voilà... Oh !"
+    },
+    {
+      "lineId": 667,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ah, infâme ! Ah, traître ! Ah, scélérat ! C'est ainsi que tu m'assassines."
+    },
+    {
+      "lineId": 668,
+      "type": "header",
+      "character": null,
+      "didascaly": "Zerbinette, Géronte.",
+      "content": "ACTE III — SCÈNE III"
+    },
+    {
+      "lineId": 669,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Ah, ah, je veux prendre un peu l'air."
+    },
+    {
+      "lineId": 670,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": "à part, sans voir Zerbinette",
+      "content": "Tu me le payeras, je te jure."
+    },
+    {
+      "lineId": 671,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Ah, ah, ah, ah ; la plaisante histoire, et la bonne dupe que ce vieillard !"
+    },
+    {
+      "lineId": 672,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Il n'y a rien de plaisant à cela ; et vous n'avez que faire d'en rire."
+    },
+    {
+      "lineId": 673,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Quoi ? Que voulez-vous dire, Monsieur ?"
+    },
+    {
+      "lineId": 674,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Je veux dire que vous ne devez pas vous moquer de moi."
+    },
+    {
+      "lineId": 675,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "De vous ?"
+    },
+    {
+      "lineId": 676,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 677,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Comment ? Qui songe à se moquer de vous ?"
+    },
+    {
+      "lineId": 678,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Pourquoi venez-vous ici me rire au nez ?"
+    },
+    {
+      "lineId": 679,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Cela ne vous regarde point, et je ris toute seule d'un conte qu'on vient de me faire, le plus plaisant qu'on puisse entendre. Je ne sais pas si c'est parce que je suis intéressée dans la chose ; mais je n'ai jamais trouvé rien de si drôle qu'un tour qui vient d'être joué par un fils à son père, pour en attraper de l'argent."
+    },
+    {
+      "lineId": 680,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Par un fils à son père, pour en attraper de l'argent ?"
+    },
+    {
+      "lineId": 681,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Oui. Pour peu que vous me pressiez, vous me trouverez assez disposée à vous dire l'affaire, et j'ai une démangeaison naturelle à faire part des contes que je sais."
+    },
+    {
+      "lineId": 682,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Je vous prie de me dire cette histoire."
+    },
+    {
+      "lineId": 683,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Je le veux bien. Je ne risquerai pas grand'chose à vous la dire, et c'est une aventure qui n'est pas pour être longtemps secrète. La destinée a voulu que je me trouvasse parmi une bande de ces personnes qu'on appelle Égyptiens, et qui rôdant de province en province, se mêlent de dire la bonne fortune, et quelquefois de beaucoup d'autres choses. En arrivant dans cette ville, un jeune homme me vit, et conçut pour moi de l'amour. Dès ce moment, il s'attache à mes pas, et le voilà d'abord, comme tous les jeunes gens, qui croient qu'il n'y a qu'à parler, et qu'au moindre mot qu'ils nous disent, leurs affaires sont faites : mais il trouva une fierté qui lui fit un peu corriger ses premières pensées. Il fit connaître sa passion aux gens qui me tenaient, et il les trouva disposés à me laisser à lui moyennant quelque somme. Mais le mal de l'affaire était que mon amant se trouvait dans l'état où l'on voit très souvent la plupart des fils de famille, c'est-à-dire qu'il était un peu dénué d'argent ; et il a un père qui, quoique riche, est un avaricieux fieffé, le plus vilain homme du monde. Attendez. Ne me saurais-je souvenir de son nom ? Haye ! Aidez-moi un peu. Ne pouvez-vous me nommer quelqu'un de cette ville qui soit connu pour être avare au dernier point ?"
+    },
+    {
+      "lineId": 684,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Non."
+    },
+    {
+      "lineId": 685,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Il y a à son nom du ron... ronte. Or... Oronte. Non. Gé... Géronte ; oui, Géronte, justement ; voilà mon vilain, je l'ai trouvé, c'est ce ladre-là que je dis. Pour venir à notre conte, nos gens ont voulu aujourd'hui partir de cette ville ; et mon amant m'allait perdre faute d'argent, si pour en tirer de son père, il n'avait trouvé du secours dans l'industrie d'un serviteur qu'il a. Pour le nom du serviteur, je le sais à merveille. Il s'appelle Scapin ; c'est un homme incomparable, et il mérite toutes les louanges qu'on peut donner."
+    },
+    {
+      "lineId": 686,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ah Coquin que tu es !"
+    },
+    {
+      "lineId": 687,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Voici le stratagème dont il s'est servi pour attraper sa dupe. Ah, ah, ah, ah. Je ne saurais m'en souvenir, que je ne rie de tout mon coeur. Ah, ah, ah. Il est allé trouver ce chien d'avare, ah, ah, ah ; et lui a dit qu'en se promenant sur le port avec son fils, hi, hi, ils avaient vu une galère turque où on les avait invités d'entrer. Qu'un jeune turc leur y avait donné la collation. Ah. Que, tandis qu'ils mangeaient, on avait mis la galère en mer ; et que le turc l'avait renvoyé lui seul à terre dans un esquif, avec ordre de dire au père de son maître, qu'il emmenait son fils en Alger, s'il ne lui envoyait tout à l'heure cinq cents écus, ah, ah, ah. Voilà mon ladre, mon vilain, dans de furieuses angoisses ; et la tendresse qu'il a pour son fils, fait un combat étrange avec son avarice. Cinq cents écus qu'on lui demande, sont justement cinq cents coups de poignard qu'on lui donne, ah, ah, ah. Il ne peut se résoudre à tirer cette somme de ses entrailles ; et la peine qu'il souffre lui fait trouver cent moyens ridicules pour ravoir son fils, ah, ah, ah. Il veut envoyer la justice en mer après la galère du turc, ah, ah, ah. Il sollicite son valet de s'aller offrir à tenir la place de son fils, jusqu'à ce qu'il ait amassé l'argent qu'il n'a pas envie de donner, ah, ah, ah. Il abandonne, pour faire les cinq cents écus, quatre ou cinq vieux habits qui n'en valent pas trente, ah, ah, ah. Le valet lui fait comprendre à tous coups l'impertinence de ses propositions, et chaque réflexion est douloureusement accompagnée d'un, Mais que diable allait-il faire à cette galère ? Ah maudite galère ! Traître de turc ! Enfin, après plusieurs détours, après avoir longtemps gémi et soupiré... Mais il me semble que vous ne riez point de mon conte. Qu'en dites-vous ?"
+    },
+    {
+      "lineId": 688,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Je dis que le jeune homme est un pendard, un insolent, qui sera puni par son père du tour qu'il lui a fait. Que l'Égyptienne est une malavisée, une impertinente, de dire des injures à un homme d'honneur qui saura lui apprendre à venir ici débaucher les enfants de famille ; et que le valet est un scélérat, qui sera par Géronte envoyé au gibet avant qu'il soit demain."
+    },
+    {
+      "lineId": 689,
+      "type": "header",
+      "character": null,
+      "didascaly": "Silvestre, Zerbinette.",
+      "content": "ACTE III — SCÈNE IV"
+    },
+    {
+      "lineId": 690,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Où est-ce donc que vous vous échappez ? Savez-vous bien que vous venez de parler là au père de votre amant ?"
+    },
+    {
+      "lineId": 691,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Je viens de m'en douter, et je me suis adressée à lui-même sans y penser, pour lui conter son histoire."
+    },
+    {
+      "lineId": 692,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Comment, son histoire ?"
+    },
+    {
+      "lineId": 693,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Oui, j'étais toute remplie du conte, et je brûlais de le redire. Mais qu'importe ? Tant pis pour lui. Je ne vois pas que les choses pour nous en puissent être ni pis ni mieux."
+    },
+    {
+      "lineId": 694,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Vous aviez grande envie de babiller ; et c'est avoir bien de la langue, que de ne pouvoir se taire de ses propres affaires."
+    },
+    {
+      "lineId": 695,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "N'aurait-il pas appris cela de quelque autre ?"
+    },
+    {
+      "lineId": 696,
+      "type": "header",
+      "character": null,
+      "didascaly": "Argante, Silvestre.",
+      "content": "ACTE III — SCÈNE V"
+    },
+    {
+      "lineId": 697,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Holà, Silvestre."
+    },
+    {
+      "lineId": 698,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": "à Zerbinette",
+      "content": "Rentrez dans la maison. Voilà mon maître qui m'appelle."
+    },
+    {
+      "lineId": 699,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Vous vous êtes donc accordés, coquin ; vous vous êtes accordés, Scapin, vous, et mon fils, pour me fourber et vous croyez que je l'endure ?"
+    },
+    {
+      "lineId": 700,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Ma foi, Monsieur, si Scapin vous fourbe, je m'en lave les mains, et vous assure que je n'y trempe en aucune façon."
+    },
+    {
+      "lineId": 701,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Nous verrons cette affaire, pendard, nous verrons cette affaire, et je ne prétends pas qu'on me fasse passer la plume par le bec."
+    },
+    {
+      "lineId": 702,
+      "type": "header",
+      "character": null,
+      "didascaly": "Géronte, Argante, Silvestre.",
+      "content": "ACTE III — SCÈNE VI"
+    },
+    {
+      "lineId": 703,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ah, Seigneur Argante, vous me voyez accablé de disgrâce."
+    },
+    {
+      "lineId": 704,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Vous me voyez aussi dans un accablement horrible."
+    },
+    {
+      "lineId": 705,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Le pendard de Scapin, par une fourberie, m'a attrapé cinq cents écus."
+    },
+    {
+      "lineId": 706,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Le même pendard de Scapin, par une fourberie aussi, m'a attrapé deux cents pistoles."
+    },
+    {
+      "lineId": 707,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Il ne s'est pas contenté de m'attraper cinq cents écus, il m'a traité d'une manière que j'ai honte de dire. Mais il me la payera."
+    },
+    {
+      "lineId": 708,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je veux qu'il me fasse raison de la pièce qu'il m'a jouée."
+    },
+    {
+      "lineId": 709,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Et je prétends faire de lui une vengeance exemplaire."
+    },
+    {
+      "lineId": 710,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": "à part",
+      "content": "Plaise au Ciel, que dans tout ceci je n'aie point ma part !"
+    },
+    {
+      "lineId": 711,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Mais ce n'est pas encore tout, seigneur Argante, et un malheur nous est toujours l'avant-coureur d'un autre. Je me réjouissais aujourd'hui de l'espérance d'avoir ma fille, dont je faisais toute ma consolation ; et je viens d'apprendre de mon homme qu'elle est partie il y a longtemps de Tarente, et qu'on y croit qu'elle a péri dans le vaisseau où elle s'embarqua."
+    },
+    {
+      "lineId": 712,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Mais pourquoi, s'il vous plaît, la tenir à Tarente, et ne vous être pas donné la joie de l'avoir avec vous ?"
+    },
+    {
+      "lineId": 713,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "J'ai eu mes raisons pour cela, et des intérêts de famille m'ont obligé jusques ici à tenir fort secret ce second mariage. Mais que vois-je ?"
+    },
+    {
+      "lineId": 714,
+      "type": "header",
+      "character": null,
+      "didascaly": "Nérine, Argante, Géronte, Silvestre.",
+      "content": "ACTE III — SCÈNE VII"
+    },
+    {
+      "lineId": 715,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ah te voilà, Nourrice."
+    },
+    {
+      "lineId": 716,
+      "type": "dialogue",
+      "character": "NÉRINE",
+      "didascaly": "se jetant à ses genoux",
+      "content": "Ah, Seigneur Pandolphe, que..."
+    },
+    {
+      "lineId": 717,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Appelle-moi Géronte, et ne te sers plus de ce nom. Les raisons ont cessé qui m'avaient obligé à le prendre parmi vous à Tarente."
+    },
+    {
+      "lineId": 718,
+      "type": "dialogue",
+      "character": "NÉRINE",
+      "didascaly": null,
+      "content": "Las ! Que ce changement de nom nous a causé de troubles et d'inquiétudes dans les soins que nous avons pris de vous venir chercher ici !"
+    },
+    {
+      "lineId": 719,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Où est ma fille, et sa mère ?"
+    },
+    {
+      "lineId": 720,
+      "type": "dialogue",
+      "character": "NÉRINE",
+      "didascaly": null,
+      "content": "Votre fille, Monsieur, n'est pas loin d'ici. Mais avant que de vous la faire voir, il faut que je vous demande pardon de l'avoir mariée, dans l'abandonnement, où faute de vous rencontrer, je me suis trouvée avec elle."
+    },
+    {
+      "lineId": 721,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ma fille mariée !"
+    },
+    {
+      "lineId": 722,
+      "type": "dialogue",
+      "character": "NÉRINE",
+      "didascaly": null,
+      "content": "Oui, Monsieur."
+    },
+    {
+      "lineId": 723,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Et avec qui ?"
+    },
+    {
+      "lineId": 724,
+      "type": "dialogue",
+      "character": "NÉRINE",
+      "didascaly": null,
+      "content": "Avec un jeune homme nommé Octave, fils d'un certain seigneur Argante."
+    },
+    {
+      "lineId": 725,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ô Ciel !"
+    },
+    {
+      "lineId": 726,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Quelle rencontre !"
+    },
+    {
+      "lineId": 727,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Mène-nous, mène-nous promptement où elle est."
+    },
+    {
+      "lineId": 728,
+      "type": "dialogue",
+      "character": "NÉRINE",
+      "didascaly": null,
+      "content": "Vous n'avez qu'à entrer dans ce logis."
+    },
+    {
+      "lineId": 729,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Passe devant. Suivez-moi, suivez-moi, Seigneur Argante."
+    },
+    {
+      "lineId": 730,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Voilà une aventure qui est tout à fait surprenante !"
+    },
+    {
+      "lineId": 731,
+      "type": "header",
+      "character": null,
+      "didascaly": "Scapin, Silvestre.",
+      "content": "ACTE III — SCÈNE VIII"
+    },
+    {
+      "lineId": 732,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Hé bien, Silvestre, que font nos gens ?"
+    },
+    {
+      "lineId": 733,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "J'ai deux avis à te donner. L'un, que l'affaire d'Octave est accommodée. Notre Hyacinte s'est trouvée la fille du seigneur Géronte ; et le hasard a fait, ce que la prudence des pères avait délibéré. L'autre avis, c'est que les deux vieillards font contre toi des menaces épouvantables, et surtout le seigneur Géronte."
+    },
+    {
+      "lineId": 734,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Cela n'est rien. Les menaces ne m'ont jamais fait mal ; et ce sont des nuées qui passent bien loin sur nos têtes."
+    },
+    {
+      "lineId": 735,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Prends garde à toi : les fils se pourraient bien raccommoder avec les pères, et toi demeurer dans la nasse."
+    },
+    {
+      "lineId": 736,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Laisse-moi faire, je trouverai moyen d'apaiser leur courroux, et..."
+    },
+    {
+      "lineId": 737,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Retire-toi, les voilà qui sortent."
+    },
+    {
+      "lineId": 738,
+      "type": "header",
+      "character": null,
+      "didascaly": "Géronte, Argante, Silvestre, Nérine, Hyacinte.",
+      "content": "ACTE III — SCÈNE IX"
+    },
+    {
+      "lineId": 739,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Allons, ma fille, venez chez moi. Ma joie aurait été parfaite, si j'y avais pu voir votre mère avec vous."
+    },
+    {
+      "lineId": 740,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Voici Octave, tout à propos."
+    },
+    {
+      "lineId": 741,
+      "type": "header",
+      "character": null,
+      "didascaly": "Octave, Argante, Géronte, Hyacinte, Nérine, Zerbinette, Silvestre.",
+      "content": "ACTE III — SCÈNE X"
+    },
+    {
+      "lineId": 742,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Venez, mon fils, venez vous réjouir avec nous de l'heureuse aventure de votre mariage. Le Ciel..."
+    },
+    {
+      "lineId": 743,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": "sans voir Hyacinte",
+      "content": "Non, mon père, toutes vos propositions de mariage ne serviront de rien. Je dois lever le masque avec vous, et l'on vous a dit mon engagement."
+    },
+    {
+      "lineId": 744,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Oui ; mais tu ne sais pas..."
+    },
+    {
+      "lineId": 745,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Je sais tout ce qu'il faut savoir."
+    },
+    {
+      "lineId": 746,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Je veux te dire que la fille du Seigneur Géronte..."
+    },
+    {
+      "lineId": 747,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "La fille du seigneur Géronte ne me sera jamais de rien."
+    },
+    {
+      "lineId": 748,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "C'est elle..."
+    },
+    {
+      "lineId": 749,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Non, Monsieur, je vous demande pardon, mes résolutions sont prises."
+    },
+    {
+      "lineId": 750,
+      "type": "dialogue",
+      "character": "SILVESTRE",
+      "didascaly": null,
+      "content": "Écoutez..."
+    },
+    {
+      "lineId": 751,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": null,
+      "content": "Non, tais-toi, je n'écoute rien."
+    },
+    {
+      "lineId": 752,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Ta femme..."
+    },
+    {
+      "lineId": 753,
+      "type": "dialogue",
+      "character": "OCTAVE",
+      "didascaly": "Traversant le théâtre pour aller à elle.",
+      "content": "Non, vous dis-je, mon père, je mourrai plutôt que de quitter mon aimable Hyacinte.\nOui, vous avez beau faire, la voilà celle à qui ma foi est engagée ; je l'aimerai toute ma vie et je ne veux point d'autre femme."
+    },
+    {
+      "lineId": 754,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Hé bien ! C'est elle qu'on te donne. Quel diable d'étourdi, qui suit toujours sa pointe."
+    },
+    {
+      "lineId": 755,
+      "type": "dialogue",
+      "character": "HYACINTHE",
+      "didascaly": null,
+      "content": "Oui, Octave, voilà mon père que j'ai trouvé, et nous nous voyons hors de peine."
+    },
+    {
+      "lineId": 756,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Allons chez moi, nous serons mieux qu'ici pour nous entretenir."
+    },
+    {
+      "lineId": 757,
+      "type": "dialogue",
+      "character": "HYACINTHE",
+      "didascaly": null,
+      "content": "Ah, mon Père, je vous demande par grâce que je ne sois point séparée de l'aimable personne que vous voyez ; elle a un mérite qui vous fera concevoir de l'estime pour elle, quand il sera connu de vous."
+    },
+    {
+      "lineId": 758,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Tu veux que je tienne chez moi une personne qui est aimée de ton frère, et qui m'a dit tantôt au nez mille sottises de moi-même ?"
+    },
+    {
+      "lineId": 759,
+      "type": "dialogue",
+      "character": "ZERBINETTE",
+      "didascaly": null,
+      "content": "Monsieur, je vous prie de m'excuser. Je n'aurais pas parlé de la sorte, si j'avais su que c'était vous, et je ne vous connaissais que de réputation."
+    },
+    {
+      "lineId": 760,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Comment, que de réputation ?"
+    },
+    {
+      "lineId": 761,
+      "type": "dialogue",
+      "character": "HYACINTHE",
+      "didascaly": null,
+      "content": "Mon père, la passion que mon frère a pour elle n'a rien de criminel, et je réponds de sa vertu."
+    },
+    {
+      "lineId": 762,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Voilà qui est fort bien. Ne voudrait-on point que je mariasse mon fils avec elle ? Une fille inconnue, qui fait le métier de coureuse."
+    },
+    {
+      "lineId": 763,
+      "type": "header",
+      "character": null,
+      "didascaly": "Léandre, Octave, Hyacinte, Zerbinette, Argante, Géronte, Silvestre, Nérine.",
+      "content": "ACTE III — SCÈNE XI"
+    },
+    {
+      "lineId": 764,
+      "type": "dialogue",
+      "character": "LÉANDRE",
+      "didascaly": null,
+      "content": "Mon père, ne vous plaignez point que j'aime une inconnue, sans naissance et sans bien. Ceux de qui je l'ai rachetée viennent de me découvrir qu'elle est de cette ville, et d'honnête famille ; que ce sont eux qui l'y ont dérobée à l'âge de quatre ans ; et voici un bracelet qu'ils m'ont donné, qui pourra nous aider à trouver ses parents."
+    },
+    {
+      "lineId": 765,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Hélas ! À voir ce bracelet, c'est ma fille, que je perdis à l'âge que vous dites."
+    },
+    {
+      "lineId": 766,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Votre fille ?"
+    },
+    {
+      "lineId": 767,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Oui, ce l'est, et j'y vois tous les traits qui m'en peuvent rendre assuré."
+    },
+    {
+      "lineId": 768,
+      "type": "dialogue",
+      "character": "HYACINTHE",
+      "didascaly": null,
+      "content": "Ô Ciel ! Que d'aventures extraordinaires !"
+    },
+    {
+      "lineId": 769,
+      "type": "header",
+      "character": null,
+      "didascaly": "Carle, Léandre, Octave, Géronte, Argante, Hyacinte, Zerbinette, Silvestre, Nérine.",
+      "content": "ACTE III — SCÈNE XII"
+    },
+    {
+      "lineId": 770,
+      "type": "dialogue",
+      "character": "CARLE",
+      "didascaly": null,
+      "content": "Ah, Messieurs, il vient d'arriver un accident étrange."
+    },
+    {
+      "lineId": 771,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Quoi ?"
+    },
+    {
+      "lineId": 772,
+      "type": "dialogue",
+      "character": "CARLE",
+      "didascaly": null,
+      "content": "Le pauvre Scapin..."
+    },
+    {
+      "lineId": 773,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "C'est un coquin, que je veux faire pendre."
+    },
+    {
+      "lineId": 774,
+      "type": "dialogue",
+      "character": "CARLE",
+      "didascaly": null,
+      "content": "Hélas ! Monsieur, vous ne serez pas en peine de cela. En passant contre un bâtiment, il lui est tombé sur la tête un marteau de tailleur de pierre, qui lui a brisé l'os et découvert toute la cervelle. Il se meurt, et il a prié qu'on l'apportât ici pour vous pouvoir parler avant que de mourir."
+    },
+    {
+      "lineId": 775,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Où est-il ?"
+    },
+    {
+      "lineId": 776,
+      "type": "dialogue",
+      "character": "CARLE",
+      "didascaly": null,
+      "content": "Le voilà."
+    },
+    {
+      "lineId": 777,
+      "type": "header",
+      "character": null,
+      "didascaly": "Scapin, Carle, Géronte, Argante, etc.",
+      "content": "ACTE III — SCÈNE XIII"
+    },
+    {
+      "lineId": 778,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": "apporté par deux hommes et la tête entourée de linges, comme s'il avait été bien blessé",
+      "content": "Ahi, ahi, Messieurs, vous me voyez... Ahi, vous me voyez dans un étrange état. Ahi. Je n'ai pas voulu mourir sans venir demander pardon à toutes les personnes que je puis avoir offensées. Ahi. Oui, Messieurs, avant que de rendre le dernier soupir, je vous conjure de tout mon coeur de vouloir me pardonner tous ce que je puis avoir fait, et principalement le Seigneur Argante, et le Seigneur Géronte. Ahi."
+    },
+    {
+      "lineId": 779,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Pour moi, je te pardonne ; va, meurs en repos."
+    },
+    {
+      "lineId": 780,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "C'est vous, Monsieur, que j'ai le plus offensé, par les coups de bâton que..."
+    },
+    {
+      "lineId": 781,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Ne parle point davantage, je te pardonne aussi."
+    },
+    {
+      "lineId": 782,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ç'a été une témérité bien grande à moi, que les coups de bâton que je..."
+    },
+    {
+      "lineId": 783,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Laissons cela."
+    },
+    {
+      "lineId": 784,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "J'ai en mourant, une douleur inconcevable des coups de bâton que..."
+    },
+    {
+      "lineId": 785,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Mon_Dieu, tais-toi."
+    },
+    {
+      "lineId": 786,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Les malheureux coups de bâton que je vous..."
+    },
+    {
+      "lineId": 787,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Tais-toi, te dis-je, j'oublie tout."
+    },
+    {
+      "lineId": 788,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Hélas, quelle bonté ! Mais est-ce de bon coeur, Monsieur, que vous me pardonnez ces coups de bâton que..."
+    },
+    {
+      "lineId": 789,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Eh oui. Ne parlons plus de rien ; je te pardonne tout, voilà qui est fait."
+    },
+    {
+      "lineId": 790,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ah, Monsieur, je me sens tout soulagé depuis cette parole."
+    },
+    {
+      "lineId": 791,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Oui ; mais je te pardonne, à la charge que tu mourras."
+    },
+    {
+      "lineId": 792,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Comment, Monsieur ?"
+    },
+    {
+      "lineId": 793,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Je me dédis de ma parole, si tu réchappes."
+    },
+    {
+      "lineId": 794,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Ahi, ahi. Voilà mes faiblesses qui me reprennent."
+    },
+    {
+      "lineId": 795,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Seigneur Géronte, en faveur de notre joie, il faut lui pardonner sans condition."
+    },
+    {
+      "lineId": 796,
+      "type": "dialogue",
+      "character": "GÉRONTE",
+      "didascaly": null,
+      "content": "Soit."
+    },
+    {
+      "lineId": 797,
+      "type": "dialogue",
+      "character": "ARGANTE",
+      "didascaly": null,
+      "content": "Allons souper ensemble, pour mieux goûter notre plaisir."
+    },
+    {
+      "lineId": 798,
+      "type": "dialogue",
+      "character": "SCAPIN",
+      "didascaly": null,
+      "content": "Et moi, qu'on me porte au bout de la table, en attendant que je meure."
+    }
+  ]
+}

@@ -15,6 +15,7 @@ public class PlayMetadata
     public string Subtitle { get; set; } = string.Empty;
     public string Author { get; set; } = string.Empty;
     public int Year { get; set; }
+    public string? Source { get; set; }
 }
 
 public class PlaySummary
@@ -26,6 +27,7 @@ public class PlaySummary
     public int Year { get; set; }
     public int CharacterCount { get; set; }
     public int LineCount { get; set; }
+    public int SceneCount { get; set; }
 }
 
 public class CharacterDef

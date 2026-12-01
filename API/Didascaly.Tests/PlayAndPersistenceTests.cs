@@ -25,19 +25,30 @@ public class PlayAndPersistenceTests
     }
 
     [Fact]
-    public void PlayRepository_LoadsLeMaladeImaginaire()
+    public void PlayRepository_LoadsFullCatalogOfFrenchPlays()
     {
         string apiRoot = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "..", "Didascaly.Api"));
         TestHostEnvironment env = new TestHostEnvironment { ContentRootPath = apiRoot };
         PlayRepository repository = new PlayRepository(env, NullLogger<PlayRepository>.Instance);
 
-        Play? play = repository.GetPlay("moliere");
+        IReadOnlyList<PlaySummary> catalog = repository.GetAvailablePlays();
+        Assert.True(catalog.Count >= 9, $"Expected at least 9 plays in catalog, found {catalog.Count}");
 
-        Assert.NotNull(play);
-        Assert.Equal("Le Malade Imaginaire", play.Metadata.Title);
-        Assert.NotEmpty(play.Characters);
-        Assert.NotEmpty(play.Script);
-        Assert.Single(repository.GetAvailablePlays());
+        Play? moliereAlias = repository.GetPlay("moliere");
+        Assert.NotNull(moliereAlias);
+        Assert.Equal("Le Malade Imaginaire", moliereAlias.Metadata.Title);
+
+        Play? cyrano = repository.GetPlay("cyrano-de-bergerac");
+        Assert.NotNull(cyrano);
+        Assert.Equal("Cyrano de Bergerac", cyrano.Metadata.Title);
+        Assert.True(cyrano.Script.Count > 1000);
+
+        Play? phedre = repository.GetPlay("phedre");
+        Assert.NotNull(phedre);
+        Assert.Equal("Phèdre", phedre.Metadata.Title);
+
+        Play? unknown = repository.GetPlay("piece-qui-nexiste-pas");
+        Assert.Null(unknown);
     }
 
     [Fact]

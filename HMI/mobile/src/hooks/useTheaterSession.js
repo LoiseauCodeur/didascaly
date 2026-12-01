@@ -1,12 +1,16 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import * as SignalR from '@microsoft/signalr';
-import { buildEndpoints, DEFAULT_ROOM_ID, getDefaultHost } from '../config';
+import { buildEndpoints, DEFAULT_PLAY_SLUG, DEFAULT_ROOM_ID, getDefaultHost } from '../config';
 import { SPECTATOR_ROLE } from '../theme';
 
 export function useTheaterSession() {
   const [host, setHost] = useState(() => getDefaultHost());
   const [roomId, setRoomId] = useState(DEFAULT_ROOM_ID);
   const [playerName, setPlayerName] = useState('');
+  const [selectedPlaySlug, setSelectedPlaySlug] = useState(DEFAULT_PLAY_SLUG);
+
+  const [playCatalog, setPlayCatalog] = useState([]);
+  const [activeRooms, setActiveRooms] = useState([]);
 
   const [isJoined, setIsJoined] = useState(false);
   const [isConnecting, setIsConnecting] = useState(false);
@@ -26,10 +30,26 @@ export function useTheaterSession() {
   const connectionRef = useRef(null);
   const activeRoomRef = useRef(DEFAULT_ROOM_ID);
   const activeNameRef = useRef('');
+  const endpointsRef = useRef(buildEndpoints(getDefaultHost()));
 
-  const endpoints = useMemo(() => buildEndpoints(host), [host]);
+  const endpoints = useMemo(() => {
+    const built = buildEndpoints(host);
+    endpointsRef.current = built;
+    return built;
+  }, [host]);
 
-  const checkServicesHealth = useCallback(async (targetHost) => {
+  const fetchPlayBySlug = useCallback(async (slug, customEndpoints) => {
+    const target = customEndpoints || endpointsRef.current;
+    const response = await fetch(target.playBySlugUrl(slug || DEFAULT_PLAY_SLUG));
+    if (!response.ok) {
+      throw new Error(`Impossible de charger la pièce '${slug}' (HTTP ${response.status})`);
+    }
+    const loadedPlay = await response.json();
+    setPlayData(loadedPlay);
+    return loadedPlay;
+  }, []);
+
+  const refreshLobbyData = useCallback(async (targetHost) => {
     const target = buildEndpoints(targetHost ?? host);
 
     const apiPromise = fetch(target.healthUrl)
@@ -49,18 +69,42 @@ export function useTheaterSession() {
       })
       .catch(() => ({ checked: true, online: false, ttsReady: false, sttReady: false }));
 
-    const [apiResult, iaResult] = await Promise.all([apiPromise, iaPromise]);
+    const catalogPromise = fetch(target.playsCatalogUrl)
+      .then((res) => (res.ok ? res.json() : []))
+      .catch(() => []);
+
+    const roomsPromise = fetch(target.roomsUrl)
+      .then((res) => (res.ok ? res.json() : []))
+      .catch(() => []);
+
+    const [apiResult, iaResult, catalog, rooms] = await Promise.all([
+      apiPromise,
+      iaPromise,
+      catalogPromise,
+      roomsPromise,
+    ]);
+
     setApiHealth(apiResult);
     setIaHealth(iaResult);
-    return { apiResult, iaResult };
+    if (Array.isArray(catalog)) {
+      setPlayCatalog(catalog);
+    }
+    if (Array.isArray(rooms)) {
+      setActiveRooms(rooms);
+    }
+
+    return { apiResult, iaResult, catalog, rooms };
   }, [host]);
 
   useEffect(() => {
-    checkServicesHealth(host);
-  }, [host, checkServicesHealth]);
+    refreshLobbyData(host);
+  }, [host, refreshLobbyData]);
 
   const applySnapshot = useCallback((snapshot) => {
     if (!snapshot) return;
+    if (typeof snapshot.playSlug === 'string' && snapshot.playSlug) {
+      setSelectedPlaySlug(snapshot.playSlug);
+    }
     if (typeof snapshot.currentLineIndex === 'number') {
       setCurrentLineIndex(snapshot.currentLineIndex);
     }
@@ -101,12 +145,14 @@ export function useTheaterSession() {
     };
   }, []);
 
-  const connectToRoom = useCallback(async ({ targetHost, targetRoomId, targetPlayerName }) => {
+  const connectToRoom = useCallback(async ({ targetHost, targetRoomId, targetPlayerName, targetPlaySlug }) => {
     const cleanRoom = (targetRoomId || DEFAULT_ROOM_ID).trim().toUpperCase() || DEFAULT_ROOM_ID;
     const cleanName = (targetPlayerName || '').trim() || 'Comédien';
+    const desiredSlug = targetPlaySlug || selectedPlaySlug || DEFAULT_PLAY_SLUG;
     const targetEndpoints = buildEndpoints(targetHost ?? host);
 
     setHost(targetEndpoints.host);
+    endpointsRef.current = targetEndpoints;
     setRoomId(cleanRoom);
     setPlayerName(cleanName);
     activeRoomRef.current = cleanRoom;
@@ -118,13 +164,6 @@ export function useTheaterSession() {
 
     try {
       await disconnectFromRoom();
-
-      const playResponse = await fetch(targetEndpoints.playUrl);
-      if (!playResponse.ok) {
-        throw new Error(`Impossible de charger le script (HTTP ${playResponse.status})`);
-      }
-      const loadedPlay = await playResponse.json();
-      setPlayData(loadedPlay);
 
       const newConnection = new SignalR.HubConnectionBuilder()
         .withUrl(targetEndpoints.hubUrl)
@@ -148,12 +187,25 @@ export function useTheaterSession() {
         applySnapshot(snapshot);
       });
 
+      newConnection.on('ReceivePlayChanged', async (newPlaySlug) => {
+        if (!newPlaySlug) return;
+        setSelectedPlaySlug(newPlaySlug);
+        setMyCharacter(null);
+        setRoleError(null);
+        try {
+          await fetchPlayBySlug(newPlaySlug, endpointsRef.current);
+        } catch (err) {
+          setRoleError(err?.message || "Erreur lors du changement de pièce.");
+        }
+      });
+
       newConnection.onreconnected(async () => {
         try {
           const snapshot = await newConnection.invoke(
             'JoinRoom',
             activeRoomRef.current,
-            activeNameRef.current
+            activeNameRef.current,
+            null
           );
           applySnapshot(snapshot);
         } catch {
@@ -164,12 +216,20 @@ export function useTheaterSession() {
       await newConnection.start();
       connectionRef.current = newConnection;
 
-      const initialSnapshot = await newConnection.invoke('JoinRoom', cleanRoom, cleanName);
+      const initialSnapshot = await newConnection.invoke(
+        'JoinRoom',
+        cleanRoom,
+        cleanName,
+        desiredSlug
+      );
       applySnapshot(initialSnapshot);
+
+      // Load the authoritative play active in this room (handles joining an existing room!).
+      await fetchPlayBySlug(initialSnapshot?.playSlug || desiredSlug, targetEndpoints);
 
       setApiHealth({ checked: true, online: true });
       setIsJoined(true);
-      checkServicesHealth(targetEndpoints.host);
+      refreshLobbyData(targetEndpoints.host);
     } catch (err) {
       setConnectionError(
         err?.message || `Connexion impossible à ${targetEndpoints.apiBaseUrl}`
@@ -178,7 +238,22 @@ export function useTheaterSession() {
     } finally {
       setIsConnecting(false);
     }
-  }, [host, disconnectFromRoom, applySnapshot, checkServicesHealth]);
+  }, [host, selectedPlaySlug, disconnectFromRoom, applySnapshot, fetchPlayBySlug, refreshLobbyData]);
+
+  const selectPlayInRoom = useCallback(async (newPlaySlug) => {
+    const conn = connectionRef.current;
+    if (!conn || !newPlaySlug) return;
+    try {
+      const snapshot = await conn.invoke('SelectPlay', activeRoomRef.current, newPlaySlug);
+      if (snapshot) {
+        applySnapshot(snapshot);
+        setMyCharacter(null);
+        await fetchPlayBySlug(snapshot.playSlug);
+      }
+    } catch (err) {
+      setRoleError(err?.message || "Impossible de changer de pièce.");
+    }
+  }, [applySnapshot, fetchPlayBySlug]);
 
   const chooseRole = useCallback(async (characterName) => {
     const conn = connectionRef.current;
@@ -252,6 +327,17 @@ export function useTheaterSession() {
     }
   }, [currentLineIndex]);
 
+  const jumpToLine = useCallback(async (targetLineIndex) => {
+    const conn = connectionRef.current;
+    if (!conn) return;
+    try {
+      const snapshot = await conn.invoke('JumpToLine', activeRoomRef.current, targetLineIndex);
+      applySnapshot(snapshot);
+    } catch {
+      // Ignore transient errors.
+    }
+  }, [applySnapshot]);
+
   const resetRoom = useCallback(async () => {
     const conn = connectionRef.current;
     if (!conn) return;
@@ -270,6 +356,10 @@ export function useTheaterSession() {
     setRoomId,
     playerName,
     setPlayerName,
+    selectedPlaySlug,
+    setSelectedPlaySlug,
+    playCatalog,
+    activeRooms,
     endpoints,
     isJoined,
     isConnecting,
@@ -283,14 +373,16 @@ export function useTheaterSession() {
     roleError,
     apiHealth,
     iaHealth,
-    checkServicesHealth,
+    refreshLobbyData,
     connectToRoom,
     disconnectFromRoom,
+    selectPlayInRoom,
     chooseRole,
     enterAsSpectator,
     releaseRoleAndReturnToCasting,
     nextLine,
     previousLine,
+    jumpToLine,
     resetRoom,
   };
 }

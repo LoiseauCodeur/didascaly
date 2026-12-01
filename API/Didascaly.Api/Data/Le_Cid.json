@@ -1,0 +1,2826 @@
+{
+  "metadata": {
+    "title": "Le Cid",
+    "subtitle": "Tragi-comédie en cinq actes",
+    "author": "Pierre Corneille",
+    "year": 1637,
+    "source": "Théâtre Classique / DraCor (CC BY-NC-SA 4.0)"
+  },
+  "characters": [
+    {
+      "name": "CHIMÈNE",
+      "description": "fille de Don Gomès"
+    },
+    {
+      "name": "DON RODRIGUE",
+      "description": "amant de Chimène"
+    },
+    {
+      "name": "DONA URRAQUE",
+      "description": "infante de Castille"
+    },
+    {
+      "name": "DON DIÈGUE",
+      "description": "père de Don Rodrigue"
+    },
+    {
+      "name": "DON GOMES",
+      "description": "comte de Gormas, père de Chimène"
+    },
+    {
+      "name": "DON FERNAND",
+      "description": "premier roi de Castille"
+    },
+    {
+      "name": "ELVIRE",
+      "description": "gouvernante de Chimène"
+    },
+    {
+      "name": "LÉONOR",
+      "description": "gouvernante de l'Infante"
+    },
+    {
+      "name": "DON ARIAS",
+      "description": "gentilhomme castillan"
+    },
+    {
+      "name": "DON SANCHE",
+      "description": "amoureux de Chimène"
+    },
+    {
+      "name": "PAGE",
+      "description": "4 répliques"
+    },
+    {
+      "name": "DON ALONSE",
+      "description": "gentilhomme castillan"
+    }
+  ],
+  "script": [
+    {
+      "lineId": 1,
+      "type": "header",
+      "character": null,
+      "didascaly": "Chimène, Elvire.",
+      "content": "ACTE I — SCÈNE PREMIÈRE"
+    },
+    {
+      "lineId": 2,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Elvire, m'as-tu fait un rapport bien sincère ?\nNe déguises-tu rien de ce qu'a dit mon père ?"
+    },
+    {
+      "lineId": 3,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Tous mes sens à moi-même en sont encor charmés,\nIl estime Rodrigue autant que vous l'aimez,\nEt si je ne m'abuse à lire dans son âme,\nIl vous commandera de répondre à sa flamme."
+    },
+    {
+      "lineId": 4,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Dis-moi donc, je te prie, une seconde fois\nCe qui te fait juger qu'il approuve mon choix,\nApprends-moi de nouveau quel espoir j'en dois prendre ;\nUn si charmant discours ne se peut trop entendre,\nTu ne peux trop promettre aux feux de notre amour\nLa douce liberté de se montrer au jour.\nQue t'a-t-il répondu sur la secrète brigue\nQue font auprès de toi Don_Sanche et Don_Rodrigue ?\nN'as-tu point trop fait voir quelle inégalité\nEntre ces deux amants me penche d'un côté ?"
+    },
+    {
+      "lineId": 5,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Non, j'ai peint votre coeur dans une indifférence\nQui n'enfle d'aucun d'eux, ni détruit l'espérance,\nEt sans les voir d'un oeil trop sévère ou trop doux,\nAttend l'ordre d'un père à choisir un époux.\nCe respect l'a ravi, sa bouche et son visage\nM'en ont donné sur l'heure un digne témoignage,\nEt puisqu'il vous en faut encor faire un récit,\nVoici d'eux et de vous ce qu'en hâte il m'a dit.\n« Elle est dans le devoir ; tous deux sont dignes d'elle,\nTous deux formés d'un sang, noble, vaillant, fidèle,\nJeunes, mais qui font lire aisément dans leurs yeux\nL'éclatante vertu de leurs braves aïeux.\nDon_Rodrigue surtout n'a trait en son visage\nQui d'un homme de coeur ne soit la haute image,\nEt sort d'une maison si féconde en guerriers,\nQu'ils y prennent naissance au milieu des lauriers.\nLa valeur de son père en son temps sans pareille,\nTant qu'a duré sa force, a passé pour merveille,\nSes rides sur son front ont gravé ses exploits,\nEt nous disent encor ce qu'il fut autrefois.\nJe me promets du fils ce que j'ai vu du père,\nEt ma fille en un mot peut l'aimer et me plaire. »\nIl allait au Conseil, dont l'heure qui pressait\nA tranché ce discours qu'à peine il commençait,\nMais à ce peu de mots je crois que sa pensée\nEntre vos deux amants n'est pas fort balancée.\nLe roi doit à son fils élire un gouverneur,\nEt c'est lui que regarde un tel degré d'honneur,\nCe choix n'est pas douteux, et sa rare vaillance\nNe peut souffrir qu'on craigne aucune concurrence.\nComme ses hauts exploits le rendent sans égal,\nDans un espoir si juste il sera sans rival,\nEt puisque Don_Rodrigue a résolu son père\nAu sortir du Conseil à proposer l'affaire,\nJe vous laisse à juger s'il prendra bien son temps,\nEt si tous vos désirs seront bientôt contents."
+    },
+    {
+      "lineId": 6,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Il semble toutefois que mon âme troublée\nRefuse cette joie, et s'en trouve accablée,\nUn moment donne au sort des visages divers,\nEt dans ce grand bonheur je crains un grand revers."
+    },
+    {
+      "lineId": 7,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Vous verrez cette crainte heureusement déçue."
+    },
+    {
+      "lineId": 8,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Allons, quoi qu'il en soit, en attendre l'issue."
+    },
+    {
+      "lineId": 9,
+      "type": "header",
+      "character": null,
+      "didascaly": "L'Infante, Léonor, Le page.",
+      "content": "ACTE I — SCÈNE II"
+    },
+    {
+      "lineId": 10,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Page, allez avertir Chimène de ma part\nQu'aujourd'hui pour me voir elle attend un peu tard,\nEt que mon amitié se plaint de sa paresse."
+    },
+    {
+      "lineId": 11,
+      "type": "dialogue",
+      "character": "LÉONOR",
+      "didascaly": null,
+      "content": "Madame, chaque jour même désir vous presse,\nEt dans son entretien je vous vois chaque jour\nDemander en quel point se trouve son amour."
+    },
+    {
+      "lineId": 12,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Ce n'est pas sans sujet, je l'ai presque forcée\nÀ recevoir les traits dont son âme est blessée ;\nElle aime Don_Rodrigue, et le tient de ma main,\nEt par moi Don_Rodrigue a vaincu son dédain.\nAinsi de ces amants ayant formé les chaînes,\nJe dois prendre intérêt à voir finir leurs peines."
+    },
+    {
+      "lineId": 13,
+      "type": "dialogue",
+      "character": "LÉONOR",
+      "didascaly": null,
+      "content": "Madame, toutefois parmi leurs bons succès\nVous montrez un chagrin qui va jusqu'à l'excès.\nCet amour, qui tous deux les comble d'allégresse\nFait-il de ce grand coeur la profonde tristesse,\nEt ce grand intérêt que vous prenez pour eux\nVous rend-il malheureuse alors qu'ils sont heureux ?\nMais je vais trop avant, et deviens indiscrète."
+    },
+    {
+      "lineId": 14,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Ma tristesse redouble à la tenir secrète.\nÉcoute, écoute enfin comme j'ai combattu,\nÉcoute quels assauts brave encor ma vertu.\nL'amour est un tyran qui n'épargne personne :\nCe jeune cavalier, cet amant que je donne,\nJe l'aime."
+    },
+    {
+      "lineId": 15,
+      "type": "dialogue",
+      "character": "LÉONOR",
+      "didascaly": null,
+      "content": "Vous l'aimez !"
+    },
+    {
+      "lineId": 16,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Mets la main sur mon coeur,\nEt vois comme il se trouble au nom de son vainqueur,\nComme il le reconnaît."
+    },
+    {
+      "lineId": 17,
+      "type": "dialogue",
+      "character": "LÉONOR",
+      "didascaly": null,
+      "content": "Pardonnez-moi, Madame,\nSi je sors du respect pour blâmer cette flamme.\nUne grande princesse à ce point s'oublier,\nQue d'admettre en son coeur un simple cavalier !\nEt que dirait le Roi ? Que dirait la Castille ?\nVous souvient-il encor de qui vous êtes fille ?"
+    },
+    {
+      "lineId": 18,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Il m'en souvient si bien que j'épandrai mon sang,\nAvant que je m'abaisse à démentir mon rang.\nJe te répondrais bien que dans les belles âmes,\nLe seul mérite a droit de produire des flammes,\nEt si ma passion cherchait à s'excuser,\nMille exemples fameux pourraient l'autoriser :\nMais je n'en veux point suivre où ma gloire s'engage,\nLa surprise des sens n'abat point mon courage,\nEt je me dis toujours qu'étant fille de Roi,\nTout autre qu'un monarque est indigne de moi.\nQuand je vis que mon coeur ne se pouvait défendre,\nMoi-même je donnai ce que je n'osais prendre,\nJe mis au lieu de moi Chimène en ses liens,\nEt j'allumai leurs feux pour éteindre les miens.\nNe t'étonne donc plus si mon âme gênée\nAvec impatience attend leur hyménée,\nTu vois que mon repos en dépend aujourd'hui :\nSi l'amour vit d'espoir, il périt avec lui,\nC'est un feu qui s'éteint, faute de nourriture,\nEt malgré la rigueur de ma triste aventure,\nSi Chimène a jamais Rodrigue pour mari,\nMon espérance est morte, et mon esprit guéri.\nJe souffre cependant un tourment incroyable,\nJusques à cet hymen Rodrigue m'est aimable;\nJe travaille à le perdre, et le perds à regret,\nEt de là prend son cours mon déplaisir secret.\nJe vois avec chagrin que l'amour me contraigne\nÀ pousser des soupirs pour ce que je dédaigne,\nJe sens en deux partis mon esprit divisé,\nSi mon courage est haut, mon coeur est embrasé,\nCet hymen m'est fatal, je le crains et souhaite,\nJe n'ose en espérer qu'une joie imparfaite,\nMa gloire et mon amour ont pour moi tant d'appas,\nQue je meurs s'il s'achève, ou ne s'achève pas."
+    },
+    {
+      "lineId": 19,
+      "type": "dialogue",
+      "character": "LÉONOR",
+      "didascaly": null,
+      "content": "Madame, après cela je n'ai rien à vous dire,\nSinon que de vos maux avec vous je soupire :\nJe vous blâmais tantôt, je vous plains à présent.\nMais puisque dans un mal si doux et si cuisant,\nVotre vertu combat et son charme et sa force,\nEn repousse l'assaut, en rejette l'amorce,\nElle rendra le calme à vos esprits flottants.\nEspérez donc tout d'elle, et du secours du temps,\nEspérez tout du ciel : il a trop de justice\nPour laisser la vertu dans un si long supplice."
+    },
+    {
+      "lineId": 20,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Ma plus douce espérance est de perdre l'espoir."
+    },
+    {
+      "lineId": 21,
+      "type": "dialogue",
+      "character": "PAGE",
+      "didascaly": null,
+      "content": "Par vos commandements Chimène vous vient voir."
+    },
+    {
+      "lineId": 22,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": "à Léonor",
+      "content": "Allez l'entretenir en cette galerie."
+    },
+    {
+      "lineId": 23,
+      "type": "dialogue",
+      "character": "LÉONOR",
+      "didascaly": null,
+      "content": "Voulez-vous demeurer dedans la rêverie ?"
+    },
+    {
+      "lineId": 24,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Non, je veux seulement, malgré mon déplaisir\nRemettre mon visage un peu plus à loisir.\nJe vous suis. Juste ciel, d'où j'attends mon remède,\nMets enfin quelque borne au mal qui me possède,\nAssure mon repos, assure mon honneur,\nDans le bonheur d'autrui, je cherche mon bonheur,\nCet hyménée à trois également importe ;\nRends son effet plus prompt ou mon âme plus forte.\nD'un lien conjugal joindre ces deux amants,\nC'est briser tous mes fers et finir mes tourments.\nMais je tarde un peu trop, allons trouver Chimène,\nEt par son entretien soulager notre peine."
+    },
+    {
+      "lineId": 25,
+      "type": "header",
+      "character": null,
+      "didascaly": "Le Comte, Don Diègue.",
+      "content": "ACTE I — SCÈNE III"
+    },
+    {
+      "lineId": 26,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Enfin vous l'emportez, et la faveur du Roi\nVous élève en un rang qui n'était dû qu'à moi,\nIl vous fait Gouverneur du prince de Castille."
+    },
+    {
+      "lineId": 27,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Cette marque d'honneur qu'il met dans ma famille\nMontre à tous qu'il est juste, et fait connaître assez\nQu'il sait récompenser les services passés."
+    },
+    {
+      "lineId": 28,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Pour grands que soient les rois, ils sont ce que nous sommes,\nIls peuvent se tromper comme les autres hommes,\nEt ce choix sert de preuve à tous les courtisans\nQu'ils savent mal payer les services présents."
+    },
+    {
+      "lineId": 29,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Ne parlons plus d'un choix dont votre esprit s'irrite,\nLa faveur l'a pu faire autant que le mérite,\nMais on doit ce respect au pouvoir absolu,\nDe n'examiner rien, quand un roi l'a voulu.\nÀ l'honneur qu'il m'a fait ajoutez-en un autre,\nJoignons d'un sacré noeud ma maison à la vôtre :\nVous n'avez qu'une fille, et moi je n'ai qu'un fils,\nLeur hymen nous peut rendre à jamais plus qu'amis,\nFaites-nous cette grâce, et l'acceptez pour gendre."
+    },
+    {
+      "lineId": 30,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "À des partis plus hauts ce beau fils doit prétendre,\nEt le nouvel éclat de votre dignité\nLui doit enfler le coeur d'une autre vanité.\nExercez-la, Monsieur, et gouvernez le Prince,\nMontrez-lui comme il faut régir une province,\nFaire trembler partout les peuples sous sa loi,\nRemplir les bons d'amour, et les méchants d'effroi,\nJoignez à ces vertus celles d'un capitaine,\nMontrez-lui comme il faut s'endurcir à la peine,\nDans le métier de Mars se rendre sans égal,\nPasser les jours entiers et les nuits à cheval,\nReposer tout armé, forcer une muraille,\nEt ne devoir qu'à soi le gain d'une bataille.\nInstruisez-le d'exemple, et rendez-le parfait,\nExpliquant à ses yeux vos leçons par l'effet."
+    },
+    {
+      "lineId": 31,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Pour s'instruire d'exemple, en dépit de l'envie,\nIl lira seulement l'histoire de ma vie.\nLà, dans un long tissu de belles actions,\nIl verra comme il faut dompter des nations,\nAttaquer une place, ordonner une armée,\nEt sur de grands exploits bâtir sa renommée."
+    },
+    {
+      "lineId": 32,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Les exemples vivants sont d'un autre pouvoir,\nUn prince dans un livre apprend mal son devoir.\nEt qu'a fait après tout ce grand nombre d'années,\nQue ne puisse égaler une de mes journées ?\nSi vous fûtes vaillant, je le suis aujourd'hui,\nEt ce bras du Royaume est le plus ferme appui.\nGrenade et l'Aragon tremblent quand ce fer brille,\nMon nom sert de rempart à toute la Castille,\nSans moi, vous passeriez bientôt sous d'autres lois,\nEt vous auriez bientôt vos ennemis pour Rois.\nChaque jour, chaque instant, pour rehausser ma gloire,\nMet lauriers sur lauriers, victoire sur victoire :\nLe prince à mes côtés ferait dans les combats\nL'essai de son courage à l'ombre de mon bras ?\nIl apprendrait à vaincre en me regardant faire,\nEt pour répondre en hâte à son grand caractère,\nIl verrait..."
+    },
+    {
+      "lineId": 33,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Je le sais, vous servez bien le Roi,\nJe vous ai vu combattre et commander sous moi :\nQuand l'âge dans mes nerfs a fait couler sa glace,\nVotre rare valeur a bien rempli ma place ;\nEnfin, pour épargner les discours superflus,\nVous êtes aujourd'hui ce qu'autrefois je fus.\nVous voyez toutefois qu'en cette concurrence\nUn monarque entre nous met quelque différence."
+    },
+    {
+      "lineId": 34,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Ce que je méritais, vous l'avez emporté."
+    },
+    {
+      "lineId": 35,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Qui l'a gagné sur vous l'avait mieux mérité."
+    },
+    {
+      "lineId": 36,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Qui peut mieux l'exercer en est bien le plus digne."
+    },
+    {
+      "lineId": 37,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "En être refusé n'en est pas un bon signe."
+    },
+    {
+      "lineId": 38,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Vous l'avez eu par brigue, étant vieux courtisan."
+    },
+    {
+      "lineId": 39,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "L'éclat de mes hauts faits fut mon seul partisan."
+    },
+    {
+      "lineId": 40,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Parlons-en mieux, le roi fait honneur à votre âge."
+    },
+    {
+      "lineId": 41,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Le roi, quand il en fait, le mesure au courage."
+    },
+    {
+      "lineId": 42,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Et par là cet honneur n'était dû qu'à mon bras."
+    },
+    {
+      "lineId": 43,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Qui n'a pu l'obtenir ne le méritait pas."
+    },
+    {
+      "lineId": 44,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Ne le méritait pas ! Moi ?"
+    },
+    {
+      "lineId": 45,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Vous."
+    },
+    {
+      "lineId": 46,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": "Il lui donne un soufflet.",
+      "content": "Ton impudence,\nTéméraire vieillard, aura sa récompense."
+    },
+    {
+      "lineId": 47,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": "mettant l'épée à la main",
+      "content": "Achève, et prends ma vie après un tel affront,\nLe premier dont ma race ait vu rougir son front."
+    },
+    {
+      "lineId": 48,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Et que penses-tu faire avec tant de faiblesse ?"
+    },
+    {
+      "lineId": 49,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Ô Dieu ! Ma force usée en ce besoin me laisse !"
+    },
+    {
+      "lineId": 50,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Ton épée est à moi ; mais tu serais trop vain,\nSi ce honteux trophée avait chargé ma main.\nAdieu, fais lire au prince, en dépit de l'envie,\nPour son instruction, l'histoire de ta vie,\nD'un insolent discours ce juste châtiment\nNe lui servira pas d'un petit ornement."
+    },
+    {
+      "lineId": 51,
+      "type": "header",
+      "character": null,
+      "didascaly": null,
+      "content": "ACTE I — SCÈNE IV"
+    },
+    {
+      "lineId": 52,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Ô rage ! Ô désespoir ! Ô vieillesse ennemie !\nN'ai-je donc tant vécu que pour cette infamie ?\nEt ne suis-je blanchi dans les travaux guerriers\nQue pour voir en un jour flétrir tant de lauriers ?\nMon bras, qu'avec respect toute l'Espagne admire,\nMon bras, qui tant de fois a sauvé cet empire,\nTant de fois affermi le trône de son Roi,\nTrahit donc ma querelle, et ne fait rien pour moi ?\nÔ cruel souvenir de ma gloire passée !\nOeuvre de tant de jours en un jour effacée !\nNouvelle dignité, fatale à mon bonheur !\nPrécipice élevé d'où tombe mon honneur !\nFaut-il de votre éclat voir triompher le Comte,\nEt mourir sans vengeance, ou vivre dans la honte ?\nComte, sois de mon prince à présent gouverneur,\nCe haut rang n'admet point un homme sans honneur,\nEt ton jaloux orgueil par cet affront insigne\nMalgré le choix du Roi m'en a su rendre indigne.\nEt toi, de mes exploits glorieux instrument,\nMais d'un corps tout de glace inutile ornement,\nFer, jadis tant à craindre, et qui, dans cette offense\nM'as servi de parade, et non pas de défense ;\nVa, quitte désormais le dernier des humains,\nPasse, pour me venger, en de meilleures mains."
+    },
+    {
+      "lineId": 53,
+      "type": "header",
+      "character": null,
+      "didascaly": "Don Diègue, Don Rodrigue.",
+      "content": "ACTE I — SCÈNE V"
+    },
+    {
+      "lineId": 54,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Rodrigue, as-tu du coeur ?"
+    },
+    {
+      "lineId": 55,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Tout autre que mon père\nL'éprouverait sur l'heure."
+    },
+    {
+      "lineId": 56,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Agréable colère !\nDigne ressentiment à ma douleur bien doux !\nJe reconnais mon sang à ce noble courroux,\nMa jeunesse revit en cette ardeur si prompte.\nViens mon fils, viens mon sang, viens réparer ma honte,\nViens me venger."
+    },
+    {
+      "lineId": 57,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "De quoi ?"
+    },
+    {
+      "lineId": 58,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "D'un affront si cruel,\nQu'à l'honneur de tous deux il porte un coup mortel,\nD'un soufflet. L'insolent en eût perdu la vie,\nMais mon âge a trompé ma généreuse envie,\nEt ce fer que mon bras ne peut plus soutenir,\nJe le remets au tien pour venger et punir.\nVa contre un arrogant éprouver ton courage,\nCe n'est que dans le sang qu'on lave un tel outrage,\nMeurs, ou tue. Au surplus, pour ne te point flatter,\nJe te donne à combattre un homme à redouter,\nJe l'ai vu tout couvert de sang et de poussière,\nPorter partout l'effroi dans une armée entière\nJ'ai vu par sa valeur cent escadrons rompus,\nEt pour t'en dire encor quelque chose de plus,\nPlus que brave soldat, plus que grand capitaine,\nC'est..."
+    },
+    {
+      "lineId": 59,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "De grâce, achevez."
+    },
+    {
+      "lineId": 60,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Le père de Chimène."
+    },
+    {
+      "lineId": 61,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Le..."
+    },
+    {
+      "lineId": 62,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Ne réplique point, je connais ton amour,\nMais qui peut vivre infâme est indigne du jour.\nPlus l'offenseur est cher, et plus grande est l'offense.\nEnfin tu sais l'affront, et tu tiens la vengeance,\nJe ne te dis plus rien, venge-moi, venge-toi,\nMontre-toi digne fils d'un père tel que moi ;\nAccablé des malheurs où le destin me range,\nJe vais les déplorer, va, cours, vole, et nous venge."
+    },
+    {
+      "lineId": 63,
+      "type": "header",
+      "character": null,
+      "didascaly": null,
+      "content": "ACTE I — SCÈNE VI"
+    },
+    {
+      "lineId": 64,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Percé jusques au fond du coeur\nD'une atteinte imprévue aussi bien que mortelle,\nMisérable vengeur d'une juste querelle,\nEt malheureux objet d'une injuste rigueur :\nJe demeure immobile, et mon âme abattue\nCède au coup qui me tue.\nSi près de voir mon feu récompensé,\nÔ Dieu ! L'étrange peine !\nEn cet affront mon père est l'offensé,\nEt l'offenseur le père de Chimène !\nQue je sens de rudes combats !\nContre mon propre honneur mon amour s'intéresse,\nIl faut venger un père, et perdre une maîtresse,\nL'un m'anime le coeur, l'autre retient mon bras.\nRéduit au triste choix ou de trahir ma flamme,\nOu de vivre en infâme,\nDes deux côtés mon mal est infini.\nÔ Dieu, l'étrange peine !\nFaut-il laisser un affront impuni ?\nFaut-il punir le père de Chimène ?\nPère, maîtresse, honneur, amour,\nNoble et dure contrainte, aimable tyrannie,\nTous mes plaisirs sont morts, ou ma gloire ternie.\nL'un me rend malheureux, l'autre indigne du jour.\nCher et cruel espoir d'une âme généreuse,\nMais ensemble amoureuse,\nDigne ennemi de mon plus grand bonheur,\nFer, qui causes ma peine,\nM'es-tu donné pour venger mon honneur ?\nM'es-tu donné pour perdre ma Chimène ?\nIl vaut mieux courir au trépas,\nJe dois à ma maîtresse aussi bien qu'à mon père,\nJ'attire en me vengeant sa haine et sa colère,\nJ'attire ses mépris en ne me vengeant pas.\nÀ mon plus doux espoir l'un me rend infidèle,\nEt l'autre indigne d'elle,\nMon mal augmente à le vouloir guérir,\nTout redouble ma peine,\nAllons, mon âme, et puisqu'il faut mourir,\nMourons du moins sans offenser Chimène.\nMourir sans tirer ma raison !\nRechercher un trépas si mortel à ma gloire !\nEndurer que l'Espagne impute à ma mémoire\nD'avoir mal soutenu l'honneur de ma maison !\nRespecter un amour dont mon âme égarée\nVoit la perte assurée !\nN'écoutons plus ce penser suborneur\nQui ne sert qu'à ma peine,\nAllons, mon bras, sauvons du moins l'honneur,\nPuisqu'après tout il faut perdre Chimène.\nOui, mon esprit s'était déçu,\nJe dois tout à mon père avant qu'à ma maîtresse :\nQue je meure au combat, ou meure de tristesse,\nJe rendrai mon sang pur comme je l'ai reçu.\nJe m'accuse déjà de trop de négligence,\nCourons à la vengeance,\nEt tout honteux d'avoir tant balancé,\nNe soyons plus en peine\n(Puisqu'aujourd'hui mon père est l'offensé)\nSi l'offenseur est père de Chimène."
+    },
+    {
+      "lineId": 65,
+      "type": "header",
+      "character": null,
+      "didascaly": "Don Arias, Le Comte.",
+      "content": "ACTE II — SCÈNE PREMIÈRE"
+    },
+    {
+      "lineId": 66,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Je l'avoue entre nous, mon sang un peu trop chaud\nS'est trop ému d'un mot, et l'a porté trop haut,\nMais puisque c'en est fait, le coup est sans remède."
+    },
+    {
+      "lineId": 67,
+      "type": "dialogue",
+      "character": "DON ARIAS",
+      "didascaly": null,
+      "content": "Qu'aux volontés du roi ce grand courage cède,\nIl y prend grande part, et son coeur irrité\nAgira contre vous de pleine autorité.\nAussi vous n'avez point de valable défense,\nLe rang de l'offensé, la grandeur de l'offense,\nDemandent des devoirs et des submissions,\nQui passent le commun des satisfactions."
+    },
+    {
+      "lineId": 68,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Le roi peut à son gré disposer de ma vie."
+    },
+    {
+      "lineId": 69,
+      "type": "dialogue",
+      "character": "DON ARIAS",
+      "didascaly": null,
+      "content": "De trop d'emportement votre faute est suivie.\nLe roi vous aime encore, apaisez son courroux,\nIl a dit, Je le veux. Désobéirez-vous ?"
+    },
+    {
+      "lineId": 70,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Monsieur, pour conserver tout ce que j'ai d'estime,\nDésobéir un peu n'est pas un si grand crime,\nEt quelque grand qu'il soit, mes services présents\nPour le faire abolir sont plus que suffisants."
+    },
+    {
+      "lineId": 71,
+      "type": "dialogue",
+      "character": "DON ARIAS",
+      "didascaly": null,
+      "content": "Quoi qu'on fasse d'illustre et de considérable,\nJamais à son sujet un Roi n'est redevable :\nVous vous flattez beaucoup, et vous devez savoir\nQue qui sert bien son Roi ne fait que son devoir.\nVous vous perdrez, Monsieur, sur cette confiance."
+    },
+    {
+      "lineId": 72,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Je ne vous en croirai qu'après l'expérience."
+    },
+    {
+      "lineId": 73,
+      "type": "dialogue",
+      "character": "DON ARIAS",
+      "didascaly": null,
+      "content": "Vous devez redouter la puissance d'un Roi."
+    },
+    {
+      "lineId": 74,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Un jour seul ne perd pas un homme tel que moi.\nQue toute sa grandeur s'arme pour mon supplice,\nTout l'État périra, s'il faut que je périsse."
+    },
+    {
+      "lineId": 75,
+      "type": "dialogue",
+      "character": "DON ARIAS",
+      "didascaly": null,
+      "content": "Quoi ? Vous craignez si peu le pouvoir souverain..."
+    },
+    {
+      "lineId": 76,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "D'un sceptre qui sans moi tomberait de sa main.\nIl a trop d'intérêt lui-même en ma personne,\nEt ma tête en tombant ferait choir sa couronne."
+    },
+    {
+      "lineId": 77,
+      "type": "dialogue",
+      "character": "DON ARIAS",
+      "didascaly": null,
+      "content": "Souffrez que la raison remette vos esprits.\nPrenez un bon conseil."
+    },
+    {
+      "lineId": 78,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Le conseil en est pris."
+    },
+    {
+      "lineId": 79,
+      "type": "dialogue",
+      "character": "DON ARIAS",
+      "didascaly": null,
+      "content": "Que lui dirai-je enfin ? Je lui dois rendre compte."
+    },
+    {
+      "lineId": 80,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Que je ne puis du tout consentir à ma honte."
+    },
+    {
+      "lineId": 81,
+      "type": "dialogue",
+      "character": "DON ARIAS",
+      "didascaly": null,
+      "content": "Mais songez que les Rois veulent être absolus."
+    },
+    {
+      "lineId": 82,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Le sort en est jeté, Monsieur, n'en parlons plus."
+    },
+    {
+      "lineId": 83,
+      "type": "dialogue",
+      "character": "DON ARIAS",
+      "didascaly": null,
+      "content": "Adieu donc, puisqu'en vain je tâche à vous résoudre\nAvec tous vos lauriers, craignez encor le foudre."
+    },
+    {
+      "lineId": 84,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Je l'attendrai sans peur."
+    },
+    {
+      "lineId": 85,
+      "type": "dialogue",
+      "character": "DON ARIAS",
+      "didascaly": null,
+      "content": "Mais non pas sans effet."
+    },
+    {
+      "lineId": 86,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": "Il est seul.",
+      "content": "Nous verrons donc par là Don_Diègue satisfait.\nQui ne craint point la mort ne craint point les menaces,\nJ'ai le coeur au-dessus des plus fières disgrâces,\nEt l'on peut me réduire à vivre sans bonheur,\nMais non pas me résoudre à vivre sans honneur."
+    },
+    {
+      "lineId": 87,
+      "type": "header",
+      "character": null,
+      "didascaly": "Le Comte, Don Rodrigue.",
+      "content": "ACTE II — SCÈNE II"
+    },
+    {
+      "lineId": 88,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "À moi, Comte, deux mots."
+    },
+    {
+      "lineId": 89,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Parle."
+    },
+    {
+      "lineId": 90,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Ôte-moi d'un doute.\nConnais-tu bien Don_Diègue ?"
+    },
+    {
+      "lineId": 91,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Oui."
+    },
+    {
+      "lineId": 92,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Parlons bas, écoute.\nSais-tu que ce vieillard fut la même vertu,\nLa vaillance et l'honneur de son temps ? Le sais-tu ?"
+    },
+    {
+      "lineId": 93,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Peut-être."
+    },
+    {
+      "lineId": 94,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Cette ardeur que dans les yeux je porte,\nSais-tu que c'est son sang ? Le sais-tu ?"
+    },
+    {
+      "lineId": 95,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Que m'importe ?"
+    },
+    {
+      "lineId": 96,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "À quatre pas d'ici je te le fais savoir."
+    },
+    {
+      "lineId": 97,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Jeune présomptueux !"
+    },
+    {
+      "lineId": 98,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Parle sans t'émouvoir.\nJe suis jeune, il est vrai, mais aux âmes bien nées\nLa valeur n'attend point le nombre des années."
+    },
+    {
+      "lineId": 99,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Te mesurer à moi ! Qui t'a rendu si vain ?\nToi qu'on n'a jamais vu les armes à la main ?"
+    },
+    {
+      "lineId": 100,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Mes pareils à deux fois ne se font point connaître,\nEt pour leurs coups d'essai veulent des coups de maître."
+    },
+    {
+      "lineId": 101,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Sais-tu bien qui je suis ?"
+    },
+    {
+      "lineId": 102,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Oui, tout autre que moi\nAu seul bruit de ton nom pourrait trembler d'effroi.\nLes palmes dont je vois ta tête si couverte\nSemblent porter écrit le destin de ma perte,\nJ'attaque en téméraire un bras toujours vainqueur,\nMais j'aurai trop de force, ayant assez de coeur.\nÀ qui venge son père il n'est rien impossible,\nTon bras est invaincu, mais non pas invincible."
+    },
+    {
+      "lineId": 103,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Ce grand coeur qui paraît aux discours que tu tiens\nPar tes yeux, chaque jour se découvrait aux miens,\nEt croyant voir en toi l'honneur de la Castille,\nMon âme avec plaisir te destinait ma fille.\nJe sais ta passion, et suis ravi de voir\nQue tous ses mouvements cèdent à ton devoir,\nQu'ils n'ont point affaibli cette ardeur magnanime,\nQue ta haute vertu répond à mon estime,\nEt que voulant pour gendre un cavalier parfait,\nJe ne me trompais point au choix que j'avais fait.\nMais je sens que pour toi ma pitié s'intéresse,\nJ'admire ton courage, et je plains ta jeunesse.\nNe cherche point à faire un coup d'essai fatal,\nDispense ma valeur d'un combat inégal,\nTrop peu d'honneur pour moi suivrait cette victoire,\nÀ vaincre sans péril, on triomphe sans gloire,\nOn te croirait toujours abattu sans effort,\nEt j'aurais seulement le regret de ta mort."
+    },
+    {
+      "lineId": 104,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "D'une indigne pitié ton audace est suivie :\nQui m'ose ôter l'honneur craint de m'ôter la vie !"
+    },
+    {
+      "lineId": 105,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Retire-toi d'ici."
+    },
+    {
+      "lineId": 106,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Marchons sans discourir."
+    },
+    {
+      "lineId": 107,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Es-tu si las de vivre ?"
+    },
+    {
+      "lineId": 108,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "As-tu peur de mourir ?"
+    },
+    {
+      "lineId": 109,
+      "type": "dialogue",
+      "character": "DON GOMES",
+      "didascaly": null,
+      "content": "Viens, tu fais ton devoir, et le fils dégénère\nQui survit un moment à l'honneur de son père."
+    },
+    {
+      "lineId": 110,
+      "type": "header",
+      "character": null,
+      "didascaly": "L'Infante, Chimène, Léonor.",
+      "content": "ACTE II — SCÈNE III"
+    },
+    {
+      "lineId": 111,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Apaise, ma Chimène, apaise ta douleur,\nFais agir ta constance en ce coup de malheur,\nTu reverras le calme après ce faible orage,\nTon bonheur n'est couvert que d'un peu de nuage,\nEt tu n'as rien perdu pour le voir différer."
+    },
+    {
+      "lineId": 112,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Mon coeur outré d'ennuis n'ose rien espérer.\nUn orage si prompt qui trouble une bonace\nD'un naufrage certain nous porte la menace,\nJe n'en saurais douter, je péris dans le port.\nJ'aimais, j'étais aimée, et nos pères d'accord,\nEt je vous en contais la charmante nouvelle\nAu malheureux moment que naissait leur querelle,\nDont le récit fatal, sitôt qu'on vous l'a fait,\nD'une si douce attente a ruiné l'effet.\nMaudite ambition, détestable manie,\nDont les plus généreux souffrent la tyrannie,\nHonneur impitoyable à mes plus chers désirs,\nQue tu me vas coûter de pleurs et de soupirs !"
+    },
+    {
+      "lineId": 113,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Tu n'as dans leur querelle aucun sujet de craindre,\nUn moment l'a fait naître, un moment va l'éteindre,\nElle a fait trop de bruit pour ne pas s'accorder,\nPuisque déjà le roi les veut accommoder,\nEt tu sais que mon âme, à tes ennuis sensible,\nPour en tarir la source y fera l'impossible."
+    },
+    {
+      "lineId": 114,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Les accommodements ne font rien en ce point,\nDe si mortels affronts ne se réparent point.\nEn vain on fait agir la force ou la prudence,\nSi l'on guérit le mal, ce n'est qu'en apparence,\nLa haine que les cours conservent au dedans\nNourrit des feux cachés, mais d'autant plus ardents."
+    },
+    {
+      "lineId": 115,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Le saint noeud qui joindra Don_Rodrigue et Chimène\nDes pères ennemis dissipera la haine,\nEt nous verrons bientôt votre amour le plus fort\nPar un heureux hymen étouffer ce discord."
+    },
+    {
+      "lineId": 116,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Je le souhaite ainsi plus que je ne l'espère,\nDon_Diègue est trop altier, et je connais mon père\nJe sens couler des pleurs que je veux retenir,\nLe passé me tourmente, et je crains l'avenir."
+    },
+    {
+      "lineId": 117,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Que crains-tu ? D'un vieillard l'impuissante faiblesse ?"
+    },
+    {
+      "lineId": 118,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Rodrigue a du courage."
+    },
+    {
+      "lineId": 119,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Il a trop de jeunesse."
+    },
+    {
+      "lineId": 120,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Les hommes valeureux le sont du premier coup."
+    },
+    {
+      "lineId": 121,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Tu ne dois pas pourtant le redouter beaucoup,\nIl est trop amoureux pour te vouloir déplaire,\nEt deux mots de ta bouche arrêtent sa colère."
+    },
+    {
+      "lineId": 122,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "S'il ne m'obéit point, quel comble à mon ennui !\nEt s'il peut m'obéir, que dira-t-on de lui ?\nÉtant né ce qu'il est, souffrir un tel outrage !\nSoit qu'il cède, ou résiste au feu qui me l'engage,\nMon esprit ne peut qu'être ou honteux, ou confus,\nDe son trop de respect, ou d'un juste refus."
+    },
+    {
+      "lineId": 123,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Chimène a l'âme haute, et quoiqu'intéressée,\nElle ne peut souffrir une basse pensée :\nMais si jusques au jour de l'accommodement\nJe fais mon prisonnier de ce parfait amant,\nEt que j'empêche ainsi l'effet de son courage,\nTon esprit amoureux n'aura-t-il point d'ombrage ?"
+    },
+    {
+      "lineId": 124,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Ah ! Madame, en ce cas je n'ai plus de souci."
+    },
+    {
+      "lineId": 125,
+      "type": "header",
+      "character": null,
+      "didascaly": "L'Infante, Chimène, Léonor, Le page.",
+      "content": "ACTE II — SCÈNE IV"
+    },
+    {
+      "lineId": 126,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Page, cherchez Rodrigue, et l'amenez ici."
+    },
+    {
+      "lineId": 127,
+      "type": "dialogue",
+      "character": "PAGE",
+      "didascaly": null,
+      "content": "Le comte de Gormas et lui..."
+    },
+    {
+      "lineId": 128,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Bon Dieu ! Je tremble."
+    },
+    {
+      "lineId": 129,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Parlez."
+    },
+    {
+      "lineId": 130,
+      "type": "dialogue",
+      "character": "PAGE",
+      "didascaly": null,
+      "content": "De ce palais ils sont sortis ensemble."
+    },
+    {
+      "lineId": 131,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Seuls ?"
+    },
+    {
+      "lineId": 132,
+      "type": "dialogue",
+      "character": "PAGE",
+      "didascaly": null,
+      "content": "Seuls, et qui semblaient tout bas se quereller."
+    },
+    {
+      "lineId": 133,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Sans doute ils sont aux mains, il n'en faut plus parler.\nMadame, pardonnez à cette promptitude."
+    },
+    {
+      "lineId": 134,
+      "type": "header",
+      "character": null,
+      "didascaly": "L'Infante, Léonor.",
+      "content": "ACTE II — SCÈNE V"
+    },
+    {
+      "lineId": 135,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Hélas ! Que dans l'esprit je sens d'inquiétude !\nJe pleure ses malheurs, son amant me ravit,\nMon repos m'abandonne, et ma flamme revit.\nCe qui va séparer Rodrigue de Chimène\nFait renaître à la fois mon espoir et ma peine,\nEt leur division que je vois à regret,\nDans mon esprit charmé jette un plaisir secret."
+    },
+    {
+      "lineId": 136,
+      "type": "dialogue",
+      "character": "LÉONOR",
+      "didascaly": null,
+      "content": "Cette haute vertu qui règne dans votre âme\nSe rend-elle sitôt à cette lâche flamme ?"
+    },
+    {
+      "lineId": 137,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Ne la nomme point lâche, à présent que chez moi\nPompeuse et triomphante elle me fait la loi,\nPorte-lui du respect, puisqu'elle m'est si chère ;\nMa vertu la combat, mais malgré moi j'espère,\nEt d'un si fol espoir mon coeur mal défendu\nVole après un amant que Chimène a perdu."
+    },
+    {
+      "lineId": 138,
+      "type": "dialogue",
+      "character": "LÉONOR",
+      "didascaly": null,
+      "content": "Vous laissez choir ainsi ce glorieux courage,\nEt la raison chez vous perd ainsi son usage ?"
+    },
+    {
+      "lineId": 139,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Ah ! Qu'avec peu d'effet on entend la raison,\nQuand le coeur est atteint d'un si charmant poison !\nEt lorsque le malade aime sa maladie,\nQu'il a peine à souffrir que l'on y remédie !"
+    },
+    {
+      "lineId": 140,
+      "type": "dialogue",
+      "character": "LÉONOR",
+      "didascaly": null,
+      "content": "Votre espoir vous séduit, votre mal vous est doux ;\nMais enfin ce Rodrigue est indigne de vous."
+    },
+    {
+      "lineId": 141,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Je ne le sais que trop ; mais si ma vertu cède,\nApprends comme l'amour flatte un coeur qu'il possède.\nSi Rodrigue une fois sort vainqueur du combat,\nSi dessous sa valeur ce grand guerrier s'abat,\nJe puis en faire cas, je puis l'aimer sans honte.\nQue ne fera-t-il point, s'il peut vaincre le Comte ?\nJ'ose m'imaginer qu'à ses moindres exploits\nLes royaumes entiers tomberont sous ses lois,\nEt mon amour flatteur déjà me persuade\nQue je le vois assis au trône de Grenade,\nLes Mores subjugués trembler en l'adorant,\nL'Aragon recevoir ce nouveau conquérant,\nLe Portugal se rendre, et ses nobles journées\nPorter delà les mers ses hautes destinées,\nDu sang des Africains arroser ses lauriers,\nEnfin tout ce qu'on dit des plus fameux guerriers,\nJe l'attends de Rodrigue après cette victoire,\nEt fais de son amour un sujet de ma gloire."
+    },
+    {
+      "lineId": 142,
+      "type": "dialogue",
+      "character": "LÉONOR",
+      "didascaly": null,
+      "content": "Mais, Madame, voyez où vous portez son bras,\nEn suite d'un combat qui peut-être n'est pas."
+    },
+    {
+      "lineId": 143,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Rodrigue est offensé, le Comte a fait l'outrage ;\nIls sont sortis ensemble : en faut-il davantage ?"
+    },
+    {
+      "lineId": 144,
+      "type": "dialogue",
+      "character": "LÉONOR",
+      "didascaly": null,
+      "content": "Eh bien, ils se battront, puisque vous le voulez,\nMais Rodrigue ira-t-il si loin que vous allez ?"
+    },
+    {
+      "lineId": 145,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Que veux-tu ? Je suis folle, et mon esprit s'égare,\nTu vois par là quels maux cet amour me prépare.\nViens dans mon cabinet consoler mes ennuis,\nEt ne me quitte point dans le trouble où je suis."
+    },
+    {
+      "lineId": 146,
+      "type": "header",
+      "character": null,
+      "didascaly": "Don Fernand, Don Arias, Don Sanche.",
+      "content": "ACTE II — SCÈNE VI"
+    },
+    {
+      "lineId": 147,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Le Comte est donc si vain et si peu raisonnable !\nOse-t-il croire encor son crime pardonnable ?"
+    },
+    {
+      "lineId": 148,
+      "type": "dialogue",
+      "character": "DON ARIAS",
+      "didascaly": null,
+      "content": "Je l'ai de votre part longtemps entretenu,\nJ'ai fait mon pouvoir, Sire, et n'ai rien obtenu."
+    },
+    {
+      "lineId": 149,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Justes cieux ! Ainsi donc un sujet téméraire\nA si peu de respect et de soin de me plaire !\nIl offense Don_Diègue, et méprise son Roi !\nAu milieu de ma Cour il me donne la loi !\nQu'il soit brave guerrier, qu'il soit grand capitaine,\nJe saurai bien rabattre une humeur si hautaine :\nFût-il la valeur même et le dieu des combats,\nIl verra ce que c'est que de n'obéir pas.\nQuoi qu'ait pu mériter une telle insolence,\nJe l'ai voulu d'abord traiter sans violence,\nMais puisqu'il en abuse, allez dès aujourd'hui,\nSoit qu'il résiste, ou non, vous assurer de lui."
+    },
+    {
+      "lineId": 150,
+      "type": "dialogue",
+      "character": "DON SANCHE",
+      "didascaly": null,
+      "content": "Peut-être un peu de temps le rendrait moins rebelle,\nOn l'a pris tout bouillant encor de sa querelle,\nSire, dans la chaleur d'un premier mouvement\nUn coeur si généreux se rend malaisément ;\nIl voit bien qu'il a tort, mais une âme si haute\nN'est pas sitôt réduite à confesser sa faute."
+    },
+    {
+      "lineId": 151,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Don_Sanche, taisez-vous, et soyez averti\nQu'on se rend criminel à prendre son parti."
+    },
+    {
+      "lineId": 152,
+      "type": "dialogue",
+      "character": "DON SANCHE",
+      "didascaly": null,
+      "content": "J'obéis, et me tais, mais de grâce encor, sire,\nDeux mots en sa défense."
+    },
+    {
+      "lineId": 153,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Et que pouvez-vous dire ?"
+    },
+    {
+      "lineId": 154,
+      "type": "dialogue",
+      "character": "DON SANCHE",
+      "didascaly": null,
+      "content": "Qu'une âme accoutumée aux grandes actions\nNe se peut abaisser à des submissions :\nElle n'en conçoit point qui s'expliquent sans honte,\nEt c'est à ce mot seul qu'a résisté le Comte.\nIl trouve en son devoir un peu trop de rigueur,\nEt vous obéirait, s'il avait moins de coeur.\nCommandez que son bras, nourri dans les alarmes,\nRépare cette injure à la pointe des armes,\nIl satisfera, Sire ; et vienne qui voudra,\nAttendant qu'il l'ait su, voici qui répondra."
+    },
+    {
+      "lineId": 155,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Vous perdez le respect, mais je pardonne à l'âge,\nEt j'excuse l'ardeur en un jeune courage.\nUn roi dont la prudence a de meilleurs objets\nEst meilleur ménager du sang de ses sujets ;\nJe veille pour les miens, mes soucis les conservent,\nComme le chef a soin des membres qui le servent.\nAinsi votre raison n'est pas raison pour moi,\nVous parlez en soldat, je dois agir en Roi,\nEt quoi qu'on veuille dire, et quoi qu'il ose croire,\nLe comte à m'obéir ne peut perdre sa gloire.\nD'ailleurs l'affront me touche, il a perdu d'honneur\nCelui que de mon fils j'ai fait le gouverneur.\nS'attaquer à mon choix, c'est se prendre à moi-même,\nEt faire un attentat sur le pouvoir suprême.\nN'en parlons plus. Au reste, on a vu dix vaisseaux\nDe nos vieux ennemis arborer les drapeaux,\nVers la bouche du fleuve ils ont osé paraître."
+    },
+    {
+      "lineId": 156,
+      "type": "dialogue",
+      "character": "DON ARIAS",
+      "didascaly": null,
+      "content": "Les Mores ont appris par force à vous connaître,\nEt tant de fois vaincus, ils ont perdu le coeur\nDe se plus hasarder contre un si grand vainqueur."
+    },
+    {
+      "lineId": 157,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Ils ne verront jamais sans quelque jalousie\nMon sceptre en dépit d'eux régir l'Andalousie ;\nEt ce pays si beau qu'ils ont trop possédé\nAvec un oeil d'envie est toujours regardé.\nC'est l'unique raison qui m'a fait dans Séville\nPlacer depuis dix ans le trône de Castille,\nPour les voir de plus près, et d'un ordre plus prompt\nRenverser aussitôt ce qu'ils entreprendront."
+    },
+    {
+      "lineId": 158,
+      "type": "dialogue",
+      "character": "DON ARIAS",
+      "didascaly": null,
+      "content": "Ils savent aux dépens de leurs plus dignes têtes\nCombien votre présence assure vos conquêtes,\nVous n'avez rien à craindre."
+    },
+    {
+      "lineId": 159,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Et rien à négliger,\nLe trop de confiance attire le danger,\nEt vous n'ignorez pas qu'avec fort peu de peine\nUn flux de pleine mer jusqu'ici les amène.\nToutefois j'aurais tort de jeter dans les coeurs,\nL'avis étant mal sûr, de paniques terreurs,\nL'effroi que produirait cette alarme inutile\nDans la nuit qui survient troublerait trop la ville.\nFaites doubler la garde aux murs et sur le port.\nC'est assez pour ce soir."
+    },
+    {
+      "lineId": 160,
+      "type": "header",
+      "character": null,
+      "didascaly": "Don Fernand, Don Sanche, Don Alonse.",
+      "content": "ACTE II — SCÈNE VII"
+    },
+    {
+      "lineId": 161,
+      "type": "dialogue",
+      "character": "DON ALONSE",
+      "didascaly": null,
+      "content": "Sire, le Comte est mort,\nDon_Diègue par son fils a vengé son offense."
+    },
+    {
+      "lineId": 162,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Dès que j'ai su l'affront, j'ai prévu la vengeance ;\nEt j'ai voulu dès lors prévenir ce malheur."
+    },
+    {
+      "lineId": 163,
+      "type": "dialogue",
+      "character": "DON ALONSE",
+      "didascaly": null,
+      "content": "Chimène à vos genoux apporte sa douleur,\nElle vient toute en pleurs vous demander justice."
+    },
+    {
+      "lineId": 164,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Bien qu'à ses déplaisirs mon âme compatisse,\nCe que le Comte a fait semble avoir mérité\nCe digne châtiment de sa témérité.\nQuelque juste pourtant que puisse être sa peine,\nJe ne puis sans regret perdre un tel capitaine.\nAprès un long service à mon état rendu,\nAprès son sang pour moi mille fois répandu,\nÀ quelques sentiments que son orgueil m'oblige,\nSa perte m'affaiblit, et son trépas m'afflige."
+    },
+    {
+      "lineId": 165,
+      "type": "header",
+      "character": null,
+      "didascaly": "Don Fernand, Don Diègue, Chimène, Don Sanche, Don Arias, Don Alonse.",
+      "content": "ACTE II — SCÈNE VIII"
+    },
+    {
+      "lineId": 166,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Sire, sire, justice."
+    },
+    {
+      "lineId": 167,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Ah ! Sire, écoutez-nous."
+    },
+    {
+      "lineId": 168,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Je me jette à vos pieds."
+    },
+    {
+      "lineId": 169,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "J'embrasse vos genoux."
+    },
+    {
+      "lineId": 170,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Je demande justice."
+    },
+    {
+      "lineId": 171,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Entendez ma défense."
+    },
+    {
+      "lineId": 172,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "D'un jeune audacieux punissez l'insolence.\nIl a de votre sceptre abattu le soutien,\nIl a tué mon père."
+    },
+    {
+      "lineId": 173,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Il a vengé le sien."
+    },
+    {
+      "lineId": 174,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Au sang de ses sujets un Roi doit la justice."
+    },
+    {
+      "lineId": 175,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Pour la juste vengeance il n'est point de supplice."
+    },
+    {
+      "lineId": 176,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Levez-vous l'un et l'autre, et parlez à loisir.\nChimène, je prends part à votre déplaisir ;\nD'une égale douleur je sens mon âme atteinte.\nVous parlerez après ne troublez pas sa plainte."
+    },
+    {
+      "lineId": 177,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Sire, mon père est mort, mes yeux ont vu son sang\nCouler à gros bouillons de son généreux flanc,\nCe sang qui tant de fois garantit vos murailles,\nCe sang qui tant de fois vous gagna des batailles,\nCe sang qui tout sorti fume encor de courroux\nDe se voir répandu pour d'autres que pour vous,\nQu'au milieu des hasards n'osait verser la guerre,\nRodrigue en votre Cour vient d'en couvrir la Terre.\nJ'ai couru sur le lieu, sans force et sans couleur :\nJe l'ai trouvé sans vie. Excusez ma douleur,\nSire, la voix me manque à ce récit funeste,\nMes pleurs et mes soupirs vous diront mieux le reste."
+    },
+    {
+      "lineId": 178,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Prends courage, ma fille, et sache qu'aujourd'hui\nTon Roi te veut servir de père au lieu de lui."
+    },
+    {
+      "lineId": 179,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Sire, de trop d'honneur ma misère est suivie.\nJe vous l'ai déjà dit, je l'ai trouvé sans vie ;\nSon flanc était ouvert ; et pour mieux m'émouvoir,\nSon sang sur la poussière écrivait mon devoir ;\nOu plutôt sa valeur en cet état réduite\nMe parlait par sa plaie, et hâtait ma poursuite ;\nEt pour se faire entendre au plus juste des rois,\nPar cette triste bouche elle empruntait ma voix.\nSire, ne souffrez pas que sous votre puissance\nRègne devant vos yeux une telle licence ;\nQue les plus valeureux, avec impunité,\nSoient exposés aux coups de la témérité ;\nQu'un jeune audacieux triomphe de leur gloire,\nSe baigne dans leur sang, et brave leur mémoire.\nUn si vaillant guerrier qu'on vient de vous ravir\nÉteint, s'il n'est vengé, l'ardeur de vous servir.\nEnfin mon père est mort, j'en demande vengeance,\nPlus pour votre intérêt que pour mon allégeance.\nVous perdez en la mort d'un homme de son rang :\nVengez-la par une autre, et le sang par le sang.\nImmolez, non à moi, mais à votre couronne,\nMais à votre grandeur, mais à votre personne ;\nImmolez, dis-je, Sire, au bien de tout l'État\nTout ce qu'enorgueillit un si haut attentat."
+    },
+    {
+      "lineId": 180,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Don_Diègue, répondez."
+    },
+    {
+      "lineId": 181,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Qu'on est digne d'envie\nLorsqu'en perdant la force on perd aussi la vie,\nEt qu'un long âge apprête aux hommes généreux,\nAu bout de leur carrière, un destin malheureux !\nMoi, dont les longs travaux ont acquis tant de gloire,\nMoi, que jadis partout a suivi la victoire,\nJe me vois aujourd'hui, pour avoir trop vécu,\nRecevoir un affront et demeurer vaincu.\nCe que n'a pu jamais combat, siège, embuscade,\nCe que n'a pu jamais Aragon ni Grenade,\nNi tous vos ennemis, ni tous mes envieux,\nLe Comte en votre Cour l'a fait presque à vos yeux,\nJaloux de votre choix, et fier de l'avantage\nQue lui donnait sur moi l'impuissance de l'âge.\nSire, ainsi ces cheveux blanchis sous le harnois,\nCe sang pour vous servir prodigué tant de fois,\nCe bras, jadis l'effroi d'une armée ennemie,\nDescendaient au tombeau tout chargés d'infamie,\nSi je n'eusse produit un fils digne de moi,\nDigne de son pays et digne de son roi.\nIl m'a prêté sa main, il a tué le Comte ;\nIl m'a rendu l'honneur, il a lavé ma honte.\nSi montrer du courage et du ressentiment,\nSi venger un soufflet mérite un châtiment,\nSur moi seul doit tomber l'éclat de la tempête :\nQuand le bras a failli, l'on en punit la tête.\nQu'on nomme crime, ou non, ce qui fait nos débats,\nSire, j'en suis la tête, il n'en est que le bras.\nSi Chimène se plaint qu'il a tué son père,\nIl ne l'eût jamais fait si je l'eusse pu faire.\nImmolez donc ce chef que les ans vont ravir,\nEt conservez pour vous le bras qui peut servir.\nAux dépens de mon sang satisfaites Chimène :\nJe n'y résiste point, je consens à ma peine ;\nEt loin de murmurer d'un rigoureux décret,\nMourant sans déshonneur, je mourrai sans regret."
+    },
+    {
+      "lineId": 182,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "L'affaire est d'importance, et, bien considérée,\nMérite en plein conseil d'être délibérée.\nDon_Sanche, remettez Chimène en sa maison.\nDon_Diègue aura ma Cour et sa foi pour prison.\nQu'on me cherche son fils. Je vous ferai justice."
+    },
+    {
+      "lineId": 183,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Il est juste, grand roi, qu'un meurtrier périsse."
+    },
+    {
+      "lineId": 184,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Prends du repos, ma fille, et calme tes douleurs."
+    },
+    {
+      "lineId": 185,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "M'ordonner du repos, c'est croître mes malheurs."
+    },
+    {
+      "lineId": 186,
+      "type": "header",
+      "character": null,
+      "didascaly": "Don Rodrigue, Elvire.",
+      "content": "ACTE III — SCÈNE I"
+    },
+    {
+      "lineId": 187,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Rodrigue, qu'as-tu fait ? Où viens-tu, misérable ?"
+    },
+    {
+      "lineId": 188,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Suivre le triste cours de mon sort déplorable."
+    },
+    {
+      "lineId": 189,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Où prends-tu cette audace et ce nouvel orgueil,\nDe paraître en des lieux que tu remplis de deuil ?\nQuoi ? Viens-tu jusqu'ici braver l'ombre du Comte ?\nNe l'as-tu pas tué ?"
+    },
+    {
+      "lineId": 190,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Sa vie était ma honte :\nMon honneur de ma main a voulu cet effort."
+    },
+    {
+      "lineId": 191,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Mais chercher ton asile en la maison du mort !\nJamais un meurtrier en fit-il son refuge ?"
+    },
+    {
+      "lineId": 192,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Et je n'y viens aussi que m'offrir à mon juge.\nNe me regarde plus d'un visage étonné ;\nJe cherche le trépas après l'avoir donné.\nMon juge est mon amour, mon juge est ma Chimène :\nJe mérite la mort de mériter sa haine,\nEt j'en viens recevoir, comme un bien souverain,\nEt l'arrêt de sa bouche, et le coup de sa main."
+    },
+    {
+      "lineId": 193,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Fuis plutôt de ses yeux, fuis de sa violence ;\nÀ ses premiers transports dérobe ta présence :\nVa, ne t'expose point aux premiers mouvements\nQue poussera l'ardeur de ses ressentiments."
+    },
+    {
+      "lineId": 194,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Non, non, ce cher objet à qui j'ai pu déplaire\nNe peut pour mon supplice avoir trop de colère ;\nEt j'évite cent morts qui me vont accabler,\nSi pour mourir plus tôt je puis la redoubler."
+    },
+    {
+      "lineId": 195,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Chimène est au palais, de pleurs toute baignée,\nEt n'en reviendra point que bien accompagnée.\nRodrigue, fuis, de grâce : ôte-moi de souci.\nQue ne dira-t-on point si l'on te voit ici ?\nVeux-tu qu'un médisant, pour comble à sa misère,\nL'accuse d'y souffrir l'assassin de son père ?\nElle va revenir ; elle vient, je la vois :\nDu moins, pour son honneur, Rodrigue, cache-toi."
+    },
+    {
+      "lineId": 196,
+      "type": "header",
+      "character": null,
+      "didascaly": "Don Sanche, Chimène, Elvire.",
+      "content": "ACTE III — SCÈNE II"
+    },
+    {
+      "lineId": 197,
+      "type": "dialogue",
+      "character": "DON SANCHE",
+      "didascaly": null,
+      "content": "Oui, Madame, il vous faut de sanglantes victimes :\nVotre colère est juste, et vos pleurs légitimes ;\nEt je n'entreprends pas, à force de parler,\nNi de vous adoucir, ni de vous consoler.\nMais si de vous servir je puis être capable,\nEmployez mon épée à punir le coupable ;\nEmployez mon amour à venger cette mort :\nSous vos commandements mon bras sera trop fort."
+    },
+    {
+      "lineId": 198,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Malheureuse !"
+    },
+    {
+      "lineId": 199,
+      "type": "dialogue",
+      "character": "DON SANCHE",
+      "didascaly": null,
+      "content": "De grâce, acceptez mon service."
+    },
+    {
+      "lineId": 200,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "J'offenserais le roi, qui m'a promis justice."
+    },
+    {
+      "lineId": 201,
+      "type": "dialogue",
+      "character": "DON SANCHE",
+      "didascaly": null,
+      "content": "Vous savez qu'elle marche avec tant de langueur,\nQu'assez souvent le crime échappe à sa longueur ;\nSon cours lent et douteux fait trop perdre de larmes.\nSouffrez qu'un cavalier vous venge par les armes.\nLa voie en est plus sûre, et plus prompte à punir."
+    },
+    {
+      "lineId": 202,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "C'est le dernier remède ; et s'il y faut venir,\nEt que de mes malheurs cette pitié vous dure,\nVous serez libre alors de venger mon injure."
+    },
+    {
+      "lineId": 203,
+      "type": "dialogue",
+      "character": "DON SANCHE",
+      "didascaly": null,
+      "content": "C'est l'unique bonheur où mon âme prétend ;\nEt pouvant l'espérer, je m'en vais trop content."
+    },
+    {
+      "lineId": 204,
+      "type": "header",
+      "character": null,
+      "didascaly": "Chimène, Elvire.",
+      "content": "ACTE III — SCÈNE III"
+    },
+    {
+      "lineId": 205,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Enfin je me vois libre, et je puis sans contrainte\nDe mes vives douleurs te faire voir l'atteinte ;\nJe puis donner passage à mes tristes soupirs ;\nJe puis t'ouvrir mon âme et tous mes déplaisirs.\nMon père est mort, Elvire ; et la première épée\nDont s'est armé Rodrigue, a sa trame coupée.\nPleurez, pleurez, mes yeux, et fondez-vous en eau !\nLa moitié de ma vie a mis l'autre au tombeau,\nEt m'oblige à venger, après ce coup funeste,\nCelle que je n'ai plus sur celle qui me reste."
+    },
+    {
+      "lineId": 206,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Reposez-vous, madame."
+    },
+    {
+      "lineId": 207,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Ah ! Que mal à propos\nDans un malheur si grand tu parles de repos !\nPar où sera jamais ma douleur apaisée,\nSi je ne puis haïr la main qui l'a causée ?\nEt que dois-je espérer qu'un tourment éternel,\nSi je poursuis un crime, aimant le criminel ?"
+    },
+    {
+      "lineId": 208,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Il vous prive d'un père, et vous l'aimez encore !"
+    },
+    {
+      "lineId": 209,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "C'est peu de dire aimer, Elvire : je l'adore ;\nMa passion s'oppose à mon ressentiment ;\nDedans mon ennemi je trouve mon amant ;\nEt je sens qu'en dépit de toute ma colère,\nRodrigue dans mon coeur combat encor mon père :\nIl l'attaque, il le presse, il cède, il se défend,\nTantôt fort, tantôt faible, et tantôt triomphant ;\nMais en ce dur combat de colère et de flamme,\nIl déchire mon coeur sans partager mon âme ;\nEt quoi que mon amour ait sur moi de pouvoir,\nJe ne consulte point pour suivre mon devoir :\nJe cours sans balancer où mon honneur m'oblige.\nRodrigue m'est bien cher, son intérêt m'afflige ;\nMon coeur prend son parti ; mais malgré son effort,\nJe sais ce que je suis, et que mon père est mort."
+    },
+    {
+      "lineId": 210,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Pensez-vous le poursuivre ?"
+    },
+    {
+      "lineId": 211,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Ah ! Cruelle pensée !\nEt cruelle poursuite où je me vois forcée !\nJe demande sa tête, et crains de l'obtenir :\nMa mort suivra la sienne, et je le veux punir !"
+    },
+    {
+      "lineId": 212,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Quittez, quittez, Madame, un dessein si tragique ;\nNe vous imposez point de loi si tyrannique."
+    },
+    {
+      "lineId": 213,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Quoi ! Mon père étant mort, et presque entre mes bras,\nSon sang criera vengeance, et je ne l'orrai pas !\nMon coeur, honteusement surpris par d'autres charmes,\nCroira ne lui devoir que d'impuissantes larmes !\nEt je pourrai souffrir qu'un amour suborneur\nSous un lâche silence étouffe mon honneur !"
+    },
+    {
+      "lineId": 214,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Madame, croyez-moi, vous serez excusable\nD'avoir moins de chaleur contre un objet aimable,\nContre un amant si cher : vous avez assez fait,\nVous avez vu le roi ; n'en pressez point l'effet,\nNe vous obstinez point en cette humeur étrange."
+    },
+    {
+      "lineId": 215,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Il y va de ma gloire, il faut que je me venge ;\nEt de quoi que nous flatte un désir amoureux,\nToute excuse est honteuse aux esprits généreux."
+    },
+    {
+      "lineId": 216,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Mais vous aimez Rodrigue, il ne vous peut déplaire."
+    },
+    {
+      "lineId": 217,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Je l'avoue."
+    },
+    {
+      "lineId": 218,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Après tout, que pensez-vous donc faire ?"
+    },
+    {
+      "lineId": 219,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Pour conserver ma gloire et finir mon ennui,\nLe poursuivre, le perdre, et mourir après lui."
+    },
+    {
+      "lineId": 220,
+      "type": "header",
+      "character": null,
+      "didascaly": "Don Rodrigue, Chimène, Elvire.",
+      "content": "ACTE III — SCÈNE IV"
+    },
+    {
+      "lineId": 221,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Eh bien ! Sans vous donner la peine de poursuivre,\nAssurez-vous l'honneur de m'empêcher de vivre."
+    },
+    {
+      "lineId": 222,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Elvire, où sommes-nous, et qu'est-ce que je vois ?\nRodrigue en ma maison ! Rodrigue devant moi !"
+    },
+    {
+      "lineId": 223,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "N'épargnez point mon sang : goûtez sans résistance\nLa douceur de ma perte et de votre vengeance."
+    },
+    {
+      "lineId": 224,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Hélas !"
+    },
+    {
+      "lineId": 225,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Écoute-moi."
+    },
+    {
+      "lineId": 226,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Je me meurs."
+    },
+    {
+      "lineId": 227,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Un moment."
+    },
+    {
+      "lineId": 228,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Va, laisse-moi mourir."
+    },
+    {
+      "lineId": 229,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Quatre mots seulement :\nAprès ne me réponds qu'avec cette épée."
+    },
+    {
+      "lineId": 230,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Quoi ! Du sang de mon père encor toute trempée !"
+    },
+    {
+      "lineId": 231,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Ma Chimène..."
+    },
+    {
+      "lineId": 232,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Ôte-moi cet objet odieux,\nQui reproche ton crime et ta vie à mes yeux."
+    },
+    {
+      "lineId": 233,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Regarde-le plutôt pour exciter ta haine,\nPour croître ta colère, et pour hâter ma peine."
+    },
+    {
+      "lineId": 234,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Il est teint de mon sang."
+    },
+    {
+      "lineId": 235,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Plonge-le dans le mien,\nEt fais-lui perdre ainsi la teinture du tien."
+    },
+    {
+      "lineId": 236,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Ah ! Quelle cruauté, qui tout en un jour tue\nLe père par le fer, la fille par la vue !\nÔte-moi cet objet, je ne le puis souffrir :\nTu veux que je t'écoute, et tu me fais mourir !"
+    },
+    {
+      "lineId": 237,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Je fais ce que tu veux, mais sans quitter l'envie\nDe finir par tes mains ma déplorable vie ;\nCar enfin n'attends pas de mon affection\nUn lâche repentir d'une bonne action.\nL'irréparable effet d'une chaleur trop prompte\nDéshonorait mon père, et me couvrait de honte.\nTu sais comme un soufflet touche un homme de coeur ;\nJ'avais part à l'affront, j'en ai cherché l'auteur :\nJe l'ai vu, j'ai vengé mon honneur et mon père ;\nJe le ferais encor, si j'avais à le faire.\nCe n'est pas qu'en effet contre mon père et moi\nMa flamme assez longtemps n'ait combattu pour toi ;\nJuge de son pouvoir : dans une telle offense\nJ'ai pu délibérer si j'en prendrais vengeance.\nRéduit à te déplaire, ou souffrir un affront,\nJ'ai pensé qu'à son tour mon bras était trop prompt ;\nJe me suis accusé de trop de violence ;\nEt ta beauté sans doute emportait la balance,\nÀ moins que d'opposer à tes plus forts appas\nQu'un homme sans honneur ne te méritait pas ;\nQue malgré cette part que j'avais en ton âme,\nQui m'aima généreux me haïrait infâme ;\nQu'écouter ton amour, obéir à sa voix,\nC'était m'en rendre indigne et diffamer ton choix.\nJe te le dis encore ; et quoique j'en soupire,\nJusqu'au dernier soupir je veux bien le redire :\nJe t'ai fait une offense, et j'ai dû m'y porter\nPour effacer ma honte, et pour te mériter ;\nMais quitte envers l'honneur, et quitte envers mon père,\nC'est maintenant à toi que je viens satisfaire :\nC'est pour t'offrir mon sang qu'en ce lieu tu me vois.\nJ'ai fait ce que j'ai dû, je fais ce que je dois.\nJe sais qu'un père mort t'arme contre mon crime ;\nJe ne t'ai pas voulu dérober ta victime :\nImmole avec courage au sang qu'il a perdu\nCelui qui met sa gloire à l'avoir répandu."
+    },
+    {
+      "lineId": 238,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Ah ! Rodrigue, il est vrai, quoique ton ennemie,\nJe ne puis te blâmer d'avoir fui l'infâmie ;\nEt de quelque façon qu'éclatent mes douleurs,\nJe ne t'accuse point, je pleure mes malheurs.\nJe sais ce que l'honneur, après un tel outrage,\nDemandait à l'ardeur d'un généreux courage :\nTu n'as fait le devoir que d'un homme de bien ;\nMais aussi, le faisant, tu m'as appris le mien.\nTa funeste valeur m'instruit par ta victoire ;\nElle a vengé ton père et soutenu ta gloire :\nMême soin me regarde, et j'ai, pour m'affliger,\nMa gloire à soutenir, et mon père à venger.\nHélas ! Ton intérêt ici me désespère :\nSi quelque autre malheur m'avait ravi mon père,\nMon âme aurait trouvé dans le bien de te voir\nL'unique allégement qu'elle eût pu recevoir ;\nEt contre ma douleur j'aurais senti des charmes,\nQuand une main si chère eût essuyé mes larmes.\nMais il me faut te perdre après l'avoir perdu ;\nCet effort sur ma flamme à mon honneur est dû ;\nEt cet affreux devoir, dont l'ordre m'assassine,\nMe force à travailler moi-même à ta ruine.\nCar enfin n'attends pas de mon affection\nDe lâches sentiments pour ta punition.\nDe quoi qu'en ta faveur notre amour m'entretienne,\nMa générosité doit répondre à la tienne :\nTu t'es, en m'offensant, montré digne de moi ;\nJe me dois, par ta mort, montrer digne de toi."
+    },
+    {
+      "lineId": 239,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Ne diffère donc plus ce que l'honneur t'ordonne :\nIl demande ma tête, et je te l'abandonne ;\nFais-en un sacrifice à ce noble intérêt :\nLe coup m'en sera doux, aussi bien que l'arrêt.\nAttendre après mon crime une lente justice,\nC'est reculer ta gloire autant que mon supplice.\nJe mourrai trop heureux, mourant d'un coup si beau."
+    },
+    {
+      "lineId": 240,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Va, je suis ta partie, et non pas ton bourreau.\nSi tu m'offres ta tête, est-ce à moi de la prendre ?\nJe la dois attaquer, mais tu dois la défendre ;\nC'est d'un autre que toi qu'il me faut l'obtenir,\nEt je dois te poursuivre, et non pas te punir."
+    },
+    {
+      "lineId": 241,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "De quoi qu'en ma faveur notre amour t'entretienne,\nTa générosité doit répondre à la mienne ;\nEt pour venger un père emprunter d'autres bras,\nMa Chimène, crois-moi, c'est n'y répondre pas :\nMa main seule du mien a su venger l'offense,\nTa main seule du tien doit prendre la vengeance."
+    },
+    {
+      "lineId": 242,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Cruel ! À quel propos sur ce point t'obstiner ?\nTu t'es vengé sans aide, et tu m'en veux donner !\nJe suivrai ton exemple, et j'ai trop de courage\nPour souffrir qu'avec toi ma gloire se partage.\nMon père et mon honneur ne veulent rien devoir\nAux traits de ton amour ni de ton désespoir."
+    },
+    {
+      "lineId": 243,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Rigoureux point d'honneur ! Hélas ! Quoi que je fasse,\nNe pourrai-je à la fin obtenir cette grâce ?\nAu nom d'un père mort, ou de notre amitié,\nPunis-moi par vengeance, ou du moins par pitié.\nTon malheureux amant aura bien moins de peine\nÀ mourir par ta main qu'à vivre avec ta haine."
+    },
+    {
+      "lineId": 244,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Va, je ne te hais point."
+    },
+    {
+      "lineId": 245,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Tu le dois."
+    },
+    {
+      "lineId": 246,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Je ne puis."
+    },
+    {
+      "lineId": 247,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Crains-tu si peu le blâme, et si peu les faux bruits ?\nQuand on saura mon crime, et que ta flamme dure,\nQue ne publieront point l'envie et l'imposture !\nForce-les au silence, et sans plus discourir,\nSauve ta renommée en me faisant mourir."
+    },
+    {
+      "lineId": 248,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Elle éclate bien mieux en te laissant la vie ;\nEt je veux que la voix de la plus noire envie\nÉlève au ciel ma gloire et plaigne mes ennuis,\nSachant que je t'adore et que je te poursuis.\nVa-t'en, ne montre plus à ma douleur extrême\nCe qu'il faut que je perde, encore que je l'aime.\nDans l'ombre de la nuit cache bien ton départ :\nSi l'on te voit sortir, mon honneur court hasard.\nLa seule occasion qu'aura la médisance,\nC'est de savoir qu'ici j'ai souffert ta présence :\nNe lui donne point lieu d'attaquer ma vertu."
+    },
+    {
+      "lineId": 249,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Que je meure !"
+    },
+    {
+      "lineId": 250,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Va-t'en."
+    },
+    {
+      "lineId": 251,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "À quoi te résous-tu ?"
+    },
+    {
+      "lineId": 252,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Malgré des feux si beaux, qui troublent ma colère,\nJe ferai mon possible à bien venger mon père ;\nMais malgré la rigueur d'un si cruel devoir,\nMon unique souhait est de ne rien pouvoir."
+    },
+    {
+      "lineId": 253,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Ô miracle d'amour !"
+    },
+    {
+      "lineId": 254,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Ô comble de misères !"
+    },
+    {
+      "lineId": 255,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Que de maux et de pleurs nous coûteront nos pères !"
+    },
+    {
+      "lineId": 256,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Rodrigue, qui l'eût cru ?"
+    },
+    {
+      "lineId": 257,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Chimène, qui l'eût dit ?"
+    },
+    {
+      "lineId": 258,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Que notre heur fût si proche et sitôt se perdît ?"
+    },
+    {
+      "lineId": 259,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Et que si près du port, contre toute apparence,\nUn orage si prompt brisât notre espérance ?"
+    },
+    {
+      "lineId": 260,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Ah ! Mortelles douleurs !"
+    },
+    {
+      "lineId": 261,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Ah ! Regrets superflus !"
+    },
+    {
+      "lineId": 262,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Va-t'en, encore un coup, je ne t'écoute plus."
+    },
+    {
+      "lineId": 263,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Adieu : je vais traîner une mourante vie,\nTant que par ta poursuite elle me soit ravie."
+    },
+    {
+      "lineId": 264,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Si j'en obtiens l'effet, je t'engage ma foi\nDe ne respirer pas un moment après toi.\nAdieu : sors, et surtout garde bien qu'on te voie."
+    },
+    {
+      "lineId": 265,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Madame, quelques maux que le ciel nous envoie..."
+    },
+    {
+      "lineId": 266,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Ne m'importune plus, laisse-moi soupirer,\nJe cherche le silence et la nuit pour pleurer."
+    },
+    {
+      "lineId": 267,
+      "type": "header",
+      "character": null,
+      "didascaly": null,
+      "content": "ACTE III — SCÈNE V"
+    },
+    {
+      "lineId": 268,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Jamais nous ne goûtons de parfaite allégresse :\nNos plus heureux succès sont mêlés de tristesse ;\nToujours quelques soucis en ces événements\nTroublent la pureté de nos contentements.\nAu milieu du bonheur mon âme en sent l'atteinte :\nJe nage dans la joie, et je tremble de crainte.\nJ'ai vu mort l'ennemi qui m'avait outragé ;\nEt je ne saurais voir la main qui m'a vengé.\nEn vain je m'y travaille, et d'un soin inutile,\nTout cassé que je suis, je cours toute la ville :\nCe peu que mes vieux ans m'ont laissé de vigueur\nSe consume sans fruit à chercher ce vainqueur.\nÀ toute heure, en tous lieux, dans une nuit si sombre,\nJe pense l'embrasser, et n'embrasse qu'une ombre ;\nEt mon amour, déçu par cet objet trompeur,\nSe forme des soupçons qui redoublent ma peur.\nJe ne découvre point de marques de sa fuite ;\nJe crains du comte mort les amis et la suite ;\nLeur nombre m'épouvante, et confond ma raison.\nRodrigue ne vit plus, ou respire en prison.\nJustes cieux ! Me trompé-je encore à l'apparence,\nOu si je vois enfin mon unique espérance ?\nC'est lui, n'en doutons plus ; mes voeux sont exaucés,\nMa crainte est dissipée, et mes ennuis cessés."
+    },
+    {
+      "lineId": 269,
+      "type": "header",
+      "character": null,
+      "didascaly": "Don Diègue, Don Rodrigue.",
+      "content": "ACTE III — SCÈNE VI"
+    },
+    {
+      "lineId": 270,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Rodrigue, enfin le ciel permet que je te voie !"
+    },
+    {
+      "lineId": 271,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Hélas !"
+    },
+    {
+      "lineId": 272,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Ne mêle point de soupirs à ma joie ;\nLaisse-moi prendre haleine afin de te louer.\nMa valeur n'a point lieu de te désavouer :\nTu l'as bien imitée, et ton illustre audace\nFait bien revivre en toi les héros de ma race :\nC'est d'eux que tu descends, c'est de moi que tu viens :\nTon premier coup d'épée égale tous les miens ;\nEt d'une belle ardeur ta jeunesse animée\nPar cette grande épreuve atteint ma renommée.\nAppui de ma vieillesse, et comble de mon heur,\nTouche ces cheveux blancs à qui tu rends l'honneur,\nViens baiser cette joue, et reconnais la place\nOù fut empreint l'affront que ton courage efface."
+    },
+    {
+      "lineId": 273,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "L'honneur vous en est dû : je ne pouvais pas moins,\nÉtant sorti de vous et nourri par vos soins.\nJe m'en tiens trop heureux, et mon âme est ravie\nQue mon coup d'essai plaise à qui je dois la vie ;\nMais parmi vos plaisirs ne soyez point jaloux\nSi je m'ose à mon tour satisfaire après vous.\nSouffrez qu'en liberté mon désespoir éclate ;\nAssez et trop longtemps votre discours le flatte.\nJe ne me repens point de vous avoir servi ;\nMais rendez-moi le bien que ce coup m'a ravi.\nMon bras, pour vous venger, armé contre ma flamme,\nPar ce coup glorieux m'a privé de mon âme ;\nNe me dites plus rien ; pour vous j'ai tout perdu :\nCe que je vous devais, je vous l'ai bien rendu."
+    },
+    {
+      "lineId": 274,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Porte, porte plus haut le fruit de ta victoire :\nJe t'ai donné la vie, et tu me rends ma gloire ;\nEt d'autant que l'honneur m'est plus cher que le jour,\nD'autant plus maintenant je te dois de retour.\nMais d'un coeur magnanime éloigne ces faiblesses ;\nNous n'avons qu'un honneur, il est tant de maîtresses !\nL'amour n'est qu'un plaisir, l'honneur est un devoir."
+    },
+    {
+      "lineId": 275,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Ah ! Que me dites-vous ?"
+    },
+    {
+      "lineId": 276,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Ce que tu dois savoir."
+    },
+    {
+      "lineId": 277,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Mon honneur offensé sur moi-même se venge ;\nEt vous m'osez pousser à la honte du change !\nL'infamie est pareille, et suit également\nLe guerrier sans courage et le perfide amant.\nÀ ma fidélité ne faites point d'injure ;\nSouffrez-moi généreux sans me rendre parjure :\nMes liens sont trop forts pour être ainsi rompus ;\nMa foi m'engage encor si je n'espère plus ;\nEt ne pouvant quitter ni posséder Chimène,\nLe trépas que je cherche est ma plus douce peine."
+    },
+    {
+      "lineId": 278,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Il n'est pas temps encor de chercher le trépas :\nTon prince et ton pays ont besoin de ton bras.\nLa flotte qu'on craignait, dans ce grand fleuve entrée,\nCroit surprendre la ville et piller la contrée.\nLes Mores vont descendre, et le flux et la nuit\nDans une heure à nos murs les amène sans bruit.\nLa Cour est en désordre, et le peuple en alarmes :\nOn n'entend que des cris, on ne voit que des larmes.\nDans ce malheur public mon bonheur a permis\nQue j'ai trouvé chez moi cinq cents de mes amis,\nQui sachant mon affront, poussés d'un même zèle,\nSe venaient tous offrir à venger ma querelle.\nTu les as prévenus ; mais leurs vaillantes mains\nSe tremperont bien mieux au sang des Africains.\nVa marcher à leur tête où l'honneur te demande :\nC'est toi que veut pour chef leur généreuse bande.\nDe ces vieux ennemis va soutenir l'abord :\nLà, si tu veux mourir, trouve une belle mort ;\nPrends-en l'occasion, puisqu'elle t'est offerte ;\nFais devoir à ton roi son salut à ta perte ;\nMais reviens-en plutôt les palmes sur le front.\nNe borne pas ta gloire à venger un affront ;\nPorte-la plus avant : force par ta vaillance\nCe monarque au pardon, et Chimène au silence ;\nSi tu l'aimes, apprends que revenir vainqueur,\nC'est l'unique moyen de regagner son coeur.\nMais le temps est trop cher pour le perdre en paroles ;\nJe t'arrête en discours, et je veux que tu voles.\nViens, suis-moi, va combattre, et montrer à ton roi\nQue ce qu'il perd au comte il le recouvre en toi."
+    },
+    {
+      "lineId": 279,
+      "type": "header",
+      "character": null,
+      "didascaly": "Chimène, Elvire.",
+      "content": "ACTE IV — SCÈNE PREMIÈRE"
+    },
+    {
+      "lineId": 280,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "N'est-ce point un faux bruit ? Le sais-tu bien, Elvire ?"
+    },
+    {
+      "lineId": 281,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Vous ne croiriez jamais comme chacun l'admire,\nEt porte jusqu'au ciel, d'une commune voix,\nDe ce jeune héros les glorieux exploits.\nLes Mores devant lui n'ont paru qu'à leur honte ;\nLeur abord fut bien prompt, leur fuite encor plus prompte.\nTrois heures de combat laissent à nos guerriers\nUne victoire entière et deux rois prisonniers.\nLa valeur de leur chef ne trouvait point d'obstacles."
+    },
+    {
+      "lineId": 282,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Et la main de Rodrigue a fait tous ces miracles ?"
+    },
+    {
+      "lineId": 283,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "De ses nobles efforts ces deux rois sont le prix :\nSa main les a vaincus, et sa main les a pris."
+    },
+    {
+      "lineId": 284,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "De qui peux-tu savoir ces nouvelles étranges ?"
+    },
+    {
+      "lineId": 285,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Du peuple, qui partout fait sonner ses louanges,\nLe nomme de sa joie et l'objet et l'auteur,\nSon ange tutélaire, et son libérateur."
+    },
+    {
+      "lineId": 286,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Et le roi, de quel oeil voit-il tant de vaillance ?"
+    },
+    {
+      "lineId": 287,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Rodrigue n'ose encor paraître en sa présence ;\nMais Don_Diègue ravi lui présente enchaînés,\nAu nom de ce vainqueur, ces captifs couronnés,\nEt demande pour grâce à ce généreux prince\nQu'il daigne voir la main qui sauve la province."
+    },
+    {
+      "lineId": 288,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Mais n'est-il point blessé ?"
+    },
+    {
+      "lineId": 289,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Je n'en ai rien appris.\nVous changez de couleur ! Reprenez vos esprits."
+    },
+    {
+      "lineId": 290,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Reprenons donc aussi ma colère affaiblie :\nPour avoir soin de lui faut-il que je m'oublie ?\nOn le vante, on le loue, et mon coeur y consent !\nMon honneur est muet, mon devoir impuissant !\nSilence, mon amour, laisse agir ma colère :\nS'il a vaincu deux rois, il a tué mon père ;\nCes tristes vêtements, où je lis mon malheur,\nSont les premiers effets qu'ait produits sa valeur ;\nEt quoi qu'on die ailleurs d'un coeur si magnanime,\nIci tous les objets me parlent de son crime.\nVous qui rendez la force à mes ressentiments,\nVoiles, crêpes, habits, lugubres ornements,\nPompe que me prescrit sa première victoire,\nContre ma passion soutenez bien ma gloire ;\nEt lorsque mon amour prendra trop de pouvoir,\nParlez à mon esprit de mon triste devoir,\nAttaquez sans rien craindre une main triomphante."
+    },
+    {
+      "lineId": 291,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Modérez ces transports, voici venir l'Infante."
+    },
+    {
+      "lineId": 292,
+      "type": "header",
+      "character": null,
+      "didascaly": "L'Infante, Chimène, Léonor, Elvire.",
+      "content": "ACTE IV — SCÈNE II"
+    },
+    {
+      "lineId": 293,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Je ne viens pas ici consoler tes douleurs ;\nJe viens plutôt mêler mes soupirs à tes pleurs."
+    },
+    {
+      "lineId": 294,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Prenez bien plutôt part à la commune joie,\nEt goûtez le bonheur que le ciel vous envoie,\nMadame : autre que moi n'a droit de soupirer.\nLe péril dont Rodrigue a su nous retirer,\nEt le salut public que vous rendent ses armes,\nÀ moi seule aujourd'hui souffrent encor les larmes :\nIl a sauvé la ville, il a servi son roi ;\nEt son bras valeureux n'est funeste qu'à moi."
+    },
+    {
+      "lineId": 295,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Ma Chimène, il est vrai qu'il a fait des merveilles."
+    },
+    {
+      "lineId": 296,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Déjà ce bruit fâcheux a frappé mes oreilles ;\nEt je l'entends partout publier hautement\nAussi brave guerrier que malheureux amant."
+    },
+    {
+      "lineId": 297,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Qu'a de fâcheux pour toi ce discours populaire ?\nCe jeune Mars qu'il loue a su jadis te plaire :\nIl possédait ton âme, il vivait sous tes lois ;\nEt vanter sa valeur, c'est honorer ton choix."
+    },
+    {
+      "lineId": 298,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Chacun peut la vanter avec quelque justice ;\nMais pour moi sa louange est un nouveau supplice.\nOn aigrit ma douleur en l'élevant si haut :\nJe vois ce que je perds quand je vois ce qu'il vaut.\nAh ! Cruels déplaisirs à l'esprit d'une amante !\nPlus j'apprends son mérite, et plus mon feu s'augmente :\nCependant mon devoir est toujours le plus fort,\nEt malgré mon amour, va poursuivre sa mort."
+    },
+    {
+      "lineId": 299,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Hier ce devoir te mit en une haute estime ;\nL'effort que tu te fis parut si magnanime,\nSi digne d'un grand coeur, que chacun à la Cour\nAdmirait ton courage et plaignait ton amour.\nMais croirais-tu l'avis d'une amitié fidèle ?"
+    },
+    {
+      "lineId": 300,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Ne vous obéir pas me rendrait criminelle."
+    },
+    {
+      "lineId": 301,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Ce qui fut juste alors ne l'est plus aujourd'hui.\nRodrigue maintenant est notre unique appui,\nL'espérance et l'amour d'un peuple qui l'adore,\nLe soutien de Castille, et la terreur du More.\nLe roi même est d'accord de cette vérité,\nQue ton père en lui seul se voit ressuscité ;\nEt si tu veux enfin qu'en deux mots je m'explique,\nTu poursuis en sa mort la ruine publique.\nQuoi ! Pour venger un père est-il jamais permis\nDe livrer sa patrie aux mains des ennemis ?\nContre nous ta poursuite est-elle légitime,\nEt pour être punis avons-nous part au crime ?\nCe n'est pas qu'après tout tu doives épouser\nCelui qu'un père mort t'obligeait d'accuser :\nJe te voudrais moi-même en arracher l'envie ;\nÔte-lui ton amour, mais laisse-nous sa vie."
+    },
+    {
+      "lineId": 302,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Ah ! Ce n'est pas à moi d'avoir tant de bonté ;\nLe devoir qui m'aigrit n'a rien de limité.\nQuoique pour ce vainqueur mon amour s'intéresse,\nQuoiqu'un peuple l'adore et qu'un roi le caresse,\nQu'il soit environné des plus vaillants guerriers,\nJ'irai sous mes cyprès accabler ses lauriers."
+    },
+    {
+      "lineId": 303,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "C'est générosité quand pour venger un père\nNotre devoir attaque une tête si chère ;\nMais c'en est une encor d'un plus illustre rang,\nQuand on donne au public les intérêts du sang.\nNon, crois-moi, c'est assez que d'éteindre ta flamme ;\nIl sera trop puni s'il n'est plus dans ton âme.\nQue le bien du pays t'impose cette loi :\nAussi bien, que crois-tu que t'accorde le roi ?"
+    },
+    {
+      "lineId": 304,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Il peut me refuser, mais je ne puis me taire."
+    },
+    {
+      "lineId": 305,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Pense bien, ma Chimène, à ce que tu veux faire.\nAdieu : tu pourras seule y penser à loisir."
+    },
+    {
+      "lineId": 306,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Après mon père mort, je n'ai point à choisir."
+    },
+    {
+      "lineId": 307,
+      "type": "header",
+      "character": null,
+      "didascaly": "Don Fernand, Don Diègue, Don Arias, Don Rodrigue, Don Sanche.",
+      "content": "ACTE IV — SCÈNE III"
+    },
+    {
+      "lineId": 308,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Généreux héritier d'une illustre famille,\nQui fut toujours la gloire et l'appui de Castille,\nRace de tant d'aïeux en valeur signalés,\nQue l'essai de la tienne a sitôt égalés,\nPour te récompenser ma force est trop petite ;\nEt j'ai moins de pouvoir que tu n'as de mérite.\nLe pays délivré d'un si rude ennemi,\nMon sceptre dans ma main par la tienne affermi,\nEt les Mores défaits avant qu'en ces alarmes\nJ'eusse pu donner ordre à repousser leurs armes,\nNe sont point des exploits qui laissent à ton roi\nLe moyen ni l'espoir de s'acquitter vers toi.\nMais deux rois tes captifs feront ta récompense.\nIls t'ont nommé tous deux leur Cid en ma présence :\nPuisque Cid en leur langue est autant que seigneur,\nJe ne t'envierai pas ce beau titre d'honneur.\nSois désormais le Cid : qu'à ce grand nom tout cède ;\nQu'il comble d'épouvante et Grenade et Tolède,\nEt qu'il marque à tous ceux qui vivent sous mes lois\nEt ce que tu me vaux, et ce que je te dois."
+    },
+    {
+      "lineId": 309,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Que votre majesté, Sire, épargne ma honte.\nD'un si faible service elle fait trop de conte,\nEt me force à rougir devant un si grand roi\nDe mériter si peu l'honneur que j'en reçois.\nJe sais trop que je dois au bien de votre empire,\nEt le sang qui m'anime, et l'air que je respire ;\nEt quand je les perdrai pour un si digne objet,\nJe ferai seulement le devoir d'un sujet."
+    },
+    {
+      "lineId": 310,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Tous ceux que ce devoir à mon service engage\nNe s'en acquittent pas avec même courage ;\nEt lorsque la valeur ne va point dans l'excès,\nElle ne produit point de si rares succès.\nSouffre donc qu'on te loue, et de cette victoire\nApprends-moi plus au long la véritable histoire."
+    },
+    {
+      "lineId": 311,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Sire, vous avez su qu'en ce danger pressant,\nQui jeta dans la ville un effroi si puissant,\nUne troupe d'amis chez mon père assemblée\nSollicita mon âme encor toute troublée...\nMais, Sire, pardonnez à ma témérité,\nSi j'osai l'employer sans votre autorité :\nLe péril approchait ; leur brigade était prête ;\nMe montrant à la Cour, je hasardais ma tête ;\nEt s'il fallait la perdre, il m'était bien plus doux\nDe sortir de la vie en combattant pour vous."
+    },
+    {
+      "lineId": 312,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "J'excuse ta chaleur à venger ton offense ;\nEt l'État défendu me parle en ta défense :\nCrois que dorénavant Chimène a beau parler,\nJe ne l'écoute plus que pour la consoler.\nMais poursuis."
+    },
+    {
+      "lineId": 313,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Sous moi donc cette troupe s'avance,\nEt porte sur le front une mâle assurance.\nNous partîmes cinq cents ; mais par un prompt renfort\nNous nous vîmes trois mille en arrivant au port,\nTant, à nous voir marcher avec un tel visage,\nLes plus épouvantés reprenaient de courage !\nJ'en cache les deux tiers, aussitôt qu'arrivés,\nDans le fond des vaisseaux qui lors furent trouvés ;\nLe reste, dont le nombre augmentait à toute heure,\nBrûlant d'impatience autour de moi demeure,\nSe couche contre terre, et sans faire aucun bruit,\nPasse une bonne part d'une si belle nuit.\nPar mon commandement la garde en fait de même,\nEt se tenant cachée, aide à mon stratagème ;\nEt je feins hardiment d'avoir reçu de vous\nL'ordre qu'on me voit suivre et que je donne à tous.\nCette obscure clarté qui tombe des étoiles\nEnfin avec le flux nous fait voir trente voiles ;\nL'onde s'enfle dessous, et d'un commun effort\nLes Mores et la mer montent jusques au port.\nOn les laisse passer ; tout leur paraît tranquille ;\nPoint de soldats au port, point aux murs de la ville.\nNotre profond silence abusant leurs esprits,\nIls n'osent plus douter de nous avoir surpris ;\nIls abordent sans peur, ils ancrent, ils descendent,\nEt courent se livrer aux mains qui les attendent.\nNous nous levons alors, et tous en même temps\nPoussons jusques au ciel mille cris éclatants.\nLes nôtres, à ces cris, de nos vaisseaux répondent ;\nIls paraissent armés, les Mores se confondent,\nL'épouvante les prend à demi descendus ;\nAvant que de combattre, ils s'estiment perdus.\nIls couraient au pillage, et rencontrent la guerre ;\nNous les pressons sur l'eau, nous les pressons sur terre,\nEt nous faisons courir des ruisseaux de leur sang,\nAvant qu'aucun résiste ou reprenne son rang.\nMais bientôt, malgré nous, leurs princes les rallient ;\nLeur courage renaît, et leurs terreurs s'oublient :\nLa honte de mourir sans avoir combattu\nArrête leur désordre, et leur rend leur vertu.\nContre nous de pied ferme ils tirent leurs alfanges,\nDe notre sang au leur font d'horribles mélanges ;\nEt la terre, et le fleuve, et leur flotte, et le port,\nSont des champs de carnage où triomphe la mort.\nÔ combien d'actions, combien d'exploits célèbres\nSont demeurés sans gloire au milieu des ténèbres,\nOù chacun, seul témoin des grands coups qu'il donnait,\nNe pouvait discerner où le sort inclinait !\nJ'allais de tous côtés encourager les nôtres,\nFaire avancer les uns, et soutenir les autres,\nRanger ceux qui venaient, les pousser à leur tour,\nEt ne l'ai pu savoir jusques au point du jour.\nMais enfin sa clarté montre notre avantage :\nLe More voit sa perte, et perd soudain courage ;\nEt voyant un renfort qui nous vient secourir,\nL'ardeur de vaincre cède à la peur de mourir.\nIls gagnent leurs vaisseaux, ils en coupent les câbles,\nPoussent jusques aux cieux des cris épouvantables,\nFont retraite en tumulte, et sans considérer\nSi leurs rois avec eux peuvent se retirer.\nPour souffrir ce devoir leur frayeur est trop forte :\nLe flux les apporta ; le reflux les remporte,\nCependant que leurs rois, engagés parmi nous,\nEt quelque peu des leurs, tous percés de nos coups,\nDisputent vaillamment et vendent bien leur vie.\nÀ se rendre moi-même en vain je les convie :\nLe cimeterre au poing ils ne m'écoutent pas ;\nMais voyant à leurs pieds tomber tous leurs soldats,\nEt que seuls désormais en vain ils se défendent,\nIls demandent le chef : je me nomme, ils se rendent.\nJe vous les envoyai tous deux en même temps ;\nEt le combat cessa faute de combattants.\nC'est de cette façon que, pour votre service..."
+    },
+    {
+      "lineId": 314,
+      "type": "header",
+      "character": null,
+      "didascaly": "Don Fernand, Don Diègue, Don Rodrigue, Don Arias, Don Alonse, Don Sanche.",
+      "content": "ACTE IV — SCÈNE IV"
+    },
+    {
+      "lineId": 315,
+      "type": "dialogue",
+      "character": "DON ALONSE",
+      "didascaly": null,
+      "content": "Sire, Chimène vient vous demander justice."
+    },
+    {
+      "lineId": 316,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "La fâcheuse nouvelle, et l'importun devoir !\nVa, je ne la veux pas obliger à te voir.\nPour tous remerciements il faut que je te chasse ;\nMais avant que sortir, viens, que ton roi t'embrasse."
+    },
+    {
+      "lineId": 317,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Chimène le poursuit, et voudrait le sauver."
+    },
+    {
+      "lineId": 318,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "On m'a dit qu'elle l'aime, et je vais l'éprouver.\nMontrez un oeil plus triste."
+    },
+    {
+      "lineId": 319,
+      "type": "header",
+      "character": null,
+      "didascaly": "Don Fernand, Don Diègue, Don Arias, Don Sanche, Don Alonse, Chimène, Elvire.",
+      "content": "ACTE IV — SCÈNE V"
+    },
+    {
+      "lineId": 320,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Enfin soyez contente,\nChimène, le succès répond à votre attente :\nSi de nos ennemis Rodrigue a le dessus,\nIl est mort à nos yeux des coups qu'il a reçus ;\nRendez grâces au ciel, qui vous en a vengée.\nVoyez comme déjà sa couleur est changée."
+    },
+    {
+      "lineId": 321,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Mais voyez qu'elle pâme, et d'un amour parfait,\nDans cette pâmoison, Sire, admirez l'effet.\nSa douleur a trahi les secrets de son âme,\nEt ne vous permet plus de douter de sa flamme."
+    },
+    {
+      "lineId": 322,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Quoi ! Rodrigue est donc mort ?"
+    },
+    {
+      "lineId": 323,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Non, non, il voit le jour,\nEt te conserve encore un immuable amour :\nCalme cette douleur qui pour lui s'intéresse."
+    },
+    {
+      "lineId": 324,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Sire, on pâme de joie, ainsi que de tristesse :\nUn excès de plaisir nous rend tous languissants,\nEt quand il surprend l'âme, il accable les sens."
+    },
+    {
+      "lineId": 325,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Tu veux qu'en ta faveur nous croyions l'impossible ?\nChimène, ta douleur a paru trop visible."
+    },
+    {
+      "lineId": 326,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Eh bien ! Sire, ajoutez ce comble à mon malheur,\nNommez ma pâmoison l'effet de ma douleur :\nUn juste déplaisir à ce point m'a réduite.\nSon trépas dérobait sa tête à ma poursuite ;\nS'il meurt des coups reçus pour le bien du pays,\nMa vengeance est perdue et mes desseins trahis :\nUne si belle fin m'est trop injurieuse.\nJe demande sa mort, mais non pas glorieuse,\nNon pas dans un éclat qui l'élève si haut,\nNon pas au lit d'honneur, mais sur un échafaud ;\nQu'il meure pour mon père, et non pour la patrie ;\nQue son nom soit taché, sa mémoire flétrie.\nMourir pour le pays n'est pas un triste sort ;\nC'est s'immortaliser par une belle mort.\nJ'aime donc sa victoire, et je le puis sans crime ;\nElle assure l'État, et me rend ma victime,\nMais noble, mais fameuse entre tous les guerriers,\nLe chef, au lieu de fleurs, couronné de lauriers ;\nEt pour dire en un mot ce que j'en considère,\nDigne d'être immolée aux mânes de mon père...\nHélas ! À quel espoir me laissé-je emporter !\nRodrigue de ma part n'a rien à redouter :\nQue pourraient contre lui des larmes qu'on méprise ?\nPour lui tout votre empire est un lieu de franchise ;\nLà, sous votre pouvoir, tout lui devient permis ;\nIl triomphe de moi comme des ennemis.\nDans leur sang répandu la justice étouffée\nAux crimes du vainqueur sert d'un nouveau trophée :\nNous en croissons la pompe, et le mépris des lois\nNous fait suivre son char au milieu de deux rois."
+    },
+    {
+      "lineId": 327,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Ma fille, ces transports ont trop de violence.\nQuand on rend la justice, on met tout en balance :\nOn a tué ton père, il était l'agresseur ;\nEt la même équité m'ordonne la douceur.\nAvant que d'accuser ce que j'en fais paraître,\nConsulte bien ton coeur : Rodrigue en est le maître,\nEt ta flamme en secret rend grâces à ton roi,\nDont la faveur conserve un tel amant pour toi."
+    },
+    {
+      "lineId": 328,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Pour moi ! Mon ennemi ! L'objet de ma colère !\nL'auteur de mes malheurs ! L'assassin de mon père !\nDe ma juste poursuite on fait si peu de cas\nQu'on me croit obliger en ne m'écoutant pas !\nPuisque vous refusez la justice à mes larmes,\nSire, permettez-moi de recourir aux armes ;\nC'est par là seulement qu'il a su m'outrager,\nEt c'est aussi par là que je me dois venger.\nÀ tous vos cavaliers je demande sa tête :\nOui, qu'un d'eux me l'apporte, et je suis sa conquête ;\nQu'ils le combattent, sire ; et le combat fini,\nJ'épouse le vainqueur, si Rodrigue est puni.\nSous votre autorité souffrez qu'on le publie."
+    },
+    {
+      "lineId": 329,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Cette vieille coutume en ces lieux établie,\nSous couleur de punir un injuste attentat,\nDes meilleurs combattants affaiblit un État ;\nSouvent de cet abus le succès déplorable\nOpprime l'innocent, et soutient le coupable.\nJ'en dispense Rodrigue : il m'est trop précieux\nPour l'exposer aux coups d'un sort capricieux ;\nEt quoi qu'ait pu commettre un coeur si magnanime,\nLes Mores en fuyant ont emporté son crime."
+    },
+    {
+      "lineId": 330,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Quoi ! Sire, pour lui seul vous renversez des lois\nQu'a vu toute la Cour observer tant de fois !\nQue croira votre peuple, et que dira l'envie,\nSi sous votre défense il ménage sa vie,\nEt s'en fait un prétexte à ne paraître pas\nOù tous les gens d'honneur cherchent un beau trépas ?\nDe pareilles faveurs terniraient trop sa gloire :\nQu'il goûte sans rougir les fruits de sa victoire.\nLe Comte eut de l'audace ; il l'en a su punir :\nIl l'a fait en brave homme, et le doit maintenir."
+    },
+    {
+      "lineId": 331,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Puisque vous le voulez, j'accorde qu'il le fasse ;\nMais d'un guerrier vaincu mille prendraient la place,\nEt le prix que Chimène au vainqueur a promis\nDe tous mes cavaliers ferait ses ennemis.\nL'opposer seul à tous serait trop d'injustice :\nIl suffit qu'une fois il entre dans la lice.\nChoisis qui tu voudras, Chimène, et choisis bien ;\nMais après ce combat ne demande plus rien."
+    },
+    {
+      "lineId": 332,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "N'excusez point par là ceux que son bras étonne :\nLaissez un champ ouvert, où n'entrera personne.\nAprès ce que Rodrigue a fait voir aujourd'hui,\nQuel courage assez vain s'oserait prendre à lui ?\nQui se hasarderait contre un tel adversaire ?\nQui serait ce vaillant, ou bien ce téméraire ?"
+    },
+    {
+      "lineId": 333,
+      "type": "dialogue",
+      "character": "DON SANCHE",
+      "didascaly": null,
+      "content": "Faites ouvrir le champ : vous voyez l'assaillant ;\nJe suis ce téméraire, ou plutôt ce vaillant.\nAccordez cette grâce à l'ardeur qui me presse,\nMadame : vous savez quelle est votre promesse."
+    },
+    {
+      "lineId": 334,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Chimène, remets-tu ta querelle en sa main ?"
+    },
+    {
+      "lineId": 335,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Sire, je l'ai promis."
+    },
+    {
+      "lineId": 336,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Soyez prêt à demain."
+    },
+    {
+      "lineId": 337,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Non, sire, il ne faut pas différer davantage :\nOn est toujours trop prêt quand on a du courage."
+    },
+    {
+      "lineId": 338,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Sortir d'une bataille, et combattre à l'instant !"
+    },
+    {
+      "lineId": 339,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Rodrigue a pris haleine en vous la racontant."
+    },
+    {
+      "lineId": 340,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Du moins une heure ou deux je veux qu'il se délasse.\nMais de peur qu'en exemple un tel combat ne passe,\nPour témoigner à tous qu'à regret je permets\nUn sanglant procédé qui ne me plut jamais,\nDe moi ni de ma Cour il n'aura la présence.\nVous seul des combattants jugerez la vaillance :\nAyez soin que tous deux fassent en gens de Cour,\nEt le combat fini, m'amenez le vainqueur.\nQui qu'il soit, même prix est acquis à sa peine :\nJe le veux de ma main présenter à Chimène,\nEt que pour récompense il reçoive sa foi."
+    },
+    {
+      "lineId": 341,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Quoi ! Sire, m'imposer une si dure loi !"
+    },
+    {
+      "lineId": 342,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Tu t'en plains ; mais ton feu, loin d'avouer ta plainte,\nSi Rodrigue est vainqueur, l'accepte sans contrainte.\nCesse de murmurer contre un arrêt si doux :\nQui que ce soit des deux, j'en ferai ton époux."
+    },
+    {
+      "lineId": 343,
+      "type": "header",
+      "character": null,
+      "didascaly": "Don Rodrigue, Chimène.",
+      "content": "ACTE V — SCÈNE PREMIÈRE"
+    },
+    {
+      "lineId": 344,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Quoi ! Rodrigue, en plein jour ! D'où te vient cette audace ?\nVa, tu me perds d'honneur ; retire-toi, de grâce."
+    },
+    {
+      "lineId": 345,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Je vais mourir, Madame, et vous viens en ce lieu,\nAvant le coup mortel, dire un dernier adieu :\nCet immuable amour qui sous vos lois m'engage\nN'ose accepter ma mort sans vous en faire hommage."
+    },
+    {
+      "lineId": 346,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Tu vas mourir !"
+    },
+    {
+      "lineId": 347,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Je cours à ces heureux moments\nQui vont livrer ma vie à vos ressentiments."
+    },
+    {
+      "lineId": 348,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Tu vas mourir ! Don_Sanche est-il si redoutable\nQu'il donne l'épouvante à ce coeur indomptable ?\nQui t'a rendu si faible, ou qui le rend si fort ?\nRodrigue va combattre, et se croit déjà mort !\nCelui qui n'a pas craint les Mores, ni mon père,\nVa combattre Don_Sanche, et déjà désespère !\nAinsi donc au besoin ton courage s'abat !"
+    },
+    {
+      "lineId": 349,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Je cours à mon supplice, et non pas au combat ;\nEt ma fidèle ardeur sait bien m'ôter l'envie,\nQuand vous cherchez ma mort, de défendre ma vie.\nJ'ai toujours même coeur ; mais je n'ai point de bras\nQuand il faut conserver ce qui ne vous plaît pas ;\nEt déjà cette nuit m'aurait été mortelle,\nSi j'eusse combattu pour ma seule querelle ;\nMais défendant mon roi, son peuple et mon pays,\nÀ me défendre mal je les aurais trahis.\nMon esprit généreux ne hait pas tant la vie,\nQu'il en veuille sortir par une perfidie.\nMaintenant qu'il s'agit de mon seul intérêt,\nVous demandez ma mort, j'en accepte l'arrêt.\nVotre ressentiment choisit la main d'un autre\n(Je ne méritais pas de mourir de la vôtre) :\nOn ne me verra point en repousser les coups ;\nJe dois plus de respect à qui combat pour vous ;\nEt ravi de penser que c'est de vous qu'ils viennent,\nPuisque c'est votre honneur que ses armes soutiennent,\nJe vais lui présenter mon estomac ouvert,\nAdorant en sa main la vôtre qui me perd."
+    },
+    {
+      "lineId": 350,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Si d'un triste devoir la juste violence,\nQui me fait malgré moi poursuivre ta vaillance,\nPrescrit à ton amour une si forte loi\nQu'il te rend sans défense à qui combat pour moi,\nEn cet aveuglement ne perds pas la mémoire\nQu'ainsi que de ta vie il y va de ta gloire,\nEt que dans quelque éclat que Rodrigue ait vécu,\nQuand on le saura mort, on le croira vaincu.\nTon honneur t'est plus cher que je ne te suis chère,\nPuisqu'il trempe tes mains dans le sang de mon père,\nEt te fait renoncer, malgré ta passion,\nÀ l'espoir le plus doux de ma possession :\nJe t'en vois cependant faire si peu de conte,\nQue sans rendre combat tu veux qu'on te surmonte.\nQuelle inégalité ravale ta vertu ?\nPourquoi ne l'as-tu plus, ou pourquoi l'avais-tu ?\nQuoi ? N'es-tu généreux que pour me faire outrage ?\nS'il ne faut m'offenser, n'as-tu point de courage ?\nEt traites-tu mon père avec tant de rigueur,\nQu'après l'avoir vaincu tu souffres un vainqueur ?\nVa, sans vouloir mourir, laisse-moi te poursuivre,\nEt défends ton honneur, si tu ne veux plus vivre."
+    },
+    {
+      "lineId": 351,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Après la mort du Comte, et les Mores défaits,\nFaudrait-il à ma gloire encor d'autres effets ?\nElle peut dédaigner le soin de me défendre :\nOn sait que mon courage ose tout entreprendre,\nQue ma valeur peut tout, et que dessous les cieux,\nAuprès de mon honneur, rien ne m'est précieux.\nNon, non, en ce combat, quoi que vous veuillez croire,\nRodrigue peut mourir sans hasarder sa gloire,\nSans qu'on l'ose accuser d'avoir manqué de coeur,\nSans passer pour vaincu, sans souffrir un vainqueur.\nOn dira seulement : « il adorait Chimène ;\nIl n'a pas voulu vivre et mériter sa haine ;\nIl a cédé lui-même à la rigueur du sort\nQui forçait sa maîtresse à poursuivre sa mort :\nElle voulait sa tête ; et son coeur magnanime,\nS'il l'en eût refusée, eût pensé faire un crime.\nPour venger son honneur il perdit son amour,\nPour venger sa maîtresse il a quitté le jour,\nPréférant, quelque espoir qu'eût son âme asservie,\nSon honneur à Chimène, et Chimène à sa vie. »\nAinsi donc vous verrez ma mort en ce combat,\nLoin d'obscurcir ma gloire, en rehausser l'éclat ;\nEt cet honneur suivra mon trépas volontaire,\nQue tout autre que moi n'eût pu vous satisfaire."
+    },
+    {
+      "lineId": 352,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Puisque, pour t'empêcher de courir au trépas,\nTa vie et ton honneur sont de faibles appas,\nSi jamais je t'aimai, cher Rodrigue, en revanche,\nDéfends-toi maintenant pour m'ôter à Don_Sanche ;\nCombats pour m'affranchir d'une condition\nQui me donne à l'objet de mon aversion.\nTe dirai-je encor plus ? Va, songe à ta défense,\nPour forcer mon devoir, pour m'imposer silence ;\nEt si tu sens pour moi ton coeur encore épris,\nSors vainqueur d'un combat dont Chimène est le prix.\nAdieu : ce mot lâché me fait rougir de honte."
+    },
+    {
+      "lineId": 353,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Est-il quelque ennemi qu'à présent je ne dompte ?\nParaissez, Navarrais, Mores et Castillans,\nEt tout ce que l'Espagne a nourri de vaillants ;\nUnissez-vous ensemble, et faites une armée,\nPour combattre une main de la sorte animée :\nJoignez tous vos efforts contre un espoir si doux ;\nPour en venir à bout, c'est trop peu que de vous."
+    },
+    {
+      "lineId": 354,
+      "type": "header",
+      "character": null,
+      "didascaly": null,
+      "content": "ACTE V — SCÈNE II"
+    },
+    {
+      "lineId": 355,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "T'écouterai-je encor, respect de ma naissance,\nQui fais un crime de mes feux ?\nT'écouterai-je, amour, dont la douce puissance\nContre ce fier tyran fait révolter mes voeux ?\nPauvre princesse, auquel des deux\nDois-tu prêter obéissance ?\nRodrigue, ta valeur te rend digne de moi ;\nMais pour être vaillant, tu n'es pas fils de Roi.\nImpitoyable sort, dont la rigueur sépare\nMa gloire d'avec mes désirs !\nEst-il dit que le choix d'une vertu si rare\nCoûte à ma passion de si grands déplaisirs ?\nÔ cieux ! À combien de soupirs\nFaut-il que mon coeur se prépare,\nSi jamais il n'obtient sur un si long tourment\nNi d'éteindre l'amour, ni d'accepter l'amant !\nMais c'est trop de scrupule, et ma raison s'étonne\nDu mépris d'un si digne choix :\nBien qu'aux monarques seuls ma naissance me donne,\nRodrigue, avec honneur je vivrai sous tes lois.\nAprès avoir vaincu deux Rois,\nPourrais-tu manquer de couronne ?\nEt ce grand nom de Cid que tu viens de gagner\nNe fait-il pas trop voir sur qui tu dois régner ?\nIl est digne de moi, mais il est à Chimène ;\nLe don que j'en ai fait me nuit.\nEntre eux la mort d'un père a si peu mis de haine,\nQue le devoir du sang à regret le poursuit :\nAinsi n'espérons aucun fruit\nDe son crime, ni de ma peine,\nPuisque pour me punir le destin a permis\nQue l'amour dure même entre deux ennemis."
+    },
+    {
+      "lineId": 356,
+      "type": "header",
+      "character": null,
+      "didascaly": "L'Infante, Léonor.",
+      "content": "ACTE V — SCÈNE III"
+    },
+    {
+      "lineId": 357,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Où viens-tu, Léonor ?"
+    },
+    {
+      "lineId": 358,
+      "type": "dialogue",
+      "character": "LÉONOR",
+      "didascaly": null,
+      "content": "Vous applaudir, Madame,\nSur le repos qu'enfin a retrouvé votre âme."
+    },
+    {
+      "lineId": 359,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "D'où viendrait ce repos dans un comble d'ennui ?"
+    },
+    {
+      "lineId": 360,
+      "type": "dialogue",
+      "character": "LÉONOR",
+      "didascaly": null,
+      "content": "Si l'amour vit d'espoir, et s'il meurt avec lui,\nRodrigue ne peut plus charmer votre courage.\nVous savez le combat où Chimène l'engage :\nPuisqu'il faut qu'il y meure, ou qu'il soit son mari,\nVotre espérance est morte, et votre esprit guéri."
+    },
+    {
+      "lineId": 361,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Ah ! Qu'il s'en faut encor !"
+    },
+    {
+      "lineId": 362,
+      "type": "dialogue",
+      "character": "LÉONOR",
+      "didascaly": null,
+      "content": "Que pouvez-vous prétendre ?"
+    },
+    {
+      "lineId": 363,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Mais plutôt quel espoir me pourrais-tu défendre ?\nSi Rodrigue combat sous ces conditions,\nPour en rompre l'effet, j'ai trop d'inventions.\nL'amour, ce doux auteur de mes cruels supplices,\nAux esprits des amants apprend trop d'artifices."
+    },
+    {
+      "lineId": 364,
+      "type": "dialogue",
+      "character": "LÉONOR",
+      "didascaly": null,
+      "content": "Pourrez-vous quelque chose, après qu'un père mort\nN'a pu dans leurs esprits allumer de discord ?\nCar Chimène aisément montre par sa conduite\nQue la haine aujourd'hui ne fait pas sa poursuite.\nElle obtient un combat, et pour son combattant\nC'est le premier offert qu'elle accepte à l'instant :\nElle n'a point recours à ces mains généreuses\nQue tant d'exploits fameux rendent si glorieuses ;\nDon_Sanche lui suffit, et mérite son choix,\nParce qu'il va s'armer pour la première fois.\nElle aime en ce duel son peu d'expérience ;\nComme il est sans renom, elle est sans défiance ;\nEt sa facilité vous doit bien faire voir\nQu'elle cherche un combat qui force son devoir,\nQui livre à son Rodrigue une victoire aisée,\nEt l'autorise enfin à paraître apaisée."
+    },
+    {
+      "lineId": 365,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Je le remarque assez, et toutefois mon coeur\nÀ l'envi de Chimène adore ce vainqueur.\nÀ quoi me résoudrai-je, amante infortunée ?"
+    },
+    {
+      "lineId": 366,
+      "type": "dialogue",
+      "character": "LÉONOR",
+      "didascaly": null,
+      "content": "À vous mieux souvenir de qui vous êtes née :\nLe ciel vous doit un roi, vous aimez un sujet !"
+    },
+    {
+      "lineId": 367,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Mon inclination a bien changé d'objet.\nJe n'aime plus Rodrigue, un simple gentilhomme ;\nNon, ce n'est plus ainsi que mon amour le nomme :\nSi j'aime, c'est l'auteur de tant de beaux exploits,\nC'est le valeureux Cid, le maître de deux rois.\nJe me vaincrai pourtant, non de peur d'aucun blâme,\nMais pour ne troubler pas une si belle flamme ;\nEt quand pour m'obliger on l'aurait couronné,\nJe ne veux point reprendre un bien que j'ai donné.\nPuisqu'en un tel combat sa victoire est certaine,\nAllons encore un coup le donner à Chimène.\nEt toi, qui vois les traits dont mon coeur est percé,\nViens me voir achever comme j'ai commencé."
+    },
+    {
+      "lineId": 368,
+      "type": "header",
+      "character": null,
+      "didascaly": "Chimène, Elvire.",
+      "content": "ACTE V — SCÈNE IV"
+    },
+    {
+      "lineId": 369,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Elvire, que je souffre, et que je suis à plaindre !\nJe ne sais qu'espérer, et je vois tout à craindre ;\nAucun voeu ne m'échappe où j'ose consentir ;\nJe ne souhaite rien sans un prompt repentir.\nÀ deux rivaux pour moi je fais prendre les armes :\nLe plus heureux succès me coûtera des larmes ;\nEt quoi qu'en ma faveur en ordonne le sort,\nMon père est sans vengeance, ou mon amant est mort."
+    },
+    {
+      "lineId": 370,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "D'un et d'autre côté je vous vois soulagée :\nOu vous avez Rodrigue, ou vous êtes vengée ;\nEt quoi que le destin puisse ordonner de vous,\nIl soutient votre gloire, et vous donne un époux."
+    },
+    {
+      "lineId": 371,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Quoi ! L'objet de ma haine ou de tant de colère !\nL'assassin de Rodrigue ou celui de mon père !\nDe tous les deux côtés on me donne un mari\nEncor tout teint du sang que j'ai le plus chéri ;\nDe tous les deux côtés mon âme se rebelle :\nJe crains plus que la mort la fin de ma querelle.\nAllez, vengeance, amour, qui troublez mes esprits,\nVous n'avez point pour moi de douceurs à ce prix ;\nEt toi, puissant moteur du destin qui m'outrage,\nTermine ce combat sans aucun avantage,\nSans faire aucun des deux ni vaincu ni vainqueur."
+    },
+    {
+      "lineId": 372,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Ce serait vous traiter avec trop de rigueur.\nCe combat pour votre âme est un nouveau supplice,\nS'il vous laisse obligée à demander justice,\nÀ témoigner toujours ce haut ressentiment,\nEt poursuivre toujours la mort de votre amant.\nMadame, il vaut bien mieux que sa rare vaillance,\nLui couronnant le front, vous impose silence ;\nQue la loi du combat étouffe vos soupirs,\nEt que le roi vous force à suivre vos désirs."
+    },
+    {
+      "lineId": 373,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Quand il sera vainqueur, crois-tu que je me rende ?\nMon devoir est trop fort, et ma perte trop grande ;\nEt ce n'est pas assez, pour leur faire la loi,\nQue celle du combat et le vouloir du roi.\nIl peut vaincre Don_Sanche avec fort peu de peine,\nMais non pas avec lui la gloire de Chimène ;\nEt quoi qu'à sa victoire un monarque ait promis,\nMon honneur lui fera mille autres ennemis."
+    },
+    {
+      "lineId": 374,
+      "type": "dialogue",
+      "character": "ELVIRE",
+      "didascaly": null,
+      "content": "Gardez, pour vous punir de cet orgueil étrange,\nQue le ciel à la fin ne souffre qu'on vous venge.\nQuoi ! Vous voulez encor refuser le bonheur\nDe pouvoir maintenant vous taire avec honneur ?\nQue prétend ce devoir, et qu'est-ce qu'il espère ?\nLa mort de votre amant vous rendra-t-elle un père ?\nEst-ce trop peu pour vous que d'un coup de malheur ?\nFaut-il perte sur perte, et douleur sur douleur ?\nAllez, dans le caprice où votre humeur s'obstine,\nVous ne méritez pas l'amant qu'on vous destine ;\nEt nous verrons du ciel l'équitable courroux\nVous laisser, par sa mort, Don_Sanche pour époux."
+    },
+    {
+      "lineId": 375,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Elvire, c'est assez des peines que j'endure,\nNe les redouble point de ce funeste augure.\nJe veux, si je le puis, les éviter tous deux ;\nSinon, en ce combat Rodrigue a tous mes voeux :\nNon qu'une folle ardeur de son côté me penche ;\nMais s'il était vaincu, je serais à Don_Sanche :\nCette appréhension fait naître mon souhait.\nQue vois-je, malheureuse ? Elvire, c'en est fait."
+    },
+    {
+      "lineId": 376,
+      "type": "header",
+      "character": null,
+      "didascaly": "Don Sanche, Chimène, Elvire.",
+      "content": "ACTE V — SCÈNE V"
+    },
+    {
+      "lineId": 377,
+      "type": "dialogue",
+      "character": "DON SANCHE",
+      "didascaly": null,
+      "content": "Obligé d'apporter à vos pieds cette épée..."
+    },
+    {
+      "lineId": 378,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Quoi ? Du sang de Rodrigue encor toute trempée ?\nPerfide, oses-tu bien te montrer à mes yeux,\nAprès m'avoir ôté ce que j'aimais le mieux ?\nÉclate, mon amour, tu n'as plus rien à craindre :\nMon père est satisfait, cesse de te contraindre.\nUn même coup a mis ma gloire en sûreté,\nMon âme au désespoir, ma flamme en liberté."
+    },
+    {
+      "lineId": 379,
+      "type": "dialogue",
+      "character": "DON SANCHE",
+      "didascaly": null,
+      "content": "D'un esprit plus rassis..."
+    },
+    {
+      "lineId": 380,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Tu me parles encore,\nExécrable assassin d'un héros que j'adore ?\nVa, tu l'as pris en traître ; un guerrier si vaillant\nN'eût jamais succombé sous un tel assaillant.\nN'espère rien de moi, tu ne m'as point servie :\nEn croyant me venger, tu m'as ôté la vie."
+    },
+    {
+      "lineId": 381,
+      "type": "dialogue",
+      "character": "DON SANCHE",
+      "didascaly": null,
+      "content": "Étrange impression, qui loin de m'écouter..."
+    },
+    {
+      "lineId": 382,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Veux-tu que de sa mort je t'écoute vanter,\nQue j'entende à loisir avec quelle insolence\nTu peindras son malheur, mon crime et ta vaillance ?"
+    },
+    {
+      "lineId": 383,
+      "type": "header",
+      "character": null,
+      "didascaly": "Don Fernand, Don Diègue, Don Arias, Don Sanche, Don Alonse, Chimène, Elvire.",
+      "content": "ACTE V — SCÈNE VI"
+    },
+    {
+      "lineId": 384,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Sire, il n'est plus besoin de vous dissimuler\nCe que tous mes efforts ne vous ont pu celer.\nJ'aimais, vous l'avez su ; mais pour venger mon père,\nJ'ai bien voulu proscrire une tête si chère :\nVotre majesté, Sire, elle-même a pu voir\nComme j'ai fait céder mon amour au devoir.\nEnfin Rodrigue est mort, et sa mort m'a changée\nD'implacable ennemie en amante affligée.\nJ'ai dû cette vengeance à qui m'a mise au jour,\nEt je dois maintenant ces pleurs à mon amour.\nDon_Sanche m'a perdue en prenant ma défense,\nEt du bras qui me perd je suis la récompense !\nSire, si la pitié peut émouvoir un roi,\nDe grâce, révoquez une si dure loi ;\nPour prix d'une victoire où je perds ce que j'aime,\nJe lui laisse mon bien ; qu'il me laisse à moi-même ;\nQu'en un cloître sacré je pleure incessamment,\nJusqu'au dernier soupir, mon père et mon amant."
+    },
+    {
+      "lineId": 385,
+      "type": "dialogue",
+      "character": "DON DIÈGUE",
+      "didascaly": null,
+      "content": "Enfin elle aime, Sire, et ne croit plus un crime\nD'avouer par sa bouche un amour légitime."
+    },
+    {
+      "lineId": 386,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Chimène, sors d'erreur, ton amant n'est pas mort,\nEt Don_Sanche vaincu t'a fait un faux rapport."
+    },
+    {
+      "lineId": 387,
+      "type": "dialogue",
+      "character": "DON SANCHE",
+      "didascaly": null,
+      "content": "Sire, un peu trop d'ardeur malgré moi l'a déçue :\nJe venais du combat lui raconter l'issue.\nCe généreux guerrier, dont son coeur est charmé :\n« Ne crains rien, m'a-t-il dit, quand il m'a désarmé ;\nJe laisserais plutôt la victoire incertaine,\nQue de répandre un sang hasardé pour Chimène ;\nMais puisque mon devoir m'appelle auprès du roi,\nVa de notre combat l'entretenir pour moi,\nDe la part du vainqueur lui porter ton épée. »\nSire, j'y suis venu : cet objet l'a trompée ;\nElle m'a cru vainqueur, me voyant de retour,\nEt soudain sa colère a trahi son amour\nAvec tant de transport et tant d'impatience,\nQue je n'ai pu gagner un moment d'audience.\nPour moi, bien que vaincu, je me répute heureux ;\nEt malgré l'intérêt de mon coeur amoureux,\nPerdant infiniment, j'aime encor ma défaite,\nQui fait le beau succès d'une amour si parfaite."
+    },
+    {
+      "lineId": 388,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Ma fille, il ne faut point rougir d'un si beau feu,\nNi chercher les moyens d'en faire un désaveu.\nUne louable honte en vain t'en sollicite :\nTa gloire est dégagée, et ton devoir est quitte ;\nTon père est satisfait, et c'était le venger\nQue mettre tant de fois ton Rodrigue en danger.\nTu vois comme le ciel autrement en dispose.\nAyant tant fait pour lui, fais pour toi quelque chose,\nEt ne sois point rebelle à mon commandement,\nQui te donne un époux aimé si chèrement."
+    },
+    {
+      "lineId": 389,
+      "type": "header",
+      "character": null,
+      "didascaly": "Don Fernand, Don Diègue, Don Arias, Don Rodrigue, Don ALonse, Don Sanche, L'Infante, Chimène, Léonor, Elvire.",
+      "content": "ACTE V — SCÈNE VII"
+    },
+    {
+      "lineId": 390,
+      "type": "dialogue",
+      "character": "DONA URRAQUE",
+      "didascaly": null,
+      "content": "Sèche tes pleurs, Chimène, et reçois sans tristesse\nCe généreux vainqueur des mains de ta princesse."
+    },
+    {
+      "lineId": 391,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Ne vous offensez point, Sire, si devant vous\nUn respect amoureux me jette à ses genoux.\nJe ne viens point ici demander ma conquête :\nJe viens tout de nouveau vous apporter ma tête,\nMadame ; mon amour n'emploiera point pour moi\nNi la loi du combat, ni le vouloir du roi.\nSi tout ce qui s'est fait est trop peu pour un père,\nDites par quels moyens il vous faut satisfaire.\nFaut-il combattre encor mille et mille rivaux,\nAux deux bouts de la terre étendre mes travaux,\nForcer moi seul un camp, mettre en fuite une armée,\nDes héros fabuleux passer la Renommée ?\nSi mon crime par là se peut enfin laver,\nJ'ose tout entreprendre, et puis tout achever ;\nMais si ce fier honneur, toujours inexorable,\nNe se peut apaiser sans la mort du coupable,\nN'armez plus contre moi le pouvoir des humains :\nMa tête est à vos pieds, vengez-vous par vos mains ;\nVos mains seules ont droit de vaincre un invincible ;\nPrenez une vengeance à tout autre impossible.\nMais du moins que ma mort suffise à me punir :\nNe me bannissez point de votre souvenir ;\nEt puisque mon trépas conserve votre gloire,\nPour vous en revancher conservez ma mémoire,\nEt dites quelquefois, en déplorant mon sort :\n« S'il ne m'avait aimée, il ne serait pas mort. »"
+    },
+    {
+      "lineId": 392,
+      "type": "dialogue",
+      "character": "CHIMÈNE",
+      "didascaly": null,
+      "content": "Relève-toi, Rodrigue. Il faut l'avouer, Sire,\nJe vous en ai trop dit pour m'en pouvoir dédire.\nRodrigue a des vertus que je ne puis haïr ;\nEt quand un roi commande, on lui doit obéir.\nMais à quoi que déjà vous m'ayez condamnée,\nPourrez-vous à vos yeux souffrir cet hyménée ?\nEt quand de mon devoir vous voulez cet effort,\nToute votre justice en est-elle d'accord ?\nSi Rodrigue à l'État devient si nécessaire,\nDe ce qu'il fait pour vous dois-je être le salaire,\nEt me livrer moi-même au reproche éternel\nD'avoir trempé mes mains dans le sang paternel ?"
+    },
+    {
+      "lineId": 393,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Le temps assez souvent a rendu légitime\nCe qui semblait d'abord ne se pouvoir sans crime :\nRodrigue t'a gagnée, et tu dois être à lui.\nMais quoique sa valeur t'ait conquise aujourd'hui,\nIl faudrait que je fusse ennemi de ta gloire,\nPour lui donner sitôt le prix de sa victoire.\nCet hymen différé ne rompt point une loi\nQui sans marquer de temps, lui destine ta foi.\nPrends un an, si tu veux, pour essuyer tes larmes.\nRodrigue, cependant il faut prendre les armes.\nAprès avoir vaincu les Mores sur nos bords,\nRenversé leurs desseins, repoussé leurs efforts,\nVa jusqu'en leur pays leur reporter la guerre,\nCommander mon armée, et ravager leur terre :\nÀ ce nom seul de Cid ils trembleront d'effroi ;\nIls t'ont nommé Seigneur, et te voudront pour roi.\nMais parmi tes hauts faits sois-lui toujours fidèle :\nReviens-en, s'il se peut, encor plus digne d'elle ;\nEt par tes grands exploits fais-toi si bien priser,\nQu'il lui soit glorieux alors de t'épouser."
+    },
+    {
+      "lineId": 394,
+      "type": "dialogue",
+      "character": "DON RODRIGUE",
+      "didascaly": null,
+      "content": "Pour posséder Chimène, et pour votre service,\nQue peut-on m'ordonner que mon bras n'accomplisse ?\nQuoiqu'absent de ses yeux il me faille endurer,\nSire, ce m'est trop d'heur de pouvoir espérer."
+    },
+    {
+      "lineId": 395,
+      "type": "dialogue",
+      "character": "DON FERNAND",
+      "didascaly": null,
+      "content": "Espère en ton courage, espère en ma promesse ;\nEt possédant déjà le coeur de ta maîtresse,\nPour vaincre un point d'honneur qui combat contre toi,\nLaisse faire le temps, ta vaillance et ton roi."
+    }
+  ]
+}

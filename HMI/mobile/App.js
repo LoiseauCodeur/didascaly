@@ -15,11 +15,15 @@ export default function App() {
           host={session.host}
           roomId={session.roomId}
           playerName={session.playerName}
+          selectedPlaySlug={session.selectedPlaySlug}
+          playCatalog={session.playCatalog}
+          activeRooms={session.activeRooms}
           apiHealth={session.apiHealth}
           iaHealth={session.iaHealth}
           isConnecting={session.isConnecting}
           connectionError={session.connectionError}
-          onRefreshHealth={session.checkServicesHealth}
+          onSelectPlaySlug={session.setSelectedPlaySlug}
+          onRefreshLobby={session.refreshLobbyData}
           onJoin={session.connectToRoom}
         />
       </>
@@ -33,12 +37,15 @@ export default function App() {
         <RoleSelectionScreen
           roomId={session.roomId}
           playData={session.playData}
+          playCatalog={session.playCatalog}
+          selectedPlaySlug={session.selectedPlaySlug}
           takenRoles={session.takenRoles}
           roleOwners={session.roleOwners}
           connectedCount={session.connectedCount}
           roleError={session.roleError}
           onChooseRole={session.chooseRole}
           onEnterSpectator={session.enterAsSpectator}
+          onSelectPlayInRoom={session.selectPlayInRoom}
           onLeaveRoom={session.disconnectFromRoom}
         />
       </>
@@ -60,6 +67,7 @@ export default function App() {
         iaHealth={session.iaHealth}
         onNextLine={session.nextLine}
         onPreviousLine={session.previousLine}
+        onJumpToLine={session.jumpToLine}
         onResetRoom={session.resetRoom}
         onChangeRole={session.releaseRoleAndReturnToCasting}
       />
