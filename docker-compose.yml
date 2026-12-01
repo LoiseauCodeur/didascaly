@@ -1,5 +1,5 @@
 services:
-  # 1. Le conteneur de la base de données
+  # 1. Base de données PostgreSQL
   didascaly-db:
     image: postgres:16-alpine
     container_name: didascaly-db
@@ -11,10 +11,15 @@ services:
       - "5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U didascaly_user -d didascaly_dev_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
     networks:
       - didascaly-network
 
-# 2. Le conteneur de ton backend .NET
+  # 2. Backend .NET 8 (REST + SignalR + EF Core)
   didascaly-api:
     container_name: didascaly-api
     build:
@@ -23,28 +28,29 @@ services:
     volumes:
       - ./API:/app
     working_dir: /app/Didascaly.Api
-    # On ajoute le "run --urls" ici pour forcer le port avec le mode watch
     command: dotnet watch run --urls http://0.0.0.0:5000 --non-interactive
     ports:
       - "5000:5000"
       - "5001:5001"
     environment:
       - ASPNETCORE_ENVIRONMENT=Development
-      # On force l'URL aussi via les variables d'environnement (ceinture et bretelles)
       - ASPNETCORE_URLS=http://0.0.0.0:5000
       - ConnectionStrings__DefaultConnection=Host=didascaly-db;Database=didascaly_dev_db;Username=didascaly_user;Password=didascaly_secure_password
     depends_on:
-      - didascaly-db
+      didascaly-db:
+        condition: service_healthy
     networks:
       - didascaly-network
 
-# 3. Le conteneur du micro-service Python (IA/TTS)
+  # 3. Micro-service Python IA (XTTS-v2 & faster-whisper)
   didascaly-tts:
     container_name: didascaly-tts
     build:
       context: ./IA
     volumes:
       - ./IA:/app
+      - tts_models:/root/.local/share/tts
+      - hf_cache:/root/.cache
     ports:
       - "8000:8000"
     networks:
@@ -52,6 +58,8 @@ services:
 
 volumes:
   postgres_data:
+  tts_models:
+  hf_cache:
 
 networks:
   didascaly-network:

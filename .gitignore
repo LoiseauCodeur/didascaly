@@ -24,6 +24,15 @@ yarn-error.log*
 .env.local
 
 # =========================
+# PYTHON (IA / TTS / STT)
+# =========================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+IA/tts_cache/
+
+# =========================
 # DOCKER & OS (Général)
 # =========================
 .DS_Store

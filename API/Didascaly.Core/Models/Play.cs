@@ -12,7 +12,20 @@ public class Play
 public class PlayMetadata
 {
     public string Title { get; set; } = string.Empty;
+    public string Subtitle { get; set; } = string.Empty;
     public string Author { get; set; } = string.Empty;
+    public int Year { get; set; }
+}
+
+public class PlaySummary
+{
+    public string Slug { get; set; } = string.Empty;
+    public string Title { get; set; } = string.Empty;
+    public string Subtitle { get; set; } = string.Empty;
+    public string Author { get; set; } = string.Empty;
+    public int Year { get; set; }
+    public int CharacterCount { get; set; }
+    public int LineCount { get; set; }
 }
 
 public class CharacterDef
